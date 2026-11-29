@@ -1,8 +1,18 @@
 {
  "date": "2026-11-29",
- "updatedAt": "2026-11-29T06:31:09+09:00",
+ "updatedAt": "2026-11-29T11:47:47+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
@@ -44,16 +54,6 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "GPT-6.2の使用量「誤って割引されていた」　修正後はAstraで上限に40％早く達する見込み",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "飲食店の“AI商品画像”は景品表示法違反にならないの？　弁護士の見解",
-   "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003447/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く - 日本経済新聞",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5",
    "publisher": "news.google.com"
@@ -64,8 +64,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "免許証画像を7年残したタイムズカー 顧客情報を生成AIに入力するかも会社が決め利用者は分からない - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa3hyQzdpX1N1LXF1Rm5KUVk2TEhXMF9qYnMzSU8xdjBGOWpBVXVUcUlfR2pFMS1aa0x1cUlDaC1yT3ZOZUVMTGZkSzNZSFZ5aXJiM1o2dVhWRWUyamJFWmJkQVVZOUV2WUlUZ2I4Y0ZCRzUwbDB5WWpOYU1zYkE2cEJOb3gxYlpO?oc=5",
+   "title": "楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮される - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー - 新潟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sb0NEYmxVS3FiSW05VE85OGlOTXhvYXBQRUhVTVRCWl9peXdBdjl5SGVxempyM3ljZF9wcl9sV3FXUkl3dlpGeGRvNFdyQ2dFS2ZlVWMtVGpfNWVfa0E?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "Tripo、3D生成AIの新モデル「H3.5 Preview」を公開！最大500万ポリゴン、3Dプリント前の確認と自動修復にも対応 - CGinterest",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QTlhTS0o3RUlUMnRZYjlrYnJfSDRsNENqWXZNLWNsQWlyOEdlemhfQmtoazJxNmdBTVd3ek1wSEFITG16aTB3ald6R2xlQ2x3U2xjUVhaYjNGYThCVG1MVC1CUQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "【47都道府県の教育委員会を調査】学校向けの生成AIの指針、公式サイトで本文を確認できたのは9団体（19.1%）。本文を読めた8団体のうち5団体は文部科学省のVer.2.0より後の版 | 株式会社Uravationのプレスリリース - PR TIMES",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SeTd4X0tBYXh4azVfVUNhdFd6NFJJZVptZExXWWExZ2drejhUYmtCWER4VFl3aE0yc0ZaM0lOc2ZXTVdtLVp6V2oySmRBWkl1dTUzZTdWQjVzdWJkVTVibXlSdVJwbkZQX0E?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成 - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TV0c0bmdyTW9KTkZiZGVWMGlSVGlSMnRQdkNsMy05RkRyMzNCMUdUOTVDZUh2NzdVUGc0QmRSM3pNcTJMbld6Y2EwMDZUUVFTclNmM1hwcTZXMlF3dF9IbFhMZlV6RGVqTEtfTDJGdmg?oc=5",
+   "title": "Sakana AI、300億パラメータの「Namazu Small」発表 4倍規模のNVIDIA製LLM超え - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZTY5enNfUDZXOUlvUC1QMzYyWnRaN08tQXlTREhrX1hHMVFLc3NLaExSN0FYOVRVblZ2aExhMUZxM0VwYzRWR21zYTByUEd4X3kw?oc=5",
    "publisher": "news.google.com"
   }
  ]
