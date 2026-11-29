@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updatedAt": "2026-11-29T11:47:47+09:00",
+ "updatedAt": "2026-11-29T20:29:01+09:00",
  "source": "rss",
  "items": [
   {
@@ -52,56 +52,6 @@
    "title": "Obsidian公式の「エージェント向け」スキル集が登場　Vault操作法とファイル形式をひとまとめに",
    "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/",
    "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「人間に指示を出すより楽」生成AIを“パシリにして”25歳で年収2000万円、Geminiの勧めでタイに移住…若き女性経営者が“従業員を雇わないワケ” - 文春オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56cjE2TXFnemNTWmtvZHJZTkJSNnRObXZUblk0Y2R2SmVTUkpzemRrcDZuMHFmRXpxZ1BOckZiOHdMM1lwYmRjQXAxbw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮される - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー - 新潟日報",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sb0NEYmxVS3FiSW05VE85OGlOTXhvYXBQRUhVTVRCWl9peXdBdjl5SGVxempyM3ljZF9wcl9sV3FXUkl3dlpGeGRvNFdyQ2dFS2ZlVWMtVGpfNWVfa0E?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "釧路の小学生 生成AIも利用し企業のPR動画制作に挑戦 - 北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LSVRkb2tPejZYSlViOEczd3JVMENtUVdXYnMyS05XNVUxM0JUVi1ndjJtaWQ1eEV6Qlc4MzVJSlE2RXpzUGNlTXBQeEVkbjE1YUx5VkFTc1hlUQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LXFzV1l1M2IwVVpxVXZOYmhKZ3I1RFd2c2tRbFVSU0RrRlA1aFN0RHhyOWdCcjlTdmJJVXlZZTRYdlhRRWdSbGZjVWpiSlNka3BKMDM0MHdHbjlOanAw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "AIは分身になれるのか？藤原ヒロシが降臨した「AIエージェント特集」 - WWDJAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rNWZMLXBnQkNFek9SVkoyWEFrMXJ3MVNRME9RcURyYVlFRFFXajNZaGQ1WWx6QWFjVTVNRTk4QlBodWFCM0NGM0tSUzVoS2F2QVVB?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成ＡＩで選挙ポスター「あくまでイメージ」、候補者と異なる顔に有権者「本人かと」…公選法で禁止されずルール作り急務 - 読売新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uUDR5VDBXX2czZ3BYVTJfRGd6UmNvVFVib0JBcWp5eTZ1VmJBMF9wc01IVGVqU2xNaTQyWTBlM1lONE1UVmtYdlRiaU5qX040Zm1EdlVXQWphTTBsUHdnNE0xSzdBZw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【47都道府県の教育委員会を調査】学校向けの生成AIの指針、公式サイトで本文を確認できたのは9団体（19.1%）。本文を読めた8団体のうち5団体は文部科学省のVer.2.0より後の版 | 株式会社Uravationのプレスリリース - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SeTd4X0tBYXh4azVfVUNhdFd6NFJJZVptZExXWWExZ2drejhUYmtCWER4VFl3aE0yc0ZaM0lOc2ZXTVdtLVp6V2oySmRBWkl1dTUzZTdWQjVzdWJkVTVibXlSdVJwbkZQX0E?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "Sakana AI、300億パラメータの「Namazu Small」発表 4倍規模のNVIDIA製LLM超え - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZTY5enNfUDZXOUlvUC1QMzYyWnRaN08tQXlTREhrX1hHMVFLc3NLaExSN0FYOVRVblZ2aExhMUZxM0VwYzRWR21zYTByUEd4X3kw?oc=5",
-   "publisher": "news.google.com"
   }
  ]
 }
