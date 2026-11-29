@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "updatedAt": "2026-11-29T20:29:01+09:00",
+ "date": "2026-11-30",
+ "updatedAt": "2026-11-30T04:30:20+09:00",
  "source": "rss",
  "items": [
   {
@@ -52,6 +52,56 @@
    "title": "Obsidian公式の「エージェント向け」スキル集が登場　Vault操作法とファイル形式をひとまとめに",
    "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/",
    "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮される - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー - 新潟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sb0NEYmxVS3FiSW05VE85OGlOTXhvYXBQRUhVTVRCWl9peXdBdjl5SGVxempyM3ljZF9wcl9sV3FXUkl3dlpGeGRvNFdyQ2dFS2ZlVWMtVGpfNWVfa0E?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LXFzV1l1M2IwVVpxVXZOYmhKZ3I1RFd2c2tRbFVSU0RrRlA1aFN0RHhyOWdCcjlTdmJJVXlZZTRYdlhRRWdSbGZjVWpiSlNka3BKMDM0MHdHbjlOanAw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選(2/4) - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56cE5HTzZZZUhSZXFKMW1WRmVsbjBUQTZfbEY1Y0FqcE9TcUc5NEpRLURUQUNHNld3MGpQNUZZeHp6VDdBRE1aUUF2VEg2Yl94cHExSXZqTXVOUXhE?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "【今週のAIツール・ニュース総まとめ】AIエージェント「Claude Duet」が日本展開/Claude Code・ChatGPT・Antigravityの新機能/新動画生成AI「MAGI-2」 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YeEZuZVpBUTcwY0xaUjFDczNmMUkyeXNGLWRzLWhPMXQ3RGVDZi1NWk9pcTNQeVFleE5EYkNDWTFOWTQzbFpPOE5yRDBNYi1RZ0x2Nm5fc2pPRkcwRUd3?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KWk1TTk10eGVYalpaWWJUTGxfU3JpZElJYVBXZVlMcFcwdW5sV3FjQjhqaFcxZWFxendQc0tQYmRVMkg1ZUFmYW1DMA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？ - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51dGFxRFR2SkRoLWg2Tm9odWN2Zml3NHNFbGxwdFZXOGJ0V0IwY3RHSDlrYmJBZkxNempxa2lWS28tSzVyUXZmOWczaVM3NWs5UmwtV012UHpQdHZWTERJMUR0MkNhYjU4d21xU0szaHRndw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "98%が使う生成AI。Z世代が友人に言えない本音を「AIに預ける」切実な理由（Masumi｜ライター） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzlnXzFkSEdWaHh0eng5Q0RHY1RmdnZSZTFBY2R0T2F6RFdmT2xZeUt1dmNJTkptVGRRR2R1ZEpYVDZHa09hd01QT0F0V1JVMG11MHh5NzFlMmpYWE5SR3VQTlhpOEVrWktaU2JmclA0TDBtazFfNlh3SEgwVDUxUU5KQm9oQlI1?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "タイムズカーが残した免許証画像は生成AIの偽造材料になる 国も撮影式の本人確認を来年廃止（尾藤克之） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2NKT1hhQTdBdXFjd2lVdFhhQ09WTG50LUpINGQzYjNZWXlBRWVyOGZXSjI4Xy1HRVpvclhhU2RZNHdzX2pzWlA4VTlsVWx3bmpKQTlBVnliSE8wTTJiYjVZdmhhenJ4NHZ0anNUTEpxVU9GV2JvbURjZXlXSWtaTWNyTFRMZkFH?oc=5",
+   "publisher": "news.google.com"
   }
  ]
 }
