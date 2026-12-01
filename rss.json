@@ -1,8 +1,23 @@
 {
- "date": "2026-12-01",
- "updatedAt": "2026-12-01T09:13:18+09:00",
+ "date": "2026-12-02",
+ "updatedAt": "2026-12-02T01:25:16+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
@@ -39,33 +54,13 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Sakana AIが防衛子会社「Sakana Defense」設立　代表は伊藤錬氏",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？ - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03M09zUWp3UjhuOVpYMlZmcHlRNi1obVl6Ui1pQXRVRzFqYlF3d3pQOXhyLXZLb1ZSUHc2VERSMTF2RUptdTBIZ2VuQXJQYjFicG11bE5WdF9tN1JPalVoQkhrUGQ1akNHclNWSEctZjZ4d1JTWnVRZm1ySXFFeGs?oc=5",
+   "title": "生成AIやプログラミング学習に払いたい費用は「0円」が最多 “無課金”でいたい最大の理由は？ - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aZnk5c1dFZTBlTl9HVHh4UU1uYVpTYnNlMkt5MUxVVEJCZk5xbEJ5djJIcGluOEh1TjZsVmlPRUZBbVNBMDVaMWVYZ185b3lfTWhSRnRGaDFiQzVVVWR2cG92WHlGYlViWEZvY3pBOVN5QQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "『GTA6』開発に生成AIは「一切関与していない」―テイクツーCEOの過去発言が再注目。AI活用をめぐりプレイヤー間でも議論再燃 - Game*Spark",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XX2hNYzFuOGhPeDVXS0ZxRVZZaWRYa3B0bElaU0xxUGxzM1hwRU9yMXRxdWkzbmM4TExzOEJMZWVNUVpuNXRIeHJTd3RqdkdRZFNLTE5SWWFhYnJyT1lCM3NfaDZMZw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "顧客対応に生成AI処理と定型処理を組み合わせられるチャットボット、JAPAN AIが提供開始 - デジタルクロス",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CVV9VQ19jV0swekJjUHRqTkR3dEhBb3FjSWdmSVJtc1MwNXF3RGhRaFRpeHlaQUpRVko0UlQ2V3BxcldRS3czaEpSZHhueHRQYk5Dd1ZUaXlYTElUaDhN?oc=5",
+   "title": "生成AIが約3.8万件の課題を添削、通信制高校の実践が受賞（こどもとIT） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wc1Fxd0ZoWTIyRndlX25nLUx1ODdlLXFBQnBqck9ROXdhQ0ZsVVEtZWdOZFhMREw5alBObFQ2N2xGeGJ2eHBEYjRzVVJuY25kTmM4ZUl2T0YtUVNLQWJvT0VJckpEdkxWS2dHOVVzcG8tYVNFU19EUnFhTnFXOU0?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -74,33 +69,38 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "プレスリリース：D株式会社、生成AI時代の企業集客を支援する「AI検索対策（AIO・LLMO）支援サービス」を開始（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GNkVIWlpqUmFUMEJ3ODVLZjcwTVhVd0Z4ZTVsTHFYR1IzNlY4MUhxdmlZT1h6NHJxdDZXckxSQTMtbkVISkRsS3pkcHRLSXBOandsbmVFWTdqcldaNm45Y2x5OWhEbzdf?oc=5",
+   "title": "心の不調強い人ほど生成AIに悩み相談 7000人調査、東北大など - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ektnX3ZhX3plRmlhcHRKQkoyWnJWdURaRTBWVXlkMl9NQ00yOF9WbWZlU2JjWE5OYVljNjBpOEhwNDV1Mi00QjlKdWJWVG9RUW1wNlRuTElESW9LY0pSLWRvc3RHT1Zk?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "learningBOX、鹿島教育グループとの生成AI添削の実証で「第23回日本e-Learning大賞」AI特別部門賞（個別最適な学び）を受賞 - 神戸新聞",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BN29yaF9VZm9UdFh2NFpYcUNMUUhTTDc3NGFZLW9vX2R6cndrWVJSRS1OSFJDandQOG1OUTBOeTI2azJIMEE1X0lmdHBNVmhDQWFydDNMS3NRaEtZVE9KZkxPZFJNWGFTMEpDX3hHS18?oc=5",
+   "title": "構想通りに書けた小説は大失敗、生成AIにはできない「予定外の展開」にこそ宿る人間の創造力 - JBpress",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VQXBWaUstWTlCejRlNVpRT0psUkVjeHJMSlU4Vm02UmxGTWNDN0tzTU56U2tFcDRtM2JmSzJtUnNiVmlnaUdMRFNhdFJ2Rlgxa2lVZl9n?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI（人工知能）の大規模な学習やデータセンターでの高速処理などに用いられるエヌビディア製のサーバー - 「天才」CEOに肩入れ･･･エヌビディア復帰劇支えたトランプ氏に逆風 - 写真・画像(2/2) - 西日本新聞me",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PYU5rYnJEZUpQZjVIRFR4NDAzN1NVNHkzUXFORTlDX0M2RVJrYThidk9UeHZmWTFwSUJhSTRld2tvS2RiN1ZKNzA1eUJYVnlyU0RmLWhoNA?oc=5",
+   "title": "生成AIでよみがえる実験報告書、50年間に29万件の蓄積が価値 - 日経クロステック",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoeXBzMllVU3hOemF6VDRhSHJMOWpNclJWanh0eGI2WGpuNGlRVE5vVFQ5MGlMWWFOYVdHMkc3cXROOWdsd0pRVHFJOWlPZ1ExN3gxS3ZZNVduOHZWMmFhN3VUVWpqcnI2?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "◎京都銀行、生成ＡＩで面談記録 - 時事通信ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUUpzaHF0MWIyTkJLZXZFUVIyTnNFdG5LYWZ4MW95UFNlQVJwc3Frb21CWWRnQk1NOXZlT0pIdWp5NjlaSGV6SGJBZ1hhcnFPaVVTWW1paEo4bXRnVWc?oc=5",
+   "title": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？ - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uQTA5RkxkSmZ3eGdZbFMyYzZqNlFtQ09BN000VTdvcmN6TW9aSkltV1F5eFRkenBYejJZcl9XMmlYU0JiQXczamplNmZhbjBLOXc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIの活用事例が集結！ ソフトクリエイトグループ3社合同のエンジニアLT会をレポート - ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLSk5jejAxeUlJVGJQMnJpakVVTGhaR0JuallXcDNHSEY4dXRndm9CU2tqNE5vMTFLTDh6bThCU1JfNzhzWGZoei1fTWVwcEVNeE55aQ?oc=5",
+   "title": "生成ＡＩは「相棒」か「脅威」か？現場の環境激変、県内企業が今求める人材像とは 連載［変わる労働市場］＜3 - 新潟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FWUF4eUFLVEJ6Vml6TkFrMjY3Q0JYUTBNZzFqNlQzekdUek15TVZWb3ljNGtNeGVMQjdFdjBfeXpRMjZRS19kQlg2NU5QUG1CLVM0cnlHSXA2ZzJTSEE?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「【eラーニング】ビジネスパーソンのための生成AIアウトプットレビュー（UAI19DD）」リリースのお知らせ（富士通ラーニングメディア） - ZDNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80dUV3YnNsblhfdDdndDhqR0ZaNWVrNy1Lc01BVFdnSWE5VllOZVllX1NudkJsR2o2b2FuSnFrRERsWE82WWF5QzF0X0tnN3RZZXVF?oc=5",
+   "title": "日立、製造業向け生成AI基盤を提供 - 設計・品質の知識を横断活用 - マイナビニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZbzhBNFBpUnl5Tkt1bS16eGZBdkpGRmtqZ3JjRmpzdC1uN3cwdTVEZFQxeUdXZHdpOW5uTXRtLWZJNDZvNzFYaG9MYklZZWxMQ0ltRndjOXZxTFBMbTUtaFN6Z09JT3pV?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "（ＡＩの時代）ＡＩ生成曲、水際で防ぐ ＪＡＳＲＡＣ「管理対象外に」 虚偽届は違反 - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
    "publisher": "news.google.com"
   }
  ]
