@@ -1,76 +1,91 @@
 {
  "date": "2026-12-02",
- "updatedAt": "2026-12-02T01:25:16+09:00",
+ "updatedAt": "2026-12-02T23:00:34+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+   "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+   "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+   "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
-   "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+   "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+   "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
-   "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+   "title": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "キオクシア技師長「夢というか野望がある」　AI時代に描く、SSDの勝ち筋",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html",
+   "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "ロッテが挑む「AI駆動型変革」　現場主導の内製開発を共通基盤の改善につなぐ設計論",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/",
+   "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
-   "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+   "title": "Oxford今年の言葉は「スロパガンダ」　AIが量産する“質の低いプロパガンダ”",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003629/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は「人にしかできない作業を全力で」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+   "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
    "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "生成AIやプログラミング学習に払いたい費用は「0円」が最多 “無課金”でいたい最大の理由は？ - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aZnk5c1dFZTBlTl9HVHh4UU1uYVpTYnNlMkt5MUxVVEJCZk5xbEJ5djJIcGluOEh1TjZsVmlPRUZBbVNBMDVaMWVYZ185b3lfTWhSRnRGaDFiQzVVVWR2cG92WHlGYlViWEZvY3pBOVN5QQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIが約3.8万件の課題を添削、通信制高校の実践が受賞（こどもとIT） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wc1Fxd0ZoWTIyRndlX25nLUx1ODdlLXFBQnBqck9ROXdhQ0ZsVVEtZWdOZFhMREw5alBObFQ2N2xGeGJ2eHBEYjRzVVJuY25kTmM4ZUl2T0YtUVNLQWJvT0VJckpEdkxWS2dHOVVzcG8tYVNFU19EUnFhTnFXOU0?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す | NHKニュース | ＡＩ・ネット・ＩＴ、企業・経営 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
-   "publisher": "news.google.com"
   },
   {
    "title": "心の不調強い人ほど生成AIに悩み相談 7000人調査、東北大など - 毎日新聞",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ektnX3ZhX3plRmlhcHRKQkoyWnJWdURaRTBWVXlkMl9NQ00yOF9WbWZlU2JjWE5OYVljNjBpOEhwNDV1Mi00QjlKdWJWVG9RUW1wNlRuTElESW9LY0pSLWRvc3RHT1Zk?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "『GTA6』開発に生成AIは「一切関与していない」―テイクツーCEOの過去発言が再注目。AI活用をめぐりプレイヤー間でも議論再燃 - Game*Spark",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XX2hNYzFuOGhPeDVXS0ZxRVZZaWRYa3B0bElaU0xxUGxzM1hwRU9yMXRxdWkzbmM4TExzOEJMZWVNUVpuNXRIeHJTd3RqdkdRZFNLTE5SWWFhYnJyT1lCM3NfaDZMZw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIの性的加工は頼んだ側も同じ容疑。精巧なら児童ポルノ。「ふざけただけ」はもう通らない（尾藤克之） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3N6dE9pWDRTWVdsYkZXS1VlT3BLa1BJcVU0WmZKYnZ0YmREZUNwVE1IbVFEeHQ4RHBfN214ZWktckkyUl9VRF8yVE9YN2dMOWFRLU9TcVBSdXVLN0RVU2NlZXpad3BZRV9TSXlMelg4NHpXNW9ma3NEMHdaZFZ6Q3Z2d2g0MHZE?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「ZOZOTOWN」、生成AI機能を導入 質感・サイズの疑問解決 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KLU54X0ZLQ2gtMFNEX3V4RXhzTEJKYXRaXzlMWExLUnFJRWdyVVZMSFVTSFExZVBxRmpKYUpVUVJnSVBuSjREZlBOZ2V3eHJieGZxTEsyaFpMR0ctQjQyaElBUDh2ZXFfLVd3Zw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "記事検索、より便利に！新潟日報生成ＡＩ研究所が新たなツールの提供開始 検索結果を基に関連情報の提案も - 新潟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hUHNEdFI3SFY5bjZ0ZVVzemhIN0lpWjFnZlVlZkFjQ3AzYnplbmxIQVZJV2RkaWJSQTZwbWFRVWRNZTNuVG1qSEJDUEJ2NjNPSVRwaXBrVU1OZ2wwc3c?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減：製造ITニュース - MONOist",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIが約3.8万件の課題を添削、通信制高校の実践が受賞 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzSlQ0YTVLM1AxczluNWVtWHg1cnV6cEpEWGRDMVFOaFlLSXNYTGZSQzQ1amZtSm96X00xSGs2R1hKQlQ0UVFPRjlYZGFuXzZldmpVWFdCZl9GOFFMZG1DbE1iVzM?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,28 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIでよみがえる実験報告書、50年間に29万件の蓄積が価値 - 日経クロステック",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoeXBzMllVU3hOemF6VDRhSHJMOWpNclJWanh0eGI2WGpuNGlRVE5vVFQ5MGlMWWFOYVdHMkc3cXROOWdsd0pRVHFJOWlPZ1ExN3gxS3ZZNVduOHZWMmFhN3VUVWpqcnI2?oc=5",
+   "title": "MUFG、全従業員がAIを使いこなす「AIネイティブ企業」へ— AWSと組み生成AIの活用を加速 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KQkQ1bFJZVDMtMWhMQ2J6NnVqcXNJQkQ1aHlNbWM4VmNJVjkzbDI4Z0NVNTZVdUh2dGdEWERlQl9FaWpPWlp5V1QtZ1N2NV9qanlXcmM4SVNpMGdEX0E?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？ - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uQTA5RkxkSmZ3eGdZbFMyYzZqNlFtQ09BN000VTdvcmN6TW9aSkltV1F5eFRkenBYejJZcl9XMmlYU0JiQXczamplNmZhbjBLOXc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成ＡＩは「相棒」か「脅威」か？現場の環境激変、県内企業が今求める人材像とは 連載［変わる労働市場］＜3 - 新潟日報",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FWUF4eUFLVEJ6Vml6TkFrMjY3Q0JYUTBNZzFqNlQzekdUek15TVZWb3ljNGtNeGVMQjdFdjBfeXpRMjZRS19kQlg2NU5QUG1CLVM0cnlHSXA2ZzJTSEE?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "日立、製造業向け生成AI基盤を提供 - 設計・品質の知識を横断活用 - マイナビニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZbzhBNFBpUnl5Tkt1bS16eGZBdkpGRmtqZ3JjRmpzdC1uN3cwdTVEZFQxeUdXZHdpOW5uTXRtLWZJNDZvNzFYaG9MYklZZWxMQ0ltRndjOXZxTFBMbTUtaFN6Z09JT3pV?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "（ＡＩの時代）ＡＩ生成曲、水際で防ぐ ＪＡＳＲＡＣ「管理対象外に」 虚偽届は違反 - 朝日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
+   "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘 - GIGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GcTZlSEw0YnNXMG1OOEJKSWFlVXl5UVBaYVBmRDloc3JjeE53d19zTUZTMk84Z0llcE5BX2ZjdlNkVWVxOEJ6MzcxZWMtNE9YQzhmZ21tMFF2NHlveGdaeHozWGlyeUxPZTRPcnZzdE1KZw?oc=5",
    "publisher": "news.google.com"
   }
  ]
