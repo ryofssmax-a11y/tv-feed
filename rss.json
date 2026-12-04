@@ -1,106 +1,106 @@
 {
  "date": "2026-12-04",
- "updatedAt": "2026-12-04T01:45:15+09:00",
+ "updatedAt": "2026-12-04T18:05:42+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+   "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+   "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+   "title": "AWSとOpenAIが協力してFDEを展開へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+   "title": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
+   "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+   "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
+   "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？　第三者機関が評価を公開",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
+   "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "半導体開発サイクルを半減へ　アプライドマテリアルズが「EPIC」で挑む革新",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
+   "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1aFdteHB4Y1FDMVhDdzlLQXJhS2g3Zkc3dU1FUU9scnZsQklpbGp1c1pkbjN5Q0VaZTAtR0I3ZVpVWFlJV2plYWNtUTlNMm5SQjhKdVM4QXVzUHdzVXVPdExTcUQxTVRzOUE?oc=5",
+   "title": "生成ＡＩ普及が「不安」な子どもは７割超、最多理由は「デマや偏った情報を正しいと思ってしまうこと」 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pdW4wMTNNMW5GczlUQkRRX3hrSVZTT0NTNmhuMFlnRmNtSXd6c2RmczJsczNkY1NaZ1NRSnJYUURidXFFd0xkNEFlLTRjWmRzXzBZeXhTM0VYLTYxRVhOVGFSOWdkc005X3dfZ2RVUTlWazg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "AIで業務効率化しても「仕事のやりがい」は高まらない？ 実感者は半数未満という社員の本音 - Manegy[マネジー]",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JbDQwVC1Odmh6c0M4bkIzcU56VmNLMWI0cXotbXhTQS0wRC1vY2pIQXlKLWVYb05YX2x5Y0hOcXNLekg2dm01dDU2b1ZMbl9hTkVv?oc=5",
+   "title": "テイラー・スウィフトさん、生成AIから音楽を守るため「必要なことは何でもする」 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Z2dZN3VKQldCNDROVU9YaW92NXl6d29fV3g1QUNTanJjS0l1dHZQSEhQelRfZlEwS3NndVJBa0hXbE9IYlZIWHFWeVBxX0lWOEE?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "【生成AI活用実態調査】生成AIを使うWeb制作会社の85.4%が制作期間を短縮、一方で受注価格は61.0%が「変わらない」 - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EeHAyZFk0a2RhRkk3OURxeXRIc25KX2ZTTDVUbDNsMVc4MGt1MkY3X0k0SEI5aE1nM3M1Z2hRSWVHUllQYi1xdWFaekN1dTg4NWV5ckt4dGg0Um9YRGs0cFNwZlZGeDljbVpaNTdxR3BhQQ?oc=5",
+   "title": "生成AIに月12万円課金して年収2000万円…大手IT企業を1年未満で退社→タイで“ホテル暮らし”の25歳女性経営者が、AIに仕事を丸投げする理由（文春オンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uclhUUWgyLVZuNzZPNW1qeEMxNXpLQUN6dTljbkJ6RmFCOG5ZT3Y5RDVyZzBCTHJDNDhuNk5ibUtROGZlVmd6OGVKVmd3T2N0X0NtRzJrZE4tVXdxc2FxakJBWXIxUDhoVXdFX2lya0d3Y1ZseUFnUHBNandTVEE?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘 - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GcTZlSEw0YnNXMG1OOEJKSWFlVXl5UVBaYVBmRDloc3JjeE53d19zTUZTMk84Z0llcE5BX2ZjdlNkVWVxOEJ6MzcxZWMtNE9YQzhmZ21tMFF2NHlveGdaeHozWGlyeUxPZTRPcnZzdE1KZw?oc=5",
+   "title": "9割超が人とのつながりに「AIで代替できない価値がある」と回答。生成AI時代の意識を調査 - AIsmiley",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51Z3dFQS1tSW82TkpKZW1QWTV0Qkh1QkZLZUJBcVgtT1hKRmV2VC1icDVRZkdLWURWUWdvZFV6eGNRbmlUQ2pOaFVqZk00eVNDMDFlTV9uM3ZJaE5kWmh1YmJjUm51ZmM3REduNTJNY05FRHc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "ほぼ全国民が情報流出の被害者…生成AIの攻撃から身を守るため､じわじわ広まる｢脱ネット自衛策｣の中身 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrdWtWVTluUl9YTWM2M1dpSnJFbWgwcFJPNXBUd1B4WHdOc0F0WUl0bTRZUFFuRTgtSHVxc19CNlY5SGVzc1d6ampDR0FfYnlJUkxIUDV0R2Y0aFQtcTlZZURhanlQTTNDUTlDT0RKLW9EdHBmaUVHTHpabHZZUG8?oc=5",
+   "title": "「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVkdKdXMwRUpDM1JDT2xKS3RPbTVENE41RG5fd1REbjl5dWczQkVvaXRxLVVERWtDSjE4LV96VHpPRTBlaXZKalBnV0M0dU5WVVNaTHhVSXJ4UFEza1dycUZRRS05cVpHOEVrbkRWTVcxVXhYSjZjWGRBS1VsWFU?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "７千億円稼ぐ生成AI 「燃料」にされる人間の作品、作者の危機感 - 朝日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zemhPTmRqTUFGTG1GZFBRM1A5ZVRKRWN2aXd2WUJmMnJxUnFuWFJ4MjM3VWg5YXdST2E0TXV2Z1JyVWxhNkwydjA1RDktTHRtWXNmcjJPTXJNVHE2S3VkZEdxTzlzRWM?oc=5",
+   "title": "東芝、知財管理サービスに生成AIとの対話でアイデア創出を支援する新機能を追加：知財ニュース - MONOist",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWkZTb3JlNUVScXI0eUY4WGFpMEE0ZkJOck91b3VYZ2FKcWQyQVc1WjVxYk5Ielc3aE93NzMzQWU5N3A4MGlWdnlMZXh4Q25RdXF6aWVoWl9CUzdsa3hOWkdXODliTEhIbnNZWDByNA?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "街に広がるAI画像「まずそう」「萎える」? モヤモヤの正体は - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zTGFEMjRnbHl2VElBYzhEU0hISTJoWUxzR0dZZUVWVkE2TFhySXZvazZoelJ1eTcwS21PWFJWTFQzRDZGQWd0ZXJrZnJ0SnhaNWowTEY4ZF8wWU9hZUtJbGdSaFdpZm5R?oc=5",
+   "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "セキュリティと使い勝手を両立 生成AIが変える自治体のサイバーセキュリティ対策 - 日経クロステック Active",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NTnpzNHh1WUtsSHo2cDF0S1ExSXo0ZzZmZVVaMHctOWxORnptaWF6RGczN2xidGRhLTFLMjRWYTRVcDJlRkFvZ0VzUGU3ekVfWFkzUVcyVk9VbTB1TmcxSGZiQ3RDQQ?oc=5",
+   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「ZOZOTOWN」が商品選びをサポートする生成AI機能を実装、素材の特徴や類似商品の検索など購入前の疑問や迷いをAIに相談 - ネットショップ担当者フォーラム",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiS0g5NU5DQkZlYU5NZWFKRE1OcFNWTEFLaFFJTUwyeHMwT3lLQmRoa20weUtEcmdjQ1FsRkx4SWF6RjdEMzd2RXFpVGZ6SDd1Ny14XzF0UDBCblBD?oc=5",
+   "title": "【ウィブル証券】日本初 生成AIとの対話から注文執行可能に - 株探",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4aUlhUk8zZmRLSFdGOHV4anNVWElsSjhjTm1VbXFDaTVqblVDZ25vRGtfd3VqRjYzbG5VU09MMWY3WC1Na2VqOXEwXzJTeGd5RFR5Z1ZORGVOc1MwWmdoUnVB?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "栗山高が奨励賞を受賞 生成AI活用で学校祭のDX推進 - 北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oaDJJZ0xzMzJScENaOGs5eVk0S2JZUmI4c192TWRNYVJfWlZVMkQ2dEpHWHp6aEhzakM2eGdrMmlUU1ZzQU9FUlFVUERfeEQwY1F6azgwTmppQQ?oc=5",
+   "title": "データ整備で誤解釈防止 那覇でフォーラム生成ＡＩ - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQnV6Z1NwTndHQ3FweF9MNVFkUXppbnNMdlU0b2h3NFNVV0p3UnBYUS1NSmw4bUwteFZfOWJmWjdlTGRhRG5kVWd5aVBBcUhQUHM1cEtORndfX0xKbThFeDZB?oc=5",
    "publisher": "news.google.com"
   }
  ]
