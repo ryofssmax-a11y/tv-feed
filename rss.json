@@ -1,8 +1,18 @@
 {
  "date": "2026-12-05",
- "updatedAt": "2026-12-05T03:14:19+09:00",
+ "updatedAt": "2026-12-05T10:11:13+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
@@ -44,48 +54,28 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "生成ＡＩ普及が「不安」な子どもは７割超、最多理由は「デマや偏った情報を正しいと思ってしまうこと」 - 読売新聞",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pdW4wMTNNMW5GczlUQkRRX3hrSVZTT0NTNmhuMFlnRmNtSXd6c2RmczJsczNkY1NaZ1NRSnJYUURidXFFd0xkNEFlLTRjWmRzXzBZeXhTM0VYLTYxRVhOVGFSOWdkc005X3dfZ2RVUTlWazg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能 - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BaFpxcVI4WTYtN1Z5bFFvRWFsSUVmRm9HWmlsLWVIQW1qQ2dsbWlpZVVsZl93eE5WQ3k0SVFOTmtkdkRoQ3lYZ2dtSzFOcU9heE1OUENrMFY4c1RzVk00?oc=5",
+   "title": "生成AIに月12万円課金して年収2000万円…大手IT企業を1年未満で退社→タイで“ホテル暮らし”の25歳女性経営者が、AIに仕事を丸投げする理由 - 文春オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WVXJpdmV5ZGgydkxKbVU0LWk5cW1wQzR5Z3hUT3F0OVJjb2RtVmhMUl9ZTG4tZWpENXc4UUllNE5ibm01dXBrMGZIZw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIに月12万円課金して年収2000万円…大手IT企業を1年未満で退社→タイで“ホテル暮らし”の25歳女性経営者が、AIに仕事を丸投げする理由（文春オンライン） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uclhUUWgyLVZuNzZPNW1qeEMxNXpLQUN6dTljbkJ6RmFCOG5ZT3Y5RDVyZzBCTHJDNDhuNk5ibUtROGZlVmd6OGVKVmd3T2N0X0NtRzJrZE4tVXdxc2FxakJBWXIxUDhoVXdFX2lya0d3Y1ZseUFnUHBNandTVEE?oc=5",
+   "title": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "東芝、知財管理サービスに生成AIとの対話でアイデア創出を支援する新機能を追加：知財ニュース - MONOist",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWkZTb3JlNUVScXI0eUY4WGFpMEE0ZkJOck91b3VYZ2FKcWQyQVc1WjVxYk5Ielc3aE93NzMzQWU5N3A4MGlWdnlMZXh4Q25RdXF6aWVoWl9CUzdsa3hOWkdXODliTEhIbnNZWDByNA?oc=5",
+   "title": "200年で築いた写真の「真正性」 生成AIの画像あふれ揺らぐ信頼 - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VODNLaW5NVzl2OWZheGp4SW1VWGRlVGVtY0JsYTlMTUlXc0U2NEdTb28zU1IzQkluZzRucWwyblQtUFBlQnhLTWcwVE5sYVBSZHpicFhaZlBwdDdPc2ROZDBoVEs0a2c?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "テイラー・スウィフトさん、生成AIから音楽を守るため「必要なことは何でもする」 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Z2dZN3VKQldCNDROVU9YaW92NXl6d29fV3g1QUNTanJjS0l1dHZQSEhQelRfZlEwS3NndVJBa0hXbE9IYlZIWHFWeVBxX0lWOEE?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "『VIVANT』の生成AI活用、TBSの3人が明かした舞台裏「AIはガチャ」【The Beyond Series: The Next Canvas】 - GAME Watch",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xN3RFR291ZGFKSDlCbkVPbHc5dDMtZWZDX19xS1Ztb2E3UzVYQ2pvZ0w5d3BiZk9udVhqalpCQS1JZEprZUNhSHZlcGtMS2lMZ0d4TVppUGU1cXM4RHcwYUFfZEp4M1Js?oc=5",
+   "title": "なぜ生成AI時代にあえて「技術書」を読むのか？ 高年収エンジニアの時間術：特選プレミアムコンテンツガイド - TechTargetジャパン",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZakJHNGdHckFhRjBURXhKTm1GZzRQRDBMeWdDRUZPUmJuVEprOUVDOVROU3Vta1RpZjQtNDR2aGRJYzFraWVrNHFCMW15QVJuTGppQlF1RmIyVWVQWTVpMWRseDlCMXRDMkg2OGFSYjE?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +84,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "【ウィブル証券】日本初 生成AIとの対話から注文執行可能に - 株探",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4aUlhUk8zZmRLSFdGOHV4anNVWElsSjhjTm1VbXFDaTVqblVDZ25vRGtfd3VqRjYzbG5VU09MMWY3WC1Na2VqOXEwXzJTeGd5RFR5Z1ZORGVOc1MwWmdoUnVB?oc=5",
+   "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "セキュリティと使い勝手を両立 生成AIが変える自治体のサイバーセキュリティ対策 - 日経クロステック Active",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NTnpzNHh1WUtsSHo2cDF0S1ExSXo0ZzZmZVVaMHctOWxORnptaWF6RGczN2xidGRhLTFLMjRWYTRVcDJlRkFvZ0VzUGU3ekVfWFkzUVcyVk9VbTB1TmcxSGZiQ3RDQQ?oc=5",
+   "title": "テイラー・スウィフトさん、生成AIから音楽を守るため「必要なことは何でもする」 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Z2dZN3VKQldCNDROVU9YaW92NXl6d29fV3g1QUNTanJjS0l1dHZQSEhQelRfZlEwS3NndVJBa0hXbE9IYlZIWHFWeVBxX0lWOEE?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "『VIVANT』の生成AI活用、TBSの3人が明かした舞台裏「AIはガチャ」【The Beyond Series: The Next Canvas】 - GAME Watch",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xN3RFR291ZGFKSDlCbkVPbHc5dDMtZWZDX19xS1Ztb2E3UzVYQ2pvZ0w5d3BiZk9udVhqalpCQS1JZEprZUNhSHZlcGtMS2lMZ0d4TVppUGU1cXM4RHcwYUFfZEp4M1Js?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "【ウィブル証券】日本初 生成AIとの対話から注文執行可能に - 株探",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQzR2cVFiaGJGUHE5UTdpd2JxWjkyd19mRUhlRi1QQjVOems1NnBsakFBdEphRmIzNjdWaFlpT1VKOVkxaW1Nd3BFUlBxVnA0Rmc?oc=5",
    "publisher": "news.google.com"
   }
  ]
