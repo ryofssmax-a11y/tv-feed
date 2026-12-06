@@ -1,8 +1,13 @@
 {
  "date": "2026-12-06",
- "updatedAt": "2026-12-06T03:37:00+09:00",
+ "updatedAt": "2026-12-06T09:45:42+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
@@ -49,18 +54,18 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tN1lJcFRiVXExaTRyd2FpcmxhbnRsckk1bmtCVFpEb3NrbWRjMVctdU1kVjdrbkFNWWZ3RUNWOG9qaGRCdjJaMzk3UzBsUjBwV3BrSmFpZEFaMVBBLVNzRlhrS05VdGg1alE?oc=5",
+   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能 - GIGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BaFpxcVI4WTYtN1Z5bFFvRWFsSUVmRm9HWmlsLWVIQW1qQ2dsbWlpZVVsZl93eE5WQ3k0SVFOTmtkdkRoQ3lYZ2dtSzFOcU9heE1OUENrMFY4c1RzVk00?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「AIでエンジニアは不要になる」はもう昔話 5割の日本企業が採用数と提示年収を引き上げる理由 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMm45M1psSk9tb0VCM2FNdVBuMUhDNDg0TVJWVG5FSlhXVHotekE5NWxIY3NOaUpUVUpCRkJwcVJMcnF5dzZhZ1RqaElRV0tMTmN6aHo5bHNyTVppVklOd2VzUlJMS1RTVmVZRXRkd3VXdw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -84,6 +89,11 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "■１５日、生成ＡＩセミナー - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YamZBNmtBMVZ4MVZhNXN5SHBhWFp1TWNTcHFpQmlCOGNqUGRTR0paTV9NWmx0MHBJcHpmX2JSbUpoY3JkYk5Ob3BDYUxMX0h6a1RpdHA0YWJaNFpCWEhkNw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "生成ＡＩ普及が「不安」な子どもは７割超、最多理由は「デマや偏った情報を正しいと思ってしまうこと」 - 読売新聞",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pdW4wMTNNMW5GczlUQkRRX3hrSVZTT0NTNmhuMFlnRmNtSXd6c2RmczJsczNkY1NaZ1NRSnJYUURidXFFd0xkNEFlLTRjWmRzXzBZeXhTM0VYLTYxRVhOVGFSOWdkc005X3dfZ2RVUTlWazg?oc=5",
    "publisher": "news.google.com"
@@ -91,16 +101,6 @@
   {
    "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "Google、「AI検索」からサイトを除外する方法を案内 通常の検索結果はそのまま - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZQXFhWUhGeTZlNWF3cldrN1lGdGVUbjlvR1AzS241ODhkNThzZ2NjVzV2MVVwaTROSFUyeDJrdTdiUkptUGgtVk1YejJ4NzFvS3c?oc=5",
    "publisher": "news.google.com"
   }
  ]
