@@ -1,8 +1,38 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-07T02:38:15+09:00",
+ "updatedAt": "2026-12-07T08:53:42+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「書ける言語」はもう武器にならない？　元ニコ動のエンジニアが語るAI時代の生存戦略",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発　開発期間50％減、中国銀行の内製開発戦略",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
    "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
@@ -24,36 +54,6 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AWSとOpenAIが協力してFDEを展開へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
    "publisher": "news.google.com"
@@ -64,13 +64,18 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "徳島県内の小学５年生が生成AIを使って夢を発表 「ドリームピッチコンテスト」で言葉にできない思い伝える - 徳島新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaW84RlBSQzlDdnBtenA4ODZReXBaZ2VfTVRvcEE2WVNtbUR2NGR6M1dTd2t1YnJYVXIyejFNQlloRUQwSklGSU9aWm5HUk9TVE1sem1n?oc=5",
+   "title": "生成AIは儲かるのか？性能が上がっても「月20ドル」のまま…Netflixより高い解約率と企業より利用者が得をする構図 - JBpress",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZkhQVVVaOFIyWVFhVk80eFpNOWRzdkdERXJQVHRBSU9hWUVTRF9IaW5MY2JTbkZyblNZdzRteURsRVNTUWJVclpPRlRkbU4yN1NRQmx3?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
+   "title": "【特許】Google、生成AIで質問を分割 無駄な検索省略 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlNaG12MjJ0cEs2OHpvZ0gxdWRicUdEUDg1RlVyNnRuTm1OMTMxTnRBVjZkWHo1TUExbmY1YWtnaUt4a3JuYURIeExBX3drc0o3Tm9ucXYxLUxia0h6RzR6dU5xcFhwNEU5akVLaWlIYnFwUm5PaVhJRlhYTkRSc2lRVXRTV1U?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIはRFP作成に有用だが丸投げ厳禁、システム構築の目的は自ら定義を - 日経クロステック Active",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUFrR0xxRDN4X2VIWVoyS1RkMC1nLXBMR0VhcHhDVDllQWtvUkFlSkMtZzNRMm83SEJtYVRTYzBBZkQ3c1R1NVpYY1dVNnZ2aVR1bWdDMEVDazZQUTRqSzROMV9YRWVOMHRIbmFsR0k0Y05wSlJ5dS1PaXhueFZxWW5uN0M3Zi1hNUhRWDNKM1RMbU0?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,28 +84,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "アリババ、約3倍大きい自社AIに匹敵とうたう小型AIを公開 100万トークン対応で商用可 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15ZndjZ1R3VThlVDdOZkxkRnpxZ3BCZENlaVpmaDJfUGt2ZHFFVENvSWUzZDFyLUZXYWdZNVFVX2NwWmo4cms3MmM4amVGdjZVUUU4?oc=5",
+   "title": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代の組織・人材育成やガバナンスを議論 - クラウド Watch",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14ZmVDc1lwaE1aY2p5TDRjek5lNGxSN2pTRUJEZWZoWTJnX2lRTHhkZjhfVmowVEY1aFNZNTJHYlMyR2pKWk4yT2JkeEg1b2k2VDdEcl9HQlpqaktwTmtxTTdSenJ2X2M?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "なぜ生成AI時代にあえて「技術書」を読むのか？ 高年収エンジニアの時間術：特選プレミアムコンテンツガイド - TechTargetジャパン",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZakJHNGdHckFhRjBURXhKTm1GZzRQRDBMeWdDRUZPUmJuVEprOUVDOVROU3Vta1RpZjQtNDR2aGRJYzFraWVrNHFCMW15QVJuTGppQlF1RmIyVWVQWTVpMWRseDlCMXRDMkg2OGFSYjE?oc=5",
+   "title": "BtoBの情報収集、生成AIが検索広告を上回る！ マーケターの8割超が業務で利用【メディックス調べ】（Web担当者Forum） - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnNKamhJZXNaejQ5ZTlGeFdIbFQ5OGE2NkpVLXpQeG15aXFxUm02YjhHV2d2eHp2bC1KLWJwbEdKY3lsMDlHMGZablZlZzlBWmZaNnBFM25XWjZ0V25KSnhOSmVvVmM4ZEgtZlhpNUZtLUVTZHRISjlOb1RMMThvZmE0X0cxR0pidE40WFpXRXp3aVFsMk1QallCdjI5dnhncUFRRkZ1aV9uY2s?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】 - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PNkpOemtuS0p5VTh6d2dmMjRtSlBiOFJoeXBWcTdMV2pDSUhDbVdTSEllaFIzY2JaQ3drNkpORXAyeFZ6MmM0NTlaeHg2ZTFjbzdQYmpJbGhYNHZacDZXcm1ZWjM2WExuaVE?oc=5",
+   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "テイラー・スウィフトさん、生成AIから音楽を守るため「必要なことは何でもする」 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Z2dZN3VKQldCNDROVU9YaW92NXl6d29fV3g1QUNTanJjS0l1dHZQSEhQelRfZlEwS3NndVJBa0hXbE9IYlZIWHFWeVBxX0lWOEE?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
+   "title": "【神アプリ量産】Claudeに頼むだけでアプリが完成、Install as appがスゴイ - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BNTEtVTB3cGxkQ3VzbXdMbDRfOGd5RWJIdG1RLVozQW91a1VhVGNVMzR5cjlhN3ZvQkUzNzB3OUpiT3Y0RDRZZzhzamdmRl8zSW5r?oc=5",
    "publisher": "news.google.com"
   }
  ]
