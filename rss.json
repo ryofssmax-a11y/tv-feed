@@ -1,8 +1,13 @@
 {
  "date": "2026-12-06",
- "updatedAt": "2026-12-06T09:45:42+09:00",
+ "updatedAt": "2026-12-06T17:30:29+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
    "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
@@ -49,28 +54,13 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能 - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BaFpxcVI4WTYtN1Z5bFFvRWFsSUVmRm9HWmlsLWVIQW1qQ2dsbWlpZVVsZl93eE5WQ3k0SVFOTmtkdkRoQ3lYZ2dtSzFOcU9heE1OUENrMFY4c1RzVk00?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「AIでエンジニアは不要になる」はもう昔話 5割の日本企業が採用数と提示年収を引き上げる理由 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMm45M1psSk9tb0VCM2FNdVBuMUhDNDg0TVJWVG5FSlhXVHotekE5NWxIY3NOaUpUVUpCRkJwcVJMcnF5dzZhZ1RqaElRV0tMTmN6aHo5bHNyTVppVklOd2VzUlJMS1RTVmVZRXRkd3VXdw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "200年で築いた写真の「真正性」 生成AIの画像あふれ揺らぐ信頼 - 朝日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VODNLaW5NVzl2OWZheGp4SW1VWGRlVGVtY0JsYTlMTUlXc0U2NEdTb28zU1IzQkluZzRucWwyblQtUFBlQnhLTWcwVE5sYVBSZHpicFhaZlBwdDdPc2ROZDBoVEs0a2c?oc=5",
+   "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 - テクノエッジ TechnoEdge",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5icWFyRDRSaEZ4cEZ5VUpNMUxVemw3S0FCOG9IMUxVVUhfMFQ2enc0NWlIbFNLaUhHdGVOQnJmejNEc08yQU93cnZiNHJPWnBINW5WREF6NE45ZUxQWE55bzRyWENjWTA?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,8 +69,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "【あなたのdotsを優秀なAI秘書に育てる】世界解禁したOpenAI「dots」ビジネス活用術(2/4) - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IcFN1SVpyZGxqX3BFdVNVQ19kcEExMFpORTdmOTU1aVFuRGpvOEdPa3ZVTlc4d0RsNE9UcEdtTGsybUJoVW9uSE9uU0JLaDRVSXJWd2dnYkY4VGRE?oc=5",
+   "title": "「AIでエンジニアは不要になる」はもう昔話 5割の日本企業が採用数と提示年収を引き上げる理由 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMm45M1psSk9tb0VCM2FNdVBuMUhDNDg0TVJWVG5FSlhXVHotekE5NWxIY3NOaUpUVUpCRkJwcVJMcnF5dzZhZ1RqaElRV0tMTmN6aHo5bHNyTVppVklOd2VzUlJMS1RTVmVZRXRkd3VXdw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +89,18 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "BtoB企業の88.3%、問い合わせフォームで生成AIの影響を計測できず EXIDEA調査 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIS2RBSzliSWxMcDh1ci1PLXJYcG56dU1YLU5McUE3bENxX2JGdnJHM1hYQnpkcllra2RUeHBhMWpRSHpvQnJIdWhEZTNDQlk1VXh0N2lVa2tXRXY4MHNUcXBCTDFOTXg2a1BjZmhB?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "生成ＡＩ普及が「不安」な子どもは７割超、最多理由は「デマや偏った情報を正しいと思ってしまうこと」 - 読売新聞",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pdW4wMTNNMW5GczlUQkRRX3hrSVZTT0NTNmhuMFlnRmNtSXd6c2RmczJsczNkY1NaZ1NRSnJYUURidXFFd0xkNEFlLTRjWmRzXzBZeXhTM0VYLTYxRVhOVGFSOWdkc005X3dfZ2RVUTlWazg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
+   "title": "アリババ、約3倍大きい自社AIに匹敵とうたう小型AIを公開 100万トークン対応で商用可 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15ZndjZ1R3VThlVDdOZkxkRnpxZ3BCZENlaVpmaDJfUGt2ZHFFVENvSWUzZDFyLUZXYWdZNVFVX2NwWmo4cms3MmM4amVGdjZVUUU4?oc=5",
    "publisher": "news.google.com"
   }
  ]
