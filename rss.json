@@ -1,8 +1,28 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-07T08:53:42+09:00",
+ "updatedAt": "2026-12-07T15:07:36+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
@@ -34,26 +54,6 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
-   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
    "publisher": "news.google.com"
@@ -75,7 +75,17 @@
   },
   {
    "title": "生成AIはRFP作成に有用だが丸投げ厳禁、システム構築の目的は自ら定義を - 日経クロステック Active",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUFrR0xxRDN4X2VIWVoyS1RkMC1nLXBMR0VhcHhDVDllQWtvUkFlSkMtZzNRMm83SEJtYVRTYzBBZkQ3c1R1NVpYY1dVNnZ2aVR1bWdDMEVDazZQUTRqSzROMV9YRWVOMHRIbmFsR0k0Y05wSlJ5dS1PaXhueFZxWW5uN0M3Zi1hNUhRWDNKM1RMbU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xVFdaa1lZVVFHaXpKM3lXNnlVdWl2bWxzd3JrNnNlT0dZazFld0ppeXc4LXJDRjctZjdHSlBic3R2NHpqSzVudUM2b0RyeGdkOWgyY0R1aExnZFlSLXZPYXNURUF0amt5a3c?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI絵コンテ作成アプリ「MetAI Ekonte」登場。声やテキストからオフラインで生成 - 株式会社インプレス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzenA0NnBha0JnU0lleS1OVWUtRkI4T0I2bTVHdjluT0VWX0hOUXBGSWdYZTNseGc5U2g4OXFmcUVUbF9WTXVxS212XzdZYWRkV0liT2wxaktud1AtU0RucGdMQQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”：ちょっと昔のInnovative Tech - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XUVh1d05WSzF1Vk1oU3hGRDB6bjRSQWVVeURqRGlRQ0VjNXFZbHlveEllU3NKXzR4SjgzQ0xXQUdSTmY0cXlHT1hvZjlDSkJTcGdOQmtzZ0dUdGx1ek1mcFVBenVmZUdFREE?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -84,23 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代の組織・人材育成やガバナンスを議論 - クラウド Watch",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14ZmVDc1lwaE1aY2p5TDRjek5lNGxSN2pTRUJEZWZoWTJnX2lRTHhkZjhfVmowVEY1aFNZNTJHYlMyR2pKWk4yT2JkeEg1b2k2VDdEcl9HQlpqaktwTmtxTTdSenJ2X2M?oc=5",
+   "title": "社員7名が生成AIの業務活用に着手、12月から経理部門が第2期へ──株式会社if、カドヤ不動産の生成AI研修 導入事例インタビューを公開 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vcnYtd0NjdDhfa1FrZjVvYW8yNzdST2tGT2N4V05pWUZEYTVoRl8yclU5dzVHQU9HQi1JMkRGc0tsVHA5c3NYcHRFazRaOHJwLVo5Z0hibS1YbTBGVnoydk1JV091MlZsZnc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "BtoBの情報収集、生成AIが検索広告を上回る！ マーケターの8割超が業務で利用【メディックス調べ】（Web担当者Forum） - ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnNKamhJZXNaejQ5ZTlGeFdIbFQ5OGE2NkpVLXpQeG15aXFxUm02YjhHV2d2eHp2bC1KLWJwbEdKY3lsMDlHMGZablZlZzlBWmZaNnBFM25XWjZ0V25KSnhOSmVvVmM4ZEgtZlhpNUZtLUVTZHRISjlOb1RMMThvZmE0X0cxR0pidE40WFpXRXp3aVFsMk1QallCdjI5dnhncUFRRkZ1aV9uY2s?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【神アプリ量産】Claudeに頼むだけでアプリが完成、Install as appがスゴイ - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BNTEtVTB3cGxkQ3VzbXdMbDRfOGd5RWJIdG1RLVozQW91a1VhVGNVMzR5cjlhN3ZvQkUzNzB3OUpiT3Y0RDRZZzhzamdmRl8zSW5r?oc=5",
+   "title": "CTC、金融機関向けクラウド「C-NOAH」に生成AIの社内問い合わせ対応機能 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ldl9GbXlpLXdGTWlpc2VnT01yc2h0VlZRVDlJMGNSNmkzUDVWWHZIVVE2WkxCQ2RYMWFIVm13YWMwcHdDUVdDdEJYX0hpb0hIQjZwN1RZanRDTzI3VUVTbg?oc=5",
    "publisher": "news.google.com"
   }
  ]
