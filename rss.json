@@ -1,56 +1,56 @@
 {
  "date": "2026-12-08",
- "updatedAt": "2026-12-08T05:01:34+09:00",
+ "updatedAt": "2026-12-08T15:49:43+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "「目を見て話す」卓上AIロボット、国内クラファン開始　表情は1000通り以上、声や性格もユーザー好みに",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003788/",
+   "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+   "title": "AIで「ABC予想」も証明か　Anthropicの数学者がXに投稿　リーマン予想に続き",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
+   "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現　「ChatGPTforce」発表",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+   "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+   "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+   "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+   "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？　裏側で進むIT基盤刷新",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+   "title": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「書ける言語」はもう武器にならない？　元ニコ動のエンジニアが語るAI時代の生存戦略",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+   "title": "3万円のAIサブスクで最もコスパがいいのは？　米企業が試算",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+   "title": "AIの費用を成果に連動、予算枠で支出も制御　Zendeskが新料金",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
@@ -64,8 +64,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "“生成AI不使用”掲げるショーケースの運営、一部にAI使用を実質的に認め謝罪。「もう一度チャンスをください」―イベントのアートやアニメはすべてボランティアによる制作（Game Spark） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QbWcyMV9Fc3lra2tvdmxQZmlCNmNHZnFHVXhaNlNCQUM2cHRYUkRCSGxwU0RMQ0tHYTQwMG9oSlBPOUh3aGVCYlgzSk96Y1ozQWtmWk9hbkhEd2xDVFJVcUdvNl85c2VxaXR5WTZFUHBHNF9uRmRQMnlfbVRoNXc?oc=5",
+   "title": "AIエージェントが勝手に10万円の宿を予約したら払うのは誰か？Museの利用規約と自動決済に潜む責任の空白 【生成AI事件簿】利用者に重い責任を課すMetaのMuseとVisaの規約、購入者と販売事業者が今から備えるべきこと - JBpress",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSFE1TUhjUXNoTzdjcmFFWGUtbVJJM1R4S2hwN2JuZTFuaHEwUXAzaDdmbC1GWm16MktKVTR5Y3NSRWRlaWtHTmtXVnozSEFjdW9LM3Zn?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -74,33 +74,33 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "イベントレポート：GIL Global: Japan 2026 生成AI時代にこそブランドが効く理由――「花火」から「たき火」の経営へ | CCL. - 日経BPコンサルティング",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeVNMbWJfQkkxNGl1dUtvTW9DeEJ1eUwtV2RmbkN5eER2M29JUXlWSUVaUnhwNjc1aU1nalEweTExcmhlTVZwa29YVmsxbHQ1bG02a2kxUk43SlVFcjFaZQ?oc=5",
+   "title": "【関大中等部】生成AIを活用した「絵本プロジェクト」で創造性、英語学習の主体性、ICTリテラシーを育成＝中学受験特集 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsYngzWmhaZGY1aWQ2THg0b3E4dXJBT2g2eWQzZXM2QVdybDVrTnJBYlpFS0hNR3M3ZFdqLVNCb0wwLWd4Q1BPSDRyYWRZMmthd2JfY1VqdEp2TjJ6UDRtbDRWSnc1TkUzaG1JODF0a09zTUNYbUc2XzZTZmg4WU0?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIは儲かるのか？性能が上がっても「月20ドル」のまま…Netflixより高い解約率と企業より利用者が得をする構図 - JBpress",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZkhQVVVaOFIyWVFhVk80eFpNOWRzdkdERXJQVHRBSU9hWUVTRF9IaW5MY2JTbkZyblNZdzRteURsRVNTUWJVclpPRlRkbU4yN1NRQmx3?oc=5",
+   "title": "AIが高めるキャリア不安 仮説を立て考え続ける力、育ちにくく - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoWkRUYzctRWpXd2tiVVVjZFFjSW1PYTRVYUZ3LWpGZFNUWjNDWGRHNEdkLXNkVmZmdDBOa3NfVFhwdENjZDdvUHp4dmZ3SXJnZ3czN0pGbmFiVVJxTC1CbVdSVUlrTlRKQ3VqVQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "【特許】Google、生成AIで質問を分割 無駄な検索省略 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlNaG12MjJ0cEs2OHpvZ0gxdWRicUdEUDg1RlVyNnRuTm1OMTMxTnRBVjZkWHo1TUExbmY1YWtnaUt4a3JuYURIeExBX3drc0o3Tm9ucXYxLUxia0h6RzR6dU5xcFhwNEU5akVLaWlIYnFwUm5PaVhJRlhYTkRSc2lRVXRTV1U?oc=5",
+   "title": "フロスト＆サリバン、生成AIによるブランド評価を数値化する指標「Brand Index」を発表 - MarkeZine（マーケジン）",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTMnlnU1NwYnotMk0tbEpUeEJ0TDhyblp6bUJ5bFNFU0dtczJoUTNuR2hWZ2Z4X3FVNVk0dkpFRVZkUTVyMUpweWtRQ0hSR3M?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "BtoBの情報収集、生成AIが検索広告を上回る！ マーケターの8割超が業務で利用【メディックス調べ】 - Web担当者Forum",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRXNFQlVaNXRaY2VMT2NFaDVSMGFKWVdYNmRkckdYYXFNMk5FWjFmT0tnQllWbHBVd09wUHRUUWFKdGVzdktUWGRsNDd0b3M2Nl9LazRwb1VienM?oc=5",
+   "title": "小売業向け生成AIサービス「ChatSense 小売」リリース(2026年12月8日10時0分) - 大分合同新聞",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWYVBucmxEa2N4WDRuX3plcFM1ZVZIQ0U4OEh4M0Uwb1BhV0xiMklyUVNTQTBZYzBKbWNCWFpYRkRpdXZPYkk0MHVLVlo0T3VYRkZZdm1lMm1tWXhMYko3TzZZbVJfREdDWXRVbkJn?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "ウィブル証券、日本で初めて*生成AIとの対話から注文執行が可能に - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TV3NJcm5PRm5JWWZLVWNHVU93d0tpQ3Z1UGlNU2k3bFN3SURycHEyZDFKMTNTTHE1QUduZXZXLWdSRXdfQlNXTUtGT29mMnRhUUlSV0N2cEFaUXNfbmtmcmlHQ3dpNmg0YkVtRV9UQkxYUQ?oc=5",
+   "title": "AI生成の数学論文700本超、オープンAIが公開 賞選考に影響も [AIの時代] - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITjZEemRYNy03OWJIYzhnd3I2REFKaHVpWDNCZWxJOG1jUlJsSWtHT0c4TmZfSTNzMFRRU0JfYVJpRVdxejN6a0dlQ3JBS3Rta1pzUkcwQlMzNi02ckY5d3FZeWhsT1k?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "Ado、生成AIを使ったファンアート等に注意喚起「クリエイターの方々を傷つけることになります」（日刊スポーツ） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LTWticmdud3IydkFoUG1wVVpJakF2ZFozWFZnc0Y2N2xiNG9LNEFqVGJFMFZaWnE2Z3MtXzROR2RCUzIybnJDTkF2eVpKS19PNnJVNk5hY1hqYVhhYnRZaVE1dkxDOW5qUWtfNFc2aHRDTWc2WUZrWFdPNWpPTVk?oc=5",
+   "title": "週刊生成AI with AWS – re:Invent 2026 特別号 part 1 - Amazon Web Services (AWS)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uLTFCSkR2S0VRc2hXN3BiNDc3OEtLYy1HRWVVZ3lsTUgtUXhSVVU5QXRkcFhJTkpSMHNCbmRKM1NULThrUkM3SDdZZnBOM19OaGtubHZEYzMwVjltUTZBSnhQaE43aUtKWW9v?oc=5",
    "publisher": "news.google.com"
   }
  ]
