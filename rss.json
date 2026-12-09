@@ -1,8 +1,28 @@
 {
- "date": "2026-12-09",
- "updatedAt": "2026-12-09T13:13:48+09:00",
+ "date": "2026-12-10",
+ "updatedAt": "2026-12-10T03:13:13+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
@@ -29,28 +49,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Anthropic、「Claude」での暗号解読を禁止",
-   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
@@ -59,8 +59,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "グーグル画像生成AI「Nano Banana 3」登場間近か（アスキー） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZT0tfU285NWNSWkg3c1Qtejk5cUlVN1MxOU5nMEhFYkZtSjZ1Y1lTQ2UwdXJtamR6Q0ZXaW1KYS13bVk3eXcyVmViZHhSa3FiQ3R0a29lbUdyUTh0cnJMeFdFcEY4Njl1SFBqSmF6UDFLX2hjRno2TndQS29YMjA?oc=5",
+   "title": "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 - Impress Watch",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50NXJrVlBYS3ZROV85MHBNUW9Sd1EwOXloREFsS1lrZTBvMVlmM2t5MEU1U0VxbFlHdHI5R25QaUFXS0p4RnNUUTJxTkZvYW84VURlZ3BLMGZDVjl1TFBtSUJLSTA?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -69,28 +69,28 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較 - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KdllBYWdOU0RnWGZ0YU5PSDdYZ1lJejNWeTExSXRzOG5TS2NFMHNNUTVyalVzMmNlLVJIMTZBemxPRlk2b2tnZF9oa3V6VEIzU1NDTzkwTDdmLWs3NngzMmJsSGp6YTNZNkNYQ0FnNWJjbFE3?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！ ～「AIライブデモステージ」を新設。最新のAI製品を見て、 触れて確かめられる2日間、12月15日・16日に新宿住友ビルで開催～ - AIsmiley",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84WjJjd2EydE12VXFsQmhUSFNpVEhOYnM2MVJYREt2Ui00S0ZfR1FjbWZOVmcxdklhSEJPNWFLVXg0S3ZVSGpWU1VxLWlGdVBMVW0yckZHYUt5aHZnaklqTEs5NA?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？ - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ1U5QmxOMDJWM3QxUExuZjlMYTZjQ3BEcloxeEVQSUNpLUd0N3llYmVabUNDbUhQZWMyaTlRSXNUUE9XdDVmYTZaUmc1Z2hMYVdhZjdMa3NGdWhxcm5FZ3FDemg2c3hRMjdCZllYNV9FUQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには - 毎日新聞",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PMnR1WjhmRmlGVnRwa2Fkbk00ZGpTbmdnblRBanluOTBxUDhVZVdjRkNJNUYtMzIwaW1leGcxNmdpRE1Ib0c4VjlrM05CVHNVdm5pckdRNTZncEdmdk1hVnZ1MF9FQ2Zv?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "奈良県庁での生成AI活用で職員1人約4時間の労働時間削減 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41V0hkcWZqajYyZTRnSGVvRG5JX05BZVp1eXJidHRxdWRCTTRKZ2JkOHhwTTlwc05zT19DdUdfLU9aZ0tIMUducVg0OEl1c0M2TjUyUG1ROWV0dkFnTm1J?oc=5",
+   "title": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？ - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRUVBRmdJWjBkOFZpOGxDNkJWdU9SNjhBM2lFOC1XdUY1M3hBdExwQmpxc0VsSi1EaUE5Y3ByWk56TmxTeml6Q1o3dkFkb0QySFJqYjVNVmFLRlMzOEozSFFPSXZqQXdoZEF1ZkRCQTNpUQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県] - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUVZiNGU4YmVERXhoVXdveHp0SDZRNE45VVhhbTU0bGdPNWhRbTFlSmduYUZ0ZEFkZlJqMFV0UDdhcHJRSXp6TjMtRUs3U0t4WTJsbkl1ODVYaXFhcEdLTV9DYldTVjQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWDlxdHZfcEVEM0E0Ung0RWpxcW94a2t1anE4Sm5RRlJIYXhGa2pnSGh1SXhNbC1MOVhEQjhqMXpaMG4xZDM2Ni04T1JNSUNvaXllb2NIZmJzX3BfN3c1bzNQQnA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "1年半後、職場のパソコン消える？ 「生成AI活用は道内一詳しい」米沢さんに聞く - 北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWTJUN3dWMWIzMlFNT2lFaGlyQlp2ektTX0FQeXN4b0ZoSFpXLXkwNTBPNzAwVy1kNEFTUXduQ0ZuNUNsdk5LNE1vV3FVTjB1QklGcXNEMm5Ldw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -99,8 +99,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWDlxdHZfcEVEM0E0Ung0RWpxcW94a2t1anE4Sm5RRlJIYXhGa2pnSGh1SXhNbC1MOVhEQjhqMXpaMG4xZDM2Ni04T1JNSUNvaXllb2NIZmJzX3BfN3c1bzNQQnA?oc=5",
+   "title": "生成AIの変革を、社会全体で前に進める - Nomura Research Institute (NRI)",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12WVNVUmVUWUFHUDIydDYyYjNkRllSb2tKNlF6MXdSSjJ2X1dfTjFqVDNlN2MwUXlWd0QweTlZaXhzb2xNdDJmMzY3SXB5bVk2RWZOekd3MGM1dktvOW53RlVrMHJJNl9KX3kzSmFjbw?oc=5",
    "publisher": "news.google.com"
   }
  ]
