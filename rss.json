@@ -1,56 +1,56 @@
 {
- "date": "2026-12-10",
- "updatedAt": "2026-12-10T16:48:13+09:00",
+ "date": "2026-12-11",
+ "updatedAt": "2026-12-11T10:03:21+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+   "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+   "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+   "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+   "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html",
+   "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+   "title": "部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒　上司はどう対応すべき？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIで削減できるはずの人件費、実は減ってない？　コスト増のカラクリ",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003875/",
+   "title": "なぜ、リスクを把握していても生データを入力するのか？　生成AI利用に関する実態調査",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "ChatGPTとClaudeをSlackとつないだら？　AIを使い倒す先回り仕事術",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003870/",
+   "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」　OpenAI自ら算出",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+   "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AI生成UIだとバレる“臭い”8パターン　同じ見た目になる3つの原因と消し方",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html",
+   "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
@@ -59,23 +59,13 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に - ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKb2t1YWg5TWpDWjR3bHdOb0YtN0ZFVDMydW5MUGd6YlJXVi1lX0wtNTA0TDdGa1BhdDljSVFHanZhUVF2QjZVOFFoWEs0b0VVWHhvMg?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 - Impress Watch",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50NXJrVlBYS3ZROV85MHBNUW9Sd1EwOXloREFsS1lrZTBvMVlmM2t5MEU1U0VxbFlHdHI5R25QaUFXS0p4RnNUUTJxTkZvYW84VURlZ3BLMGZDVjl1TFBtSUJLSTA?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "Adobe Fireflyで「Nano Banana 3」が利用可能に（デジカメ Watch） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BcWdDd09KLTh6aEl4N0ktUGZDS3pTRjNLTWlTUlFXWWdiVHV0aUwxY29Ba0trcnlzNkF2V05sSlVaazQxZ1oxSmlvNl9naWJQU0tlOWo1UTVNeU1haHBCNFlvcGREand3QzR0cEdVTU56TjV1NnNGVWxZTFFHRlE?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "1年半後、職場のパソコン消える？ 「生成AI活用は道内一詳しい」米沢さんに聞く - 北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWTJUN3dWMWIzMlFNT2lFaGlyQlp2ektTX0FQeXN4b0ZoSFpXLXkwNTBPNzAwVy1kNEFTUXduQ0ZuNUNsdk5LNE1vV3FVTjB1QklGcXNEMm5Ldw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成ＡＩは脚本家から何を奪ったのか？（脚本家・今井雅子） - 時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wbko5T1I5d3hxNGd4MEw3OExXQ19xM2FsUHNud2VtVGxDVE1KOWRZLU9hY0dvOG9od21tX0N5aUdjQnpuRXh5OXI4T0twRUNRTVJhZDNB?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -84,23 +74,33 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "【PLaMo】自治体AI zevoにて国産の生成AIモデル「PLaMo 3.1 Prime」を2026年12月9日水曜日に提供開始！ - 大分合同新聞",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EWTcwbHFfUzFDU3JiT216b09SdkZPM3NNR0VOb044S211RFBJdnB1Smd3ZlVYalBNU0JYNHk4THNEM19pbm54MWNZSVFaay1ldm9uVnktTW03NXYzelR3TUhkVHlZdjluUlVaTjNn?oc=5",
+   "title": "生成AI「活用」9割超す マーケティングや販促、経営企画に利用も - 西日本新聞me",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHNnR5ejNrZ0szT3dkcV9vdUg1OV9JYUVTWXkzSVZDUzNQa0RZVWotaHc0TmxRQzFCS3NaTHY0N2h5akp0YTk4X2xuOWNvM1dQbnRhc0ZR?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "アンソロピックがClaudeに「Explore」、同僚のAIツールを探して自分用に作り直せる - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jSmZ6MFZHMFhxWnlyVlZOZkNQSHJuMlllZ3A2UGhyNS1JWVlXS21pdVM5dzcwUFVhdHJzTkxlT0NDUWJoUDAtRjhtSk5LYWNhZzlV?oc=5",
+   "title": "米TIME誌「今年の人」にアモデイ氏 生成AI「Claude」開発のAnthropic CEO - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SYjQwUGoxM1Vmb0VzeFBnbkZnUVdrTEktSjdpYkk2WmVMUXRZTXp3YTZJN1l0WXdmMnhIUUE3bVVPeTJNN1RNeDJzQkxxRlJIcGc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIを活用した「SNSショート動画講座」【初心者クラス】の参加者を募集します - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyV3E0SWhrS2ZRWEpLUEhScjRqWVVscVBxR1B1elhDZWE0UktoZGdpS3JJX1FqemZMTDhoTTNjaDhYdXdrZ0ZreGxCaUtrVU5UWFRiV2RiaXZfSEpNTWlfT1JrWEY0UlhIRVE?oc=5",
+   "title": "なぜ、リスクを把握していても生データを入力するのか？ 生成AI利用に関する実態調査 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RRnhFZ19kVENNU2pqWkZsQVY1THJhbHBRc1ZSTkN4bzd1U3d5ZHNZcHNqQVpaTU5JcUxaVExXOENfQjNrZHhSSkNaT1hlX0REaW10OHJBUDl0NTJ6NmpPVHhNZE4zWF8xZ3dMOXlGZmF5Mm1O?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？ - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRUVBRmdJWjBkOFZpOGxDNkJWdU9SNjhBM2lFOC1XdUY1M3hBdExwQmpxc0VsSi1EaUE5Y3ByWk56TmxTeml6Q1o3dkFkb0QySFJqYjVNVmFLRlMzOEozSFFPSXZqQXdoZEF1ZkRCQTNpUQ?oc=5",
+   "title": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県] - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUVZiNGU4YmVERXhoVXdveHp0SDZRNE45VVhhbTU0bGdPNWhRbTFlSmduYUZ0ZEFkZlJqMFV0UDdhcHJRSXp6TjMtRUs3U0t4WTJsbkl1ODVYaXFhcEdLTV9DYldTVjQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AIを極めるサイバーエージェント フル生成AIに特化した映像制作チームの全貌 - 日経クロストレンド",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZV9saElaWFUzQWxrTXlLZFFCM0FSSHRqZUNoS0JHRHZVNmM1TjRTV0M4MFZ6QkhKRjA5N2xiX19NRU1qVzMzZjZOS3ExS1B2WTNtbkJZUldKY2VhbHF4NkNXdUlFa1JxU0NkN001VW4zTGNXNFBHWV9RcF9PTmVhSHh4bE9RRDI5V2k0?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIやICTの授業実践を紹介、ロイロノートが公式note開設 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrLXNnbzVNbU1jT0pBcUZGMVdEbmdTMXh4TFZhR0t5bWpjbEhWdWRwR1JGQWdsTFcwN2g2NVNoUHpRWGZyLUxUX0w2MUI5MVk1ci1XQXRZcG1lRjFyMkM0QzR4VGo?oc=5",
    "publisher": "news.google.com"
   }
  ]
