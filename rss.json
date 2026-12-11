@@ -1,8 +1,48 @@
 {
- "date": "2026-12-11",
- "updatedAt": "2026-12-11T10:03:21+09:00",
+ "date": "2026-12-12",
+ "updatedAt": "2026-12-12T01:52:20+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
@@ -14,58 +54,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒　上司はどう対応すべき？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "なぜ、リスクを把握していても生データを入力するのか？　生成AI利用に関する実態調査",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」　OpenAI自ら算出",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google 画像生成AIの新モデル発表 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に - ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKb2t1YWg5TWpDWjR3bHdOb0YtN0ZFVDMydW5MUGd6YlJXVi1lX0wtNTA0TDdGa1BhdDljSVFHanZhUVF2QjZVOFFoWEs0b0VVWHhvMg?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 - Impress Watch",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50NXJrVlBYS3ZROV85MHBNUW9Sd1EwOXloREFsS1lrZTBvMVlmM2t5MEU1U0VxbFlHdHI5R25QaUFXS0p4RnNUUTJxTkZvYW84VURlZ3BLMGZDVjl1TFBtSUJLSTA?oc=5",
+   "title": "技術書が半額以下！学びのための『生成AIハッキング術』や、AIで挑む暗号解析本、AIを相棒にするClaude Code活用ガイドなど - 窓の杜",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvanlQWHN4R2hzVEpBQmNqTmtNNVQxV2tWTVFIWWE4SDZoLTZWaVhMNEM0X1k2WWFMa2V2RjVSaUdycFNfMmlINW1nN3o4NzlidWdXS0hRUU82V2drTnF2bzEzb3VobTREdTZXWFhkVTNOSWR3Umc?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -74,18 +64,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI「活用」9割超す マーケティングや販促、経営企画に利用も - 西日本新聞me",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHNnR5ejNrZ0szT3dkcV9vdUg1OV9JYUVTWXkzSVZDUzNQa0RZVWotaHc0TmxRQzFCS3NaTHY0N2h5akp0YTk4X2xuOWNvM1dQbnRhc0ZR?oc=5",
+   "title": "Google 画像生成AIの新モデル発表 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "米TIME誌「今年の人」にアモデイ氏 生成AI「Claude」開発のAnthropic CEO - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SYjQwUGoxM1Vmb0VzeFBnbkZnUVdrTEktSjdpYkk2WmVMUXRZTXp3YTZJN1l0WXdmMnhIUUE3bVVPeTJNN1RNeDJzQkxxRlJIcGc?oc=5",
+   "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々（アスキー） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjNlM3VNRlYtVDY2SUIzOWpZckRFeHRpam5hNkRjUDZkeGVvV0Rwdzg4bEJ0ZzZHLU9hSkFvQzJqU0dUemFIb1NZSFQ4WVFjQ0xTS2t1cXRPRzlHSFhzR3g1SmNIY2NhcUdXRnVFZkVBdkx1T19xVXE2cF9aWWc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "なぜ、リスクを把握していても生データを入力するのか？ 生成AI利用に関する実態調査 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RRnhFZ19kVENNU2pqWkZsQVY1THJhbHBRc1ZSTkN4bzd1U3d5ZHNZcHNqQVpaTU5JcUxaVExXOENfQjNrZHhSSkNaT1hlX0REaW10OHJBUDl0NTJ6NmpPVHhNZE4zWF8xZ3dMOXlGZmF5Mm1O?oc=5",
+   "title": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に - ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKb2t1YWg5TWpDWjR3bHdOb0YtN0ZFVDMydW5MUGd6YlJXVi1lX0wtNTA0TDdGa1BhdDljSVFHanZhUVF2QjZVOFFoWEs0b0VVWHhvMg?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方：Deep Insider Brief ― 技術の“今”にひと言コメント - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNnNIN2ZyRURlbkNOUl9fYzNFX2JMN2JiNlo4NG5Yd0lyYy12ejRhTXVxS28wSkRhWmhpV0VwX1JUcnpLMjBnNTRMSE9VLV9IbEFEbGE1WTYzU1JhekZjTFBTeDcyZVlQeDVUZ3dkdElHdw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -95,12 +90,17 @@
   },
   {
    "title": "AIを極めるサイバーエージェント フル生成AIに特化した映像制作チームの全貌 - 日経クロストレンド",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZV9saElaWFUzQWxrTXlLZFFCM0FSSHRqZUNoS0JHRHZVNmM1TjRTV0M4MFZ6QkhKRjA5N2xiX19NRU1qVzMzZjZOS3ExS1B2WTNtbkJZUldKY2VhbHF4NkNXdUlFa1JxU0NkN001VW4zTGNXNFBHWV9RcF9PTmVhSHh4bE9RRDI5V2k0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Lc3I0bG5hVUF6WWxHUGdjWjFlQ05TX3kySVlJTTRjX3l2T1ZZREJ0SkhiMlNGU0dWRnc2cnNSbU1qOE1ybnZZaUpkUktyYmdxcGRJVWtEbmZHMWx0aWVVR1YyZTRrZw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIやICTの授業実践を紹介、ロイロノートが公式note開設 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrLXNnbzVNbU1jT0pBcUZGMVdEbmdTMXh4TFZhR0t5bWpjbEhWdWRwR1JGQWdsTFcwN2g2NVNoUHpRWGZyLUxUX0w2MUI5MVk1ci1XQXRZcG1lRjFyMkM0QzR4VGo?oc=5",
+   "title": "【中部IE協会】製造業のための実践型・生成AIハンズオン講座を新設【現場課題を題材に、AIアシスタント作成を体験】 - 中日BIZナビ",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vRlRHMzVlYm5lMzU0X1Zia0p6TmdfQ0hrSENmZFVTbWpvcnFaZTJDZjRMNDF3Sy1xVFpFSnVpeDFxREpnLS1CWXBqZnBybFVKVjBrczJlcm9obllFVzZlekNoMEMwYjhqaktGbVF5TjNhUnd1Z0ZXSHVUQQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "米TIME誌「今年の人」にアモデイ氏 生成AI「Claude」開発のAnthropic CEO - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SYjQwUGoxM1Vmb0VzeFBnbkZnUVdrTEktSjdpYkk2WmVMUXRZTXp3YTZJN1l0WXdmMnhIUUE3bVVPeTJNN1RNeDJzQkxxRlJIcGc?oc=5",
    "publisher": "news.google.com"
   }
  ]
