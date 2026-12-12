@@ -1,8 +1,13 @@
 {
  "date": "2026-12-12",
- "updatedAt": "2026-12-12T01:52:20+09:00",
+ "updatedAt": "2026-12-12T17:34:41+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
@@ -47,61 +52,6 @@
    "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
    "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "技術書が半額以下！学びのための『生成AIハッキング術』や、AIで挑む暗号解析本、AIを相棒にするClaude Code活用ガイドなど - 窓の杜",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvanlQWHN4R2hzVEpBQmNqTmtNNVQxV2tWTVFIWWE4SDZoLTZWaVhMNEM0X1k2WWFMa2V2RjVSaUdycFNfMmlINW1nN3o4NzlidWdXS0hRUU82V2drTnF2bzEzb3VobTREdTZXWFhkVTNOSWR3Umc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PMnR1WjhmRmlGVnRwa2Fkbk00ZGpTbmdnblRBanluOTBxUDhVZVdjRkNJNUYtMzIwaW1leGcxNmdpRE1Ib0c4VjlrM05CVHNVdm5pckdRNTZncEdmdk1hVnZ1MF9FQ2Zv?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "Google 画像生成AIの新モデル発表 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々（アスキー） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZjNlM3VNRlYtVDY2SUIzOWpZckRFeHRpam5hNkRjUDZkeGVvV0Rwdzg4bEJ0ZzZHLU9hSkFvQzJqU0dUemFIb1NZSFQ4WVFjQ0xTS2t1cXRPRzlHSFhzR3g1SmNIY2NhcUdXRnVFZkVBdkx1T19xVXE2cF9aWWc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に - ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKb2t1YWg5TWpDWjR3bHdOb0YtN0ZFVDMydW5MUGd6YlJXVi1lX0wtNTA0TDdGa1BhdDljSVFHanZhUVF2QjZVOFFoWEs0b0VVWHhvMg?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方：Deep Insider Brief ― 技術の“今”にひと言コメント - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNnNIN2ZyRURlbkNOUl9fYzNFX2JMN2JiNlo4NG5Yd0lyYy12ejRhTXVxS28wSkRhWmhpV0VwX1JUcnpLMjBnNTRMSE9VLV9IbEFEbGE1WTYzU1JhekZjTFBTeDcyZVlQeDVUZ3dkdElHdw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県] - 朝日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUVZiNGU4YmVERXhoVXdveHp0SDZRNE45VVhhbTU0bGdPNWhRbTFlSmduYUZ0ZEFkZlJqMFV0UDdhcHJRSXp6TjMtRUs3U0t4WTJsbkl1ODVYaXFhcEdLTV9DYldTVjQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "AIを極めるサイバーエージェント フル生成AIに特化した映像制作チームの全貌 - 日経クロストレンド",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Lc3I0bG5hVUF6WWxHUGdjWjFlQ05TX3kySVlJTTRjX3l2T1ZZREJ0SkhiMlNGU0dWRnc2cnNSbU1qOE1ybnZZaUpkUktyYmdxcGRJVWtEbmZHMWx0aWVVR1YyZTRrZw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【中部IE協会】製造業のための実践型・生成AIハンズオン講座を新設【現場課題を題材に、AIアシスタント作成を体験】 - 中日BIZナビ",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vRlRHMzVlYm5lMzU0X1Zia0p6TmdfQ0hrSENmZFVTbWpvcnFaZTJDZjRMNDF3Sy1xVFpFSnVpeDFxREpnLS1CWXBqZnBybFVKVjBrczJlcm9obllFVzZlekNoMEMwYjhqaktGbVF5TjNhUnd1Z0ZXSHVUQQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "米TIME誌「今年の人」にアモデイ氏 生成AI「Claude」開発のAnthropic CEO - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SYjQwUGoxM1Vmb0VzeFBnbkZnUVdrTEktSjdpYkk2WmVMUXRZTXp3YTZJN1l0WXdmMnhIUUE3bVVPeTJNN1RNeDJzQkxxRlJIcGc?oc=5",
-   "publisher": "news.google.com"
   }
  ]
 }
