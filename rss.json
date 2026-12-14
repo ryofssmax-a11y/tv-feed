@@ -1,8 +1,48 @@
 {
- "date": "2026-12-13",
- "updatedAt": "2026-12-13T23:06:29+09:00",
+ "date": "2026-12-14",
+ "updatedAt": "2026-12-14T14:12:43+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
@@ -14,44 +54,9 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-   "publisher": "rss.itmedia.co.jp"
+   "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5",
+   "publisher": "news.google.com"
   },
   {
    "title": "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査 - Yahoo!ニュース",
@@ -59,8 +64,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始　「Xperia」などスマホへの搭載はどうなる？ - ITmedia Mobile - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tMDFPS2lOQl9pbl8zeFRQTlBVSkx5NEM0dHNLNEVIcUl3MzNiM210anI2MWF3aHJ2SVpwTll4dDlZejNiTWFmcGpPOVFSN0hheDJlMWc2cHAtU0tNYWo3emtPVFpqUzJYMzhJVVN2TdIBaEFVX3lxTFBkcnNobUpMdFJOb2w4anowWkRvU1JXc2MzRGhhYzgwSXVkV2xtaVlmalVjQ0NGN2VRY1N1NkpKT2ZPaU9qcnhSUXl2WHFnZGRlNk55RzVxZE9sRW1zV1c1Wm9xc09NSnpO?oc=5",
+   "title": "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査（読売新聞オンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcE14ZExxUWF4RzNncDN6VUx6THE2ekhjTlZBUU9BcWxoS3didXBMeHlYYUpBRTE3ZU9ENVptRXVQZmtadnU3VUlvc0RkMFVRR0REdjhuSmlzMTZNR01DLUpTS1dOZkVsNWtFWGhTRzAza3RCeWRXQi1XbHRncFk?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemZlVjNZUnRyNGxlVjlqTEFaZnZkbTIyVElJZjlzbVo4cEVnZzBzX3FJUVVBQnNxZ2dDTDJWbXZCTENIbUdadnAtSzZFOEVOMC1EWkFYREY3dzFxVmVodjNOZ2ppT0g4NnFHcWpDelBXRjRUNEllUS1Kem5YbTQ5MjUzSzRMOXQ2MEhBSVZVeXFzQdIBjgFBVV95cUxOTEt3N0xZU0FJRXhwbjJqVUpwQlB4WGlya2FDelBKMEpmZWJ6cHVnaTgtck1GSUJEUG1FRTFiMmc5SkpRQkQtWktsa1V3TXk5WEpGYlB0ZVFHV0xaREtEd28teHB4cjNTTkVZRV80b25BTWZmZVJCekI3THhDZEZXc210by1ZT0tpXzgyRi13?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "2027年、まず押さえておきたい「生成AI×教育」の全体像。活用の可能性から導入のヒントまで60分で解説（PR TIMES） - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Z3VDWlc3THA5Um43RGZzQTFNV253amNGeHozbVBMNnIxQXdNNTFjS3RZOWlSaGZ5U21idmY5YUlMbzJmNDZ3WXdVOVk5VXN3T1p4SkZiSEFpS0FGLTZpamEzX09taThW?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "[スタパ齋藤の「スタパトロニクスMobile」] Midjourneyの著しい親日化で、凄いのが生成される件!!! - ケータイ Watch",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VktMcy1DOURLa1ZBVmVVQ25MR3A4S3dJRFdYVFBYSDVHV3o4Wk1tMnUyZnlqUlBtWEVUOVlOSG9hcVpJajAtSWFCVDdMejhjRWpjR011My1qMjc4T2htb0dmNDY3UkV2QnFybHdrUkp2QQ?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -74,33 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "Google、AI生成物の検証ツール「SynthID Detector」を拡充 画像、動画、音声の編集履歴も確認 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WQWpoeVRzYXRFYkxwMlV1NjBtMUtNay1CS1R0WnFpbm41bFdYRGFzSm40QlR3Rmk5Tm5QR0ZnQTQ5NXhsWGZ4SnZ5OHpDNkp3N0E?oc=5",
+   "title": "FANZAが成人向けAI画像の生成・投稿サービス「FANZAスタジオ」を提供開始、生成ごとに課金し公開前に審査 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuUWVobXFRcEhGT00xVWIzbUZXUmZ6eWNvZk5wYkJwYXBBR3dnazVtT0w2R2NST3ZvWkk3Vk5YNDRoYm4wd19vaFdNX29lUTBTclpjWVRmNzdGVFc5Wk5XS3ZZdFJKcVUzMGRkaUdB?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "プレスリリース：アドネス、BytePlusと正式提携。チームの記憶をAIと共有する「Addness」から、動画生成AI「Seedance 2.5」で動画を作れるように（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nRjhkSUZDM29McGlDcWp0SW5FR3dNQlNUZVkxb0Q0TGlmb1V2VG9fVUgzZzVtdnpPd3I2ZTZsTjFhVjdBTy1NaDJqaXc0b0pZcWl1Y1REdW55bGNobS14NHpfNDRnMm9q?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "AI生成フード画像の独特な醜悪さ - WIRED.jp",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51ZlFHaVdMcURjQ1hGOTFBMjhkYnNLMTYxbF9GTk9kMGJLQWFRMl9fWWdidnVHLVpOUXI1alFOMlZRcnVrLVM5aXRSUG14MzJWSzdzOGdXSmlqVEZ4aWVwWV9rSU1iV1h3Y0Z2MXRuSks?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIで領収書ねつ造 病気休暇を不正取得 20代職員を懲戒免職 福島・喜多方市 - テレ朝NEWS",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OWmRaZnJzdWRUYTU4MjlUUFhQOEpiUVN0NEJGQS1qcGllaUtVTTRXZWNRNW4zd3pxdkZVWm45Q0MwSW9RdVQ3cEphU0NBQ0lpS3U5WEtGb25XVWZzVzYzU0lobUlRbG9kY0IzOTZLYlozdw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【ＡＩ時代・生成楽曲氾濫】収益は人間の創作に分配 ユーチューブ、ＡＩ曲除外 - 静岡新聞DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41dXFwb3dOeDJEeW1zZWtQbkxScVdXU3pheUVUUUVBYm1YUUpGQ2Jwbm1Vc0xHUUlPc0JwQ2lUWDhDdEtkczZNSGxxd2c3UQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【神アプデ】Gemini Nano Banana 3がシゴデキすぎる、ビジネスで使える画像テク7選 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SbGZsUVFHNXBzbUFIMGtCZUxLdjkwam1qQzhWY3hfcFlNeGROaC11a0tUOUFXSkpvOEZpVU1Tcmp0VDlKNmEteVhiVlZXLWVaXzNB?oc=5",
+   "title": "OpenAI、abc予想やリーマン予想の証明を主張する数学原稿12本を公開 社内AIが生成 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxX1lOMm13ZGgyUmh3ZmRTUVlRSkdSMXlSeHJiUTg5STB0aU83Y3BHS2dfTEI2MU5GTXh0LTlOX1BxX2M0cGJVRDJVcU03RUYweC1R?oc=5",
    "publisher": "news.google.com"
   }
  ]
