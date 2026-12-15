@@ -1,106 +1,106 @@
 {
- "date": "2026-12-15",
- "updatedAt": "2026-12-15T08:07:03+09:00",
+ "date": "2026-12-16",
+ "updatedAt": "2026-12-16T01:55:27+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "蓄積された2D図面をAIで3Dモデル化",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Google、Muse対抗「Geminiエージェント」無料公開　日本はまだ　既存の「Tasks」と違いは",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AIが性能を確かめながらCADを修正",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
-   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5",
+   "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き 「カメラワークやばい」「AIアニメもここまで来たか」（1/2 ページ） - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qc1ZDVVp6VmJhQUxpZi1kUlZldHNQNzNPMXRIUzMybDdZTllxRnB1NV9ZMGgwSFBNR2p2X0JjWTR3b1dlZDhtcFppdUtibF9LQlhhRVJoU0xma2Q2REVDUjAwUE5mYkg4bnlJeQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ [AIの時代] - 朝日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvN0lYRjFWM25BdHc1c01aS1gtdEdUamZVNFJjS2ltQWhMWG1HVWZuTHY2Ylg0Q3RWb0ZyaUVIUlRXMm5ZdHpxQ2FWNXVlc0Z3WGxsRW1TTjhhdGJtdTVwdVVDb3R1UGM?oc=5",
+   "title": "無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUS1XTHdJNjI0VlR2bGl0bEdKeGdkRUFQSDV0Y2xHUVdmQjZ5VXZWSFlmV2JOaEpTNHgxX01IQ0lGMFdpVXZzbzVWakQ5RUNyNW80?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "AIが作業を先回り通知 米グーグルが「ジェミニ」で機能強化 - 産経ニュース",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xa1dMdEhRQ2diSUlsU0VfaXFxb2RpUXhmQUtiNXJLUGpNRWpaSVpEUjRiQUQwbWxxRUk5bF9tYVVaN3lfUnR5dFlBNlRCWk9NeGRadWdjeUJOX1FzMW1Jc2NGa1E3TnRlWTBRc2FQSFZ0eGluSEE?oc=5",
+   "title": "生成AI基盤モデルランキング2026を発表。総合はGPT、急上昇は今年登場したMetaのMuseが1位 - note株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fbWNucV8yMzJTUlRPX2lBdVFlZXlId015ZmJmTi1jOUVKUmxsSl9ldjVEMFB4UWxFU2VHeFZzd0xLcmtvUHc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「Google Search Console API」に生成AIのパフォーマンスデータとプラットフォームプロパティ導入（Web担当者Forum） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwc3Z6NlBObHNQQ2lkN3BwYUxnVk1wLWpNbDk0bHpGa3ZRbnpLZjMyVTRYY1l2c3ZvTTcyV2hjRTB1a1JnWlZ5eVJWY1dKRzB2YmFNVi1UT2hEU0hBbFM2T0p6cVNsOHJUZ3BrVk5IdXN0REdwbXptdEJMNDVTaG8?oc=5",
+   "title": "生成AI基盤モデルランキング2026を発表！総合はGPT、急上昇は今年登場したMetaのMuseが1位 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qc3lRbm9HbjFiYk9jZGxxS295OGZ6NFVsWWxLT1hRSGRmMHpfRms0QmhLcjVVZTVKR3Q4Rml3Tlc3SmdTNEFmZk1KNkRrYmVuSTgzOG1mQTFfem5ncGhWSnlZOW44N0R5Zmc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "AI導入「95％が成果出ない」…原因は性能じゃない？ 成否を分ける「3つの条件」とは - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9adnVoQVREVnV0RXJ1OGR5Q0hIeHVjU0x1LWJoSXgydTM5STRWYlZEU05qWGxMckRYVDNuM0E3WWlGOE1RLU1yQWtVVHlOYzA?oc=5",
+   "title": "生成AIで資料作成した人の6割が説明に苦慮 理解度向上と説明不能のジレンマ - Forbes JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IN2tfTERMSnRtNVNGbE5UVDU2MUlJVlhUTlZjUDFMRTZRdVBOdU5TdC0yWEtKdU8zWGVHRjJZcEltazM2Mk1zWUxiVmV4QlVmeDh0LVBGMTNUdw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "2027年、まず押さえておきたい「生成AI×教育」の全体像。活用の可能性から導入のヒントまで60分で解説（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Z3VDWlc3THA5Um43RGZzQTFNV253amNGeHozbVBMNnIxQXdNNTFjS3RZOWlSaGZ5U21idmY5YUlMbzJmNDZ3WXdVOVk5VXN3T1p4SkZiSEFpS0FGLTZpamEzX09taThW?oc=5",
+   "title": "トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の「トランプ流」に誤算 - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成ＡＩの基本学ぶ 県ＡＸ実装ネットワーク勉強会 企業から１１０人が参加 - 日本海新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsUmN5aWQ4YlQyblN2U0xhbVN1Yi1Pa0hwaTl1YncxeDRwUnlEdE0yVXJOTFVrcV9mSlZDbVJfZVJCaHZtODR1YU14SkhpZ1pj?oc=5",
+   "title": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能 - au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMHBLTFNpeFB4Wk82eTM1NGdfSGZaaDd3ZDlyOGZvLVV3LTFBc1R3SVhGdjBpYW8yeFBTV0JhYVNNY1E0d2FvVEYzYTdNYWVMUkVVYzgyV1d5UmtkZEZsVWF0eUF6VDdtdThOQXV3?oc=5",
+   "title": "「AIの言いなりはダメ」中学生が生成AIのネットトラブル対策を議論＜宮城・亘理＞（ミヤギテレビ） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TUlB3aEkxX1lfUEx6OHh2V3BpMzYzU3dPVDAwZy0tR1dHVzlJdV9qQlYzdXpyTzk3OGozYU1OV01RSktrN2JNSDF2MEZGTFdWeExtdHZacEcwTE5ONk9xNjk5R0VCSk9vWjdndzBuVUVXcDlxNkctSVpPQktFdXM?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "飯田市の企業「生成AI活用」54％ 文章作成や｢口コミへの返信｣など多様な場面で - 信濃毎日新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81ejltRHpuSFV0dUNxcUJqV2V4SGx5MkdTcl80ZTkwVENzSDdjOVVJdGwtNlFMMmFrYk1mR3ZLWGZQRlhoRUlFRjJJUG9GbllEZm9uZjFWN25nbWh1c1RMWEFLV1ZzT2N0MENpa19GMV8?oc=5",
+   "title": "社内データ連携の生成AI・AIエージェント活用は36.5％へ拡大、『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売 | インプレス総合研究所 - インプレス総合研究所",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FVU1zQnd6WjA4VUFYeXo0UTFpdEk5eDNmcTBLSjY1X0ZCRGx0V0NUbktaMXUyRG40TkxkLTZ0dFhZWm9ocjc3QnVPTXRhYkMxeHJzMFh0Yk94aF9jZnBBb2tKYlNLamdXUVpVbw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "VRChat、生成AIアバターの取り扱いを停止、ワールドのAI利用も申告制に。背景に海外アーティストの苦言 - Mogura VR",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Q3Z3aWlTcVhaQU5nQ2JUS1JlLWZ5ME93Q3d0SlMwV2ZBSzdsUU9BcDhwVDZzVWE4bWZHTm5BZnA1bTg4UGJKeWZjNjRuazNvNnFMSGpxYjN1NWtNWUx5NGo3WF9SOGVBLTJrS3RMTEZsTUFSdTBmWF93?oc=5",
+   "title": "「Nano Banana 3」でAI画像生成を次の段階へ。元アップルのデザイナーが描く未来 - WIRED.jp",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVh1MU5Zb1E1YnBkckZCb0Y5UTBfRzZkamRVMDBHamx0b2NOSkdaWkllM1RFWXI4NW1RaFZkcTlYeWpyNHFhVzNXbm52eWxEZ2ZuMk02ak41cWhVYWtid0NaQjFORXlOcUUzR0dZZDNMNWNfUjNaZTZ0aDQ3UUlzRFFIRW5HQTVyNDNubEZvbHhOUkxFMFVPUHZZUGhuRWpBN3hQRllHZnBRUQ?oc=5",
    "publisher": "news.google.com"
   }
  ]
