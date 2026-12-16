@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "updatedAt": "2026-12-16T16:51:35+09:00",
+ "date": "2026-12-17",
+ "updatedAt": "2026-12-17T03:38:08+09:00",
  "source": "rss",
  "items": [
   {
@@ -44,24 +44,14 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
+   "title": "なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？　AI活用を阻む2つのボトルネック",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
    "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
    "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "NECの「AI社員」、4カ月で約200体に　AI自律型組織をどう統制している？",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "グーグル、音楽生成AI「Lyria 4」提供開始。曲の一部や楽器ごとの編集に対応（あたらしい経済） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDI5X2VlX1oyd0loSkRYQlBSamRsMzV6V0VoazVMZ2drdjRlZlphMElhNl9iMnhnaEl3eHU2S3ZIWFhKMUc5U29pTjRwUnUwZFJxLUtrN2twc1hoMGZHU21PZ1lGWmhyQ0VkOXo4ajhWcFFXWG1qOFhkQVBkemkyRlAxMk1IMldCbF9URmZ3?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ic3YwYmxob2QtWkZMemc4bXFxTXVha2EzaTZFak1FYTNMYm5IaWlodlREVnItS3pSUkxYbEFZYnAxQ2RiZGQ5dUFoekhUOXYxR3YtNjI4cTV0bno5Yi01Y2VqUDdCMmVsc1E?oc=5",
-   "publisher": "news.google.com"
   },
   {
    "title": "グーグル、“創造的な試行錯誤”ができる楽曲生成AI「Lyria 4」 - Impress Watch",
@@ -69,18 +59,18 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】 - INTERNET Watch",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBidzN6Nl9NeEtXZ3NEdjJTc2ZqWGd5OV9aTFNIRHlCLVB3M3FFRWxQbk9Ockd6RW5YWXBFV0tlTEl6eWtYWGVQWUhLMk9KWDZzRi1rU2x2dFhyZHhqVEhCUVJXZVRteG10MVZ6cFNGcw?oc=5",
+   "title": "グーグル、音楽生成AI「Lyria 4」を発表 鼻歌から曲作り、楽器だけの差し替えも - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrX0FrZTktTnBPTjRXUkVUTHp6TjZDaGVQZ0lYc2RLT2dESlR2LVl4c000VmZqdXp3YV81UVE0VkhBdDlUdHNPZlpyWlN6ajUxa1E?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "日経グループ 生成AIサービス手がける「ストックマーク」から謝罪・誓約書を受領 記事の無断利用停止へ（ABEMA TIMES） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Vb3A0VVZ6YTgwOEp6OEhPS0VxTUdMc3Q3SXVsZVptX2I3MFdxQjhoNTNlZ1dPc0dwcUlBQk5MRnBSc1JqUlo5LXA4Z01VWDdLQV9OUUR0XzQtUFFXQnFNOXpHdDNjbmFIaWk2cUhDZWRHZ094c0pvdDlUc0lkVDQ?oc=5",
+   "title": "グーグルが音楽生成AI「Lyria 4」発表、最長5分の曲を作成し、楽器や部分ごとに直せる - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83NmRGNVN4czJTMEJyVjFUbVRqNUwwZGRaaTRVQWpzVk5KdVN0SWtJSEpZc3NTVXZXZ3B3UkFhdVRnVkNGVnk1OHpVV0ZGaFpRcHFV?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "現場帳票システム「i-Reporter」、生成AIが外部システムとの連携に必要な設定を作成する「外部連携スキル」の提供を開始 - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NSGpkczctMlhuMU1Sc3BRRHZUdERGZHZRaDE0cEE1TVJlSnpjV2JxTlBqS0pYWUYzdXBTYk80T29mVGluazlYT3U5c1dYU1RDUG1sNVY1WnJ6Q0d0cUVTaFlsX3dOLXhPOWc?oc=5",
+   "title": "生成AI基盤モデルランキング2026を発表。総合はGPT、急上昇は今年登場したMetaのMuseが1位 - note株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fbWNucV8yMzJTUlRPX2lBdVFlZXlId015ZmJmTi1jOUVKUmxsSl9ldjVEMFB4UWxFU2VHeFZzd0xLcmtvUHc?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +79,28 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5",
+   "title": "生成AIはどこまで「中国寄り」なのか...2686回の回答を分析して見えた意外な傾向（ニューズウィーク日本版） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaVA3M2pQVmIxZUVCZ05IanZUSkhLLXhGa25vTFd6ZkNNa0haX0x4YlNJLUo2cWlGdDFNV0Rrd2lmLUlFYTNndF9fb2hwdzU4bnF5OEtGSHJhYVFlTTRpSUZnTy11bmUzdFZLMWk0WmdRLU1POGh4Nll6MU11cms?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "インテージとQuest Researchが協業 生成AIで定性調査をサステナブルに提供 - MarkeZine",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TZC1jTHBQOUx5dFlSTkh1bURJdVpUT1VMUEgyVmVnb1RlbDg5MFV1UmhLNV9YUXdtVEx5WlByZFBzWE9sRVZMYnRqc2lpQU0?oc=5",
+   "title": "生成AIのサブスク、研究費からの支出は認められるか - 日経メディカル",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tY2pyMEYtbHJWaFRKU1FTZTlaZXY3LUFqOUZVdGozTkxqVWFhOUNqYVVDWUl6dXFsSGdtaHM2SHVJbjhQM1ZQdjZfOHZkeU5sbzNlTThlOVlZWEo1NTNXYU41Nk4ycW5KOHBTVm9vNkVEaVVPNjM4RU9SLVlkdw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUS1XTHdJNjI0VlR2bGl0bEdKeGdkRUFQSDV0Y2xHUVdmQjZ5VXZWSFlmV2JOaEpTNHgxX01IQ0lGMFdpVXZzbzVWakQ5RUNyNW80?oc=5",
+   "title": "生成AI大賞2026、ワンストラクションがグランプリ 8組の事例を表彰 - 日経ビジネス電子版",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdlJuMXEtdkdEbkthS0dKYUhJSjdaU3pWT2xzYjdxRUtUU1JLcE90aG9LSXZTdkFXWHlVMkxsMmZJcUlxMVhqTDZhc19ueG9kSllobzlqOTZWaldUUTl2REtYblNuUWc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "36.5％が社内データと生成AI/AIエージェントを連携、一方で6割はデータ整備に課題─インプレス総合研究所 - IT Leaders",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ydGM4MzZVSXNKT3E1YmVjUkFsSEc5OVd5RGxQZTR0aWlESjdiR0pFNk04U21acExfRVJzWE5UQ2s4alo4QnhrV1hIUlNfMDZIRXBF?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "『生成AI、導入したのに全社に広がらないのはなぜか？』というテーマのウェビナーを開催 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUE44TXBhd1RzbmVtVGljV3ZlWGx5dkV4alBNQmhOTWtocTBxWnVLVWhraEVyWVdZME4xbU1XVHpvM2JUWXYyZGlRa3FlejN4MndaeHJzODNRMTZkaGZfM3FkamVMb2VWaGc?oc=5",
    "publisher": "news.google.com"
   }
  ]
