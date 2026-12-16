@@ -1,81 +1,86 @@
 {
  "date": "2026-12-16",
- "updatedAt": "2026-12-16T01:55:27+09:00",
+ "updatedAt": "2026-12-16T16:51:35+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+   "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+   "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+   "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+   "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "蓄積された2D図面をAIで3Dモデル化",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+   "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+   "title": "Google、判断特化型AI「Gemini Decision 2」発表　料金据え置きで精度向上、処理時間は約4割短縮",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+   "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
+   "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Google、Muse対抗「Geminiエージェント」無料公開　日本はまだ　既存の「Tasks」と違いは",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+   "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
-   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+   "title": "NECの「AI社員」、4カ月で約200体に　AI自律型組織をどう統制している？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き 「カメラワークやばい」「AIアニメもここまで来たか」（1/2 ページ） - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qc1ZDVVp6VmJhQUxpZi1kUlZldHNQNzNPMXRIUzMybDdZTllxRnB1NV9ZMGgwSFBNR2p2X0JjWTR3b1dlZDhtcFppdUtibF9LQlhhRVJoU0xma2Q2REVDUjAwUE5mYkg4bnlJeQ?oc=5",
+   "title": "グーグル、音楽生成AI「Lyria 4」提供開始。曲の一部や楽器ごとの編集に対応（あたらしい経済） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDI5X2VlX1oyd0loSkRYQlBSamRsMzV6V0VoazVMZ2drdjRlZlphMElhNl9iMnhnaEl3eHU2S3ZIWFhKMUc5U29pTjRwUnUwZFJxLUtrN2twc1hoMGZHU21PZ1lGWmhyQ0VkOXo4ajhWcFFXWG1qOFhkQVBkemkyRlAxMk1IMldCbF9URmZ3?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUS1XTHdJNjI0VlR2bGl0bEdKeGdkRUFQSDV0Y2xHUVdmQjZ5VXZWSFlmV2JOaEpTNHgxX01IQ0lGMFdpVXZzbzVWakQ5RUNyNW80?oc=5",
+   "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ic3YwYmxob2QtWkZMemc4bXFxTXVha2EzaTZFak1FYTNMYm5IaWlodlREVnItS3pSUkxYbEFZYnAxQ2RiZGQ5dUFoekhUOXYxR3YtNjI4cTV0bno5Yi01Y2VqUDdCMmVsc1E?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI基盤モデルランキング2026を発表。総合はGPT、急上昇は今年登場したMetaのMuseが1位 - note株式会社",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fbWNucV8yMzJTUlRPX2lBdVFlZXlId015ZmJmTi1jOUVKUmxsSl9ldjVEMFB4UWxFU2VHeFZzd0xLcmtvUHc?oc=5",
+   "title": "グーグル、“創造的な試行錯誤”ができる楽曲生成AI「Lyria 4」 - Impress Watch",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92MU1CbmdNNlhEZ0N0VmFyaWtwT2pnU2FsRV91UElLUm9BM1E4aDhnTEY3Y3FOUXBvUmsxdjJQRGU2dndEQmVyZVV1REtoZTRYQjZ3bnBmZjdnRDlQbksybFZFY1M?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI基盤モデルランキング2026を発表！総合はGPT、急上昇は今年登場したMetaのMuseが1位 - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qc3lRbm9HbjFiYk9jZGxxS295OGZ6NFVsWWxLT1hRSGRmMHpfRms0QmhLcjVVZTVKR3Q4Rml3Tlc3SmdTNEFmZk1KNkRrYmVuSTgzOG1mQTFfem5ncGhWSnlZOW44N0R5Zmc?oc=5",
+   "title": "AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】 - INTERNET Watch",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBidzN6Nl9NeEtXZ3NEdjJTc2ZqWGd5OV9aTFNIRHlCLVB3M3FFRWxQbk9Ockd6RW5YWXBFV0tlTEl6eWtYWGVQWUhLMk9KWDZzRi1rU2x2dFhyZHhqVEhCUVJXZVRteG10MVZ6cFNGcw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIで資料作成した人の6割が説明に苦慮 理解度向上と説明不能のジレンマ - Forbes JAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IN2tfTERMSnRtNVNGbE5UVDU2MUlJVlhUTlZjUDFMRTZRdVBOdU5TdC0yWEtKdU8zWGVHRjJZcEltazM2Mk1zWUxiVmV4QlVmeDh0LVBGMTNUdw?oc=5",
+   "title": "日経グループ 生成AIサービス手がける「ストックマーク」から謝罪・誓約書を受領 記事の無断利用停止へ（ABEMA TIMES） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Vb3A0VVZ6YTgwOEp6OEhPS0VxTUdMc3Q3SXVsZVptX2I3MFdxQjhoNTNlZ1dPc0dwcUlBQk5MRnBSc1JqUlo5LXA4Z01VWDdLQV9OUUR0XzQtUFFXQnFNOXpHdDNjbmFIaWk2cUhDZWRHZ094c0pvdDlUc0lkVDQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "現場帳票システム「i-Reporter」、生成AIが外部システムとの連携に必要な設定を作成する「外部連携スキル」の提供を開始 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NSGpkczctMlhuMU1Sc3BRRHZUdERGZHZRaDE0cEE1TVJlSnpjV2JxTlBqS0pYWUYzdXBTYk80T29mVGluazlYT3U5c1dYU1RDUG1sNVY1WnJ6Q0d0cUVTaFlsX3dOLXhPOWc?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "「AIの言いなりはダメ」中学生が生成AIのネットトラブル対策を議論＜宮城・亘理＞（ミヤギテレビ） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TUlB3aEkxX1lfUEx6OHh2V3BpMzYzU3dPVDAwZy0tR1dHVzlJdV9qQlYzdXpyTzk3OGozYU1OV01RSktrN2JNSDF2MEZGTFdWeExtdHZacEcwTE5ONk9xNjk5R0VCSk9vWjdndzBuVUVXcDlxNkctSVpPQktFdXM?oc=5",
+   "title": "インテージとQuest Researchが協業 生成AIで定性調査をサステナブルに提供 - MarkeZine",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TZC1jTHBQOUx5dFlSTkh1bURJdVpUT1VMUEgyVmVnb1RlbDg5MFV1UmhLNV9YUXdtVEx5WlByZFBzWE9sRVZMYnRqc2lpQU0?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "社内データ連携の生成AI・AIエージェント活用は36.5％へ拡大、『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売 | インプレス総合研究所 - インプレス総合研究所",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FVU1zQnd6WjA4VUFYeXo0UTFpdEk5eDNmcTBLSjY1X0ZCRGx0V0NUbktaMXUyRG40TkxkLTZ0dFhZWm9ocjc3QnVPTXRhYkMxeHJzMFh0Yk94aF9jZnBBb2tKYlNLamdXUVpVbw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「Nano Banana 3」でAI画像生成を次の段階へ。元アップルのデザイナーが描く未来 - WIRED.jp",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVh1MU5Zb1E1YnBkckZCb0Y5UTBfRzZkamRVMDBHamx0b2NOSkdaWkllM1RFWXI4NW1RaFZkcTlYeWpyNHFhVzNXbm52eWxEZ2ZuMk02ak41cWhVYWtid0NaQjFORXlOcUUzR0dZZDNMNWNfUjNaZTZ0aDQ3UUlzRFFIRW5HQTVyNDNubEZvbHhOUkxFMFVPUHZZUGhuRWpBN3hQRllHZnBRUQ?oc=5",
+   "title": "無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUS1XTHdJNjI0VlR2bGl0bEdKeGdkRUFQSDV0Y2xHUVdmQjZ5VXZWSFlmV2JOaEpTNHgxX01IQ0lGMFdpVXZzbzVWakQ5RUNyNW80?oc=5",
    "publisher": "news.google.com"
   }
  ]
