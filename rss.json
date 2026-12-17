@@ -1,8 +1,43 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T03:38:08+09:00",
+ "updatedAt": "2026-12-17T09:43:36+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "大企業を襲う「AI疲れ」　生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "なぜ、三井不動産は「半導体開発」施設を開くのか　都内の新プロジェクト、その狙いは？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
@@ -19,41 +54,6 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google、判断特化型AI「Gemini Decision 2」発表　料金据え置きで精度向上、処理時間は約4割短縮",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？　AI活用を阻む2つのボトルネック",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "グーグル、“創造的な試行錯誤”ができる楽曲生成AI「Lyria 4」 - Impress Watch",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92MU1CbmdNNlhEZ0N0VmFyaWtwT2pnU2FsRV91UElLUm9BM1E4aDhnTEY3Y3FOUXBvUmsxdjJQRGU2dndEQmVyZVV1REtoZTRYQjZ3bnBmZjdnRDlQbksybFZFY1M?oc=5",
    "publisher": "news.google.com"
@@ -64,43 +64,43 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "グーグルが音楽生成AI「Lyria 4」発表、最長5分の曲を作成し、楽器や部分ごとに直せる - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83NmRGNVN4czJTMEJyVjFUbVRqNUwwZGRaaTRVQWpzVk5KdVN0SWtJSEpZc3NTVXZXZ3B3UkFhdVRnVkNGVnk1OHpVV0ZGaFpRcHFV?oc=5",
+   "title": "Googleが音楽生成AIの「Lyria 4」を発表 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzSm05S0k4WElydk9BbnVnV1pPdEY2N09jclZHTTlMOEUyUlFzWjloa1k5aDdaS0d6NERTTU9IZ0J5QXFicGJFZVFzLTdmbDlBb0dldHJfa0g5WktwRDJiMm5wTWo2cmVJSU5oblRn?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI基盤モデルランキング2026を発表。総合はGPT、急上昇は今年登場したMetaのMuseが1位 - note株式会社",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fbWNucV8yMzJTUlRPX2lBdVFlZXlId015ZmJmTi1jOUVKUmxsSl9ldjVEMFB4UWxFU2VHeFZzd0xLcmtvUHc?oc=5",
+   "title": "AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】 - INTERNET Watch",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBidzN6Nl9NeEtXZ3NEdjJTc2ZqWGd5OV9aTFNIRHlCLVB3M3FFRWxQbk9Ockd6RW5YWXBFV0tlTEl6eWtYWGVQWUhLMk9KWDZzRi1rU2x2dFhyZHhqVEhCUVJXZVRteG10MVZ6cFNGcw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の「トランプ流」に誤算 - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5",
+   "title": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uY1VqQ1JoeHZ0SWdGd0VDcjJpS0tSSDdMakJjcHJ1M21pZUFzVG9nT3RCYlR0ZzdjRmxIVUJJc21RdGgtWXJOLWFCa2cxNkp0ZEQ0MjFxWDJsVHRjMFVqM0h1ZDdxdm9IV3FYRThyM3VxNHQ1ZlVxbkZhQ3RJQXM?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIはどこまで「中国寄り」なのか...2686回の回答を分析して見えた意外な傾向（ニューズウィーク日本版） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaVA3M2pQVmIxZUVCZ05IanZUSkhLLXhGa25vTFd6ZkNNa0haX0x4YlNJLUo2cWlGdDFNV0Rrd2lmLUlFYTNndF9fb2hwdzU4bnF5OEtGSHJhYVFlTTRpSUZnTy11bmUzdFZLMWk0WmdRLU1POGh4Nll6MU11cms?oc=5",
+   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54TDFfTWFPS0d3Z2FFeEZTS05OQ25NTFJKekFqWmpKSk9rWkdiUWZjWmNtaURrY0hkS3FEcDRXajdudDNxaC10WTBrcDJkNzJLV1o3UnVDUEFuSFRzYXZ2WVJCMHdYcEhZd21xVnNn?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zMlFwZXlJRExJUGVGbjEzNjlMV2NLSldDSXRqZEpUdDlERTFzQVZLS0llRGhPU0FlSnBnQ21oa202WlJpc2tvYlNQTGc1a2dETnZFbERRWS1udF9qc3Fr?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "メタ、動画生成「Muse Video 2」を発表 最長30秒で音声と同期、広告ツールにも搭載 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1STXpjOVZiM2h4TzNSaDVtTkVZQndQNE5fa2t3amg5bnZzNWdvS1BqZFE1RHVDb3gzUllfZVBPbjFXNllJWTNpNmlFS3VEeW9xcERF?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "生成AIのサブスク、研究費からの支出は認められるか - 日経メディカル",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tY2pyMEYtbHJWaFRKU1FTZTlaZXY3LUFqOUZVdGozTkxqVWFhOUNqYVVDWUl6dXFsSGdtaHM2SHVJbjhQM1ZQdjZfOHZkeU5sbzNlTThlOVlZWEo1NTNXYU41Nk4ycW5KOHBTVm9vNkVEaVVPNjM4RU9SLVlkdw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI大賞2026、ワンストラクションがグランプリ 8組の事例を表彰 - 日経ビジネス電子版",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdlJuMXEtdkdEbkthS0dKYUhJSjdaU3pWT2xzYjdxRUtUU1JLcE90aG9LSXZTdkFXWHlVMkxsMmZJcUlxMVhqTDZhc19ueG9kSllobzlqOTZWaldUUTl2REtYblNuUWc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "36.5％が社内データと生成AI/AIエージェントを連携、一方で6割はデータ整備に課題─インプレス総合研究所 - IT Leaders",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ydGM4MzZVSXNKT3E1YmVjUkFsSEc5OVd5RGxQZTR0aWlESjdiR0pFNk04U21acExfRVJzWE5UQ2s4alo4QnhrV1hIUlNfMDZIRXBF?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "『生成AI、導入したのに全社に広がらないのはなぜか？』というテーマのウェビナーを開催 - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUE44TXBhd1RzbmVtVGljV3ZlWGx5dkV4alBNQmhOTWtocTBxWnVLVWhraEVyWVdZME4xbU1XVHpvM2JUWXYyZGlRa3FlejN4MndaeHJzODNRMTZkaGZfM3FkamVMb2VWaGc?oc=5",
    "publisher": "news.google.com"
   }
  ]
