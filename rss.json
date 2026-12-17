@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "updatedAt": "2026-12-17T22:57:39+09:00",
+ "date": "2026-12-18",
+ "updatedAt": "2026-12-18T03:52:41+09:00",
  "source": "rss",
  "items": [
   {
@@ -54,8 +54,18 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
+   "title": "グーグル、判定AI「Gemini Decision 2」発表、料金据え置きで第三者評価首位タイ - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ME1qMUZKLVU2d2xwNzZLaWZrVmV3QlpFOG45UFIwM0VSbnhySzdfcmJLVzJGMVhMdXRxWVBEV0xTbm1yay1JYTZhdFk4RGJmVFAw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "チャットGPTやジェミニなど 生成AIで大きく変わったデザインの仕事 それでも「どうぞ使ってください」 プロとしての役割を再認識するきっかけに 静岡（テレビ静岡NEWS） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sME9aNTM4elh6OXh5eEU3NVNSbjlpYV90S0w0SFU4R0tka3M1cnQ5cWNrLTJHQV9qb0FfbHlod0Z2Sl81eWFWOEVjSnhwUVh5T1FRQnQ5SU01eUtIZ2Z4dTllRWhIRVNNSDYyRWhJeWVmYlFFSDZTeFlja0JHRWs?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -64,18 +74,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43YzRQUWZQU2FNLTFvR0xDa1VMU3JSLXAtamxJTlB5a0NuM0tfcTNZcTRzcGxjZU14WmxwdUhVRU9UTUhxQ0NjVi13UERWTk1KSWVMNFhjamMxMXVUXzV2dURGa1U0LV9aQUE?oc=5",
+   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定 「生成塗りつぶし」や「生成削除」などが対象 - デジカメ Watch",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52OXhOX0txRVlCSnZzdFk0dmZaVVJYRmlwc1JrS3REVjNsYkNKZmxKYmRRSnBtMi1jMFZwNUJuSnBNLWxXX0VxRFlHV2UwNEJ6YlFybDg3U0xSMHVhd2lkTzhsUQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIのサブスク、研究費からの支出は認められるか - 日経メディカル",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tY2pyMEYtbHJWaFRKU1FTZTlaZXY3LUFqOUZVdGozTkxqVWFhOUNqYVVDWUl6dXFsSGdtaHM2SHVJbjhQM1ZQdjZfOHZkeU5sbzNlTThlOVlZWEo1NTNXYU41Nk4ycW5KOHBTVm9vNkVEaVVPNjM4RU9SLVlkdw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +94,13 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "生成AIのサブスク、研究費からの支出は認められるか - 日経メディカル",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tY2pyMEYtbHJWaFRKU1FTZTlaZXY3LUFqOUZVdGozTkxqVWFhOUNqYVVDWUl6dXFsSGdtaHM2SHVJbjhQM1ZQdjZfOHZkeU5sbzNlTThlOVlZWEo1NTNXYU41Nk4ycW5KOHBTVm9vNkVEaVVPNjM4RU9SLVlkdw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "グーグル、制裁金１６００億円支払いに合意…保護者の同意得ず子供に生成ＡＩ提供・個人情報を収集 - 読売新聞",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hQkxPcVlSb2FjVjBiY1hxTjJ2aVlMVHRQS2k0Z0NncDViUEdVa1RCbnlLM1IyT2tZM0lEaVdOM0lMUDIxME15UmJpSUdiZ0xrSmRYX3dtYk5MajB1b3p5UFBUR0c?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIはどこまで「中国寄り」なのか...2686回の回答を分析して見えた意外な傾向（ニューズウィーク日本版） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaVA3M2pQVmIxZUVCZ05IanZUSkhLLXhGa25vTFd6ZkNNa0haX0x4YlNJLUo2cWlGdDFNV0Rrd2lmLUlFYTNndF9fb2hwdzU4bnF5OEtGSHJhYVFlTTRpSUZnTy11bmUzdFZLMWk0WmdRLU1POGh4Nll6MU11cms?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "プレスリリース：日本広告制作協会（OAC）が『生成AI活用ガイドライン』（全44ページ）を公開。クリエイターがAI時代の道先案内人になるために！（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4VE1mV3FZMmEyb1hfTzRJQUIzMzRTNmRnUUlpTjhYeDhuc3o2Q216RkJQXzRhSGJyWTZPNldKZEdsLVhnNmdqZ1pRd1VuNHhtLTE0V2gzZmRSVzZncHEwZTZYOUs4T0lD?oc=5",
    "publisher": "news.google.com"
   }
  ]
