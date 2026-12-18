@@ -1,8 +1,38 @@
 {
  "date": "2026-12-18",
- "updatedAt": "2026-12-18T10:55:34+09:00",
+ "updatedAt": "2026-12-18T16:44:53+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
@@ -24,34 +54,9 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
-   "publisher": "rss.itmedia.co.jp"
+   "title": "これがRoblox!? 生成AIがゲーム画面をリアルタイムで描き直す - Gizmodo",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VS0xBQTh1aHB3a2dpWFk5bzVuWHRBSFVLV0Uzd01YZS0zOGVacXB5akhHVkNWOUlKMzNFUk1rckZWZzFjYW5qNDFrYmVKYkpEM1JZaGcxc2VRRjVJOGcyczk2ZXk2OW1LYWdzSkhwTF9qNHJ5RV9GNDJ3bUNNY1U?oc=5",
+   "publisher": "news.google.com"
   },
   {
    "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
@@ -59,48 +64,43 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "アドビ、PhotoshopとLightroomに「生成AI完全オフ」設定を追加（Impress Watch） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zQU54WTBZWnlTZUREU21adThxTUd4a2dIcGJoRkdRTjE1bEprUDhKZFktNGx0N1M4SV8zQmh5YkJvY2VJZFUyV3k4M0NIVXhXZlJvNE1EZ1BLTlpOZWVXb1BSbUtLYmJibTEybnVPZjhJVENiSkFaTHBHMGVzV2c?oc=5",
+   "title": "【3社の失敗談】生成AIで「仕事激増」「想定外の請求」…それでも成果が出た打開策（ビジネス＋IT） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0YnVYc25sUHBrbFdZS19kVkhtOXVPOGhnZnFYbmJYalZ4czBLX1dmZW9FWTMya29jLWFuZEFHZG5DSTVyUklrdllNRTM3UXpOX25yTDlRNGR6bXdZaXh3eFVCZndYUFBJQWJfc3lqZ3lHcmFGWG1nRWVBNGJjbUE?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加 - PC Watch",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtUHUySFRPWl9JS1daS05VUl9ldUtKbVNrMk1uS2tMeHNNTlN0MWVPeXg4SnZobXVHSlU3dTExd0p6TGw5eFEwVV8zQVRxcjZ2YzFYVkZTUU5PelhBMmRZaU5yWQ?oc=5",
+   "title": "生成AIの効果を実感する会社は9割、期待を大きく上回る成果は10社に1社。差を生む「AIへの渡し方」を連続起業家が解説『一流のリーダーはAIに何を相談しているのか』12/18新発売！ - 産経ニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YVGs4S1JoWG9pbklGQ2dMNU5MeUR6MDMzODZzMC1SU0ZmNDRTazZuOEFTdGhsSktUYWUzbDRWemVQTTZTRHc3WjRSdVVIUVV3QVllTzJyLUluSWU2amVwcVNobGJtNWZlX0R4SUxrRVBKaFU4Zk1tVF8xUQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "オンラインゲーム規制追加 生成AIチャット対策も検討（時事通信） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGUTdSRVJWVHBSVkkxd2V3RVRPYklhel9EZVRZWF9oX2QxMUR3OGpxUGQ0WW9BaURlYU9DQURVbkVQT1ZmM25mUFB3MTB3SDZMdkNURXNFMFNSVjc4QlJGc2Q3VHlsdVFmMk5TTklHbXJXS09XM0tYSFhuRy1sczg?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "シンキング・マシンズ・ラボ、話に割り込むか黙るかを自ら判断するAIを米国で無料公開 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBadTc5U1phdTdXeXg5d1M5SXVrZjZxeU9VWnJIalB6M2ZSVC1PMHJYRF9QcjZCQlJRQXdKMDduRF96Z19QbnZFSU5TMVpjOU9TTlBn?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "クレスコとAWSが語る、生成AI時代のパートナーの条件 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UMjZfSDF2OEU5dzRSSVl6RXFjckk5d1h5cV85NHVqVk9wbl9OVHNWSjMxX1pDcGh6OF82MWlXZFdvV19IQ01ibmhReW03ZGVrV2gzcEZxNktPU0lDWWtCVDNCOE1STDc5dHRfbkhjWWlLb3R0?oc=5",
+   "title": "福岡県議会、韓国視察の写真を改ざん 生成AIを使用か（アスキー） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pWG5mSWxWTXZJMnVUVHNuTGtaU3RacmZHQXBKMFp4VUR2alNBWkp5SXFyZU1JaWptVWxUVkVTODctbHhEZlhXWUdQWmVGeWxTSXVzckdDejNmLXdkNHdLQXdtYkl2N25DdDNLR0tEaEwzaDFmWW81MTV0V1RSX0E?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 - ダイヤモンド・オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JWHNZTjBKTE9mV0R6NTA0N0otSXpvRVhTbFUwbUVJSjZsX1VGMXcwVDd4VUZwRzY4MXpRU2FpVjllemVOYl9NS3RiSmo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95U3JfNnl0LVoyUUFaNHl5VXduYkE1NG5iMjhYV2x1cWhzeGh0Znc2X3VubWJ0WVlFblpEX0syX0N1emtWR2RjN3VBemctOVFKTXc3TXV3?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "自治体の垣根を越え、生成AIで地域課題の解決へ。香川県中讃広域圏で3日間の生成AI活用合宿を実施（PR TIMES） - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56ek1DTGRPVldjTDZqdnNWTTVRNnFhS1l2U1BKNnJ4bFhlVkRiZjJ5RHdkM2RjclNvaEZlUTEwQk8yMXNuRUpiV2RNZlFWYTNzUzd1ekZObmZFME0yQl9rV1ZjRnFhUkJm?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "オンラインゲーム規制追加 生成ＡＩチャット対策も検討：時事ドットコム - 時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBbndzYlFJT29OVjdOWmN6UUJuRG5KT0hBX1YybFhtQjJuU05POUdqcUZ1WGhsbVBKQ2ZwUFJvVGIzRHdYdzhFcUdDVHBuYmdTOWRwS2tBbUhja3h5ODZqMVV1OA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "矢野経済研究所、国内生成AI/AIエージェントに関する調査結果を発表 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XSmVXbF9UdmcycXluVHJFSzVwakFKb0pHUlJZZ3VJalRaeDJSVzZEcElDU3Y1WWZZMXBqYTlXcS1RYzhXeVpUWkZ3dlA1S1NOTzZieFdBOHNoUmFVWUF5LWJRSFJfWEtZd0tnYw?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない - 東洋経済オンライン",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kVDIwaF8tdTVtWm16M1o1eWxRMXdGbkRuWTZPeExzZV9XUjcxT21CMHp0ckNFaldxVnB5UklYS0daRWIyWkZnbUpOZnRXUXoyX0pFcFJEV0tqWnM?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "プレスリリース：日本広告制作協会（OAC）が『生成AI活用ガイドライン』（全44ページ）を公開。クリエイターがAI時代の道先案内人になるために！（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4VE1mV3FZMmEyb1hfTzRJQUIzMzRTNmRnUUlpTjhYeDhuc3o2Q216RkJQXzRhSGJyWTZPNldKZEdsLVhnNmdqZ1pRd1VuNHhtLTE0V2gzZmRSVzZncHEwZTZYOUs4T0lD?oc=5",
    "publisher": "news.google.com"
   }
  ]
