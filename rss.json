@@ -1,8 +1,28 @@
 {
  "date": "2026-12-18",
- "updatedAt": "2026-12-18T07:39:11+09:00",
+ "updatedAt": "2026-12-18T10:55:34+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
@@ -34,26 +54,6 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
-   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
-   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
    "publisher": "news.google.com"
@@ -64,43 +64,43 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加 - PC Watch",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtUHUySFRPWl9JS1daS05VUl9ldUtKbVNrMk1uS2tMeHNNTlN0MWVPeXg4SnZobXVHSlU3dTExd0p6TGw5eFEwVV8zQVRxcjZ2YzFYVkZTUU5PelhBMmRZaU5yWQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「生成AIがないと困る人」はもう6割に 逆に“あまり使わなくなったもの”のトップは？（＠IT） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wV1lmek1oM2YxZ25OS280Z0Y0d1Q2OERBUXRtSTNZUFJUVEtLQUdxeGdqNm1MQjZYYUZhdF9sejluNmhzN0lrcXlwR0NIZ1hNQ2kxeF9oS0hOS0NSVnJzejJwRlVQYno2N0NQd3FyZXNySW1oaTdlV0lsNnJQSHc?oc=5",
+   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "【3社の失敗談】生成AIで「仕事激増」「想定外の請求」…それでも成果が出た打開策 ｜Seizo Trend - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MMjJNWjItQUdFbDZqbTBOb1JIYzM0cFZheVpyUXhwaUZRUXFpaXozRnlIY3JwQ2RrLU9CZ0toNm00eXNJTVRjOGhTMTN6OWs?oc=5",
+   "title": "オンラインゲーム規制追加 生成AIチャット対策も検討（時事通信） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGUTdSRVJWVHBSVkkxd2V3RVRPYklhel9EZVRZWF9oX2QxMUR3OGpxUGQ0WW9BaURlYU9DQURVbkVQT1ZmM25mUFB3MTB3SDZMdkNURXNFMFNSVjc4QlJGc2Q3VHlsdVFmMk5TTklHbXJXS09XM0tYSFhuRy1sczg?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "シンキング・マシンズ・ラボ、話に割り込むか黙るかを自ら判断するAIを米国で無料公開 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBadTc5U1phdTdXeXg5d1M5SXVrZjZxeU9VWnJIalB6M2ZSVC1PMHJYRF9QcjZCQlJRQXdKMDduRF96Z19QbnZFSU5TMVpjOU9TTlBn?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "クレスコとAWSが語る、生成AI時代のパートナーの条件 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UMjZfSDF2OEU5dzRSSVl6RXFjckk5d1h5cV85NHVqVk9wbl9OVHNWSjMxX1pDcGh6OF82MWlXZFdvV19IQ01ibmhReW03ZGVrV2gzcEZxNktPU0lDWWtCVDNCOE1STDc5dHRfbkhjWWlLb3R0?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 - ダイヤモンド・オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JWHNZTjBKTE9mV0R6NTA0N0otSXpvRVhTbFUwbUVJSjZsX1VGMXcwVDd4VUZwRzY4MXpRU2FpVjllemVOYl9NS3RiSmo?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない - 東洋経済オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BUjRwbkNkMVBTR2syVUNhVWpRY0NsZHQ0SDFuYm5CRFdlR2MxYjJRSjNCX19ScWVZWVZZLUlFRVNsTWM2Zm5BYy1kYWNtckhsYVZha0xNMGR0ZXM?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "グーグル、制裁金１６００億円支払いに合意…保護者の同意得ず子供に生成ＡＩ提供・個人情報を収集 - 読売新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hQkxPcVlSb2FjVjBiY1hxTjJ2aVlMVHRQS2k0Z0NncDViUEdVa1RCbnlLM1IyT2tZM0lEaVdOM0lMUDIxME15UmJpSUdiZ0xrSmRYX3dtYk5MajB1b3p5UFBUR0c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kVDIwaF8tdTVtWm16M1o1eWxRMXdGbkRuWTZPeExzZV9XUjcxT21CMHp0ckNFaldxVnB5UklYS0daRWIyWkZnbUpOZnRXUXoyX0pFcFJEV0tqWnM?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "プレスリリース：日本広告制作協会（OAC）が『生成AI活用ガイドライン』（全44ページ）を公開。クリエイターがAI時代の道先案内人になるために！（PR TIMES） - 毎日新聞",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4VE1mV3FZMmEyb1hfTzRJQUIzMzRTNmRnUUlpTjhYeDhuc3o2Q216RkJQXzRhSGJyWTZPNldKZEdsLVhnNmdqZ1pRd1VuNHhtLTE0V2gzZmRSVzZncHEwZTZYOUs4T0lD?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所 - 山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
    "publisher": "news.google.com"
   }
  ]
