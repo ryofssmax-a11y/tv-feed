@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "updatedAt": "2026-12-19T22:50:07+09:00",
+ "date": "2026-12-20",
+ "updatedAt": "2026-12-20T03:04:50+09:00",
  "source": "rss",
  "items": [
   {
@@ -52,6 +52,56 @@
    "title": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
    "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定 「生成塗りつぶし」や「生成削除」などが対象 - デジカメ Watch",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52OXhOX0txRVlCSnZzdFk0dmZaVVJYRmlwc1JrS3REVjNsYkNKZmxKYmRRSnBtMi1jMFZwNUJuSnBNLWxXX0VxRFlHV2UwNEJ6YlFybDg3U0xSMHVhd2lkTzhsUQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEY2xSZmZzQnpyRmZvWTVIZ0QxM0drMDNXM2dxSTJnZzh0YjlpejNOd3hicmpJWjczcHBEX0xIS0QycE1aUkpQN3FmelZIZ0twdFNPclVRRVVRNERmQXRPMTVqVU80QlBEWS1FWk5lVTFSTWhMeWZRclZhbTVtRDA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "PhotoshopとLightroomに、生成AIキルスイッチが追加される - Gizmodo",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vZ053NE5qS0Yxbm5qemdmYVBMUzNSMExWMHczQkRsX1NLcU96WU8yQ1ozSE1zamtoNk9HcGtsOEE0a2pNWDdwYWs5NXYtLUZIQW1iQ0VhWVQzY0tiZkUzQWt2eXllY054ZFotRGN0MTlEWENtQm0welNFODVSQQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "日本広告制作協会（OAC）が『生成AI活用ガイドライン』（全44ページ）を公開。クリエイターがAI時代の道先案内人になるために！ - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85QkZFdW1aWTEzTlNKNTFROU9LSUtPNXhjcWJDVHZjcFliRFJ6LVBkdDNsclk4SUUxY1dMemEwbHNXdnljenV5V0huNnZqTHVKaExqYmdzczBodE94TXVDQnRoY1YtMDF0bkE?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFT2N6VEJrZUxOeVhDWkpfdXo5TFplVERUYVlTNWJGN043aG5JZjhSbFhEM01taVNOQktHZ2kzUHVaYXZ0WnVKUlozUGZ3b3dfTVdrRlBkV3haR0JlVkxYRVZFYW9NdTQ2V3JES3JOQlI4TnhVUlRILTJ3WUwwYjQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "ＡＩコスト増大に悩む企業 月９０万円、利用制限も - 静岡新聞DIGITAL",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ndHpwd052VGJmNllneWpmLU00bWoxV0cyYlUzQzFZclR5RnFldDZXeWUwQWxocENQd1Q0TWdvVnY0VGowMDdPOXl4OUE0QQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI利用料が増大 企業の悩みの種に - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iWkdPdjV2blhkUExmVTAtNGhCWmFQNnJBejJVVmVIMFZxVXQzTmxzNjBfX0s3aEU1UUt6RGw0WXQ4NDZyNjlzT25Pbm9JbVlM?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AWS、Z.aiの「GLM 5.4」をBedrockで提供 画像・動画に対応、Z.aiはデータ閲覧不可 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWdTVNWlVVckRKUmw4WU5yQ0Z4WUpCV1lqV0hhb1A2OWV3Zlpyd2hzT3VHSjZ3WU1hWnBxZGsteUJac29GSTN4YUIxaGlCekFrZG44?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場 - 窓の杜",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWjVNa3JTV0dpUDFscHYzcnBWTWctOVk0YlQ4Yl9UZHpSRk5ieTV5MEpXZ1hjZ3l6azZkMGRPTmc2NkFpLWQ4QkZxeFVYdXNYaUVzLVJvTkhMNjk0eGo1UEpic1Q0Q21v?oc=5",
+   "publisher": "news.google.com"
   }
  ]
 }
