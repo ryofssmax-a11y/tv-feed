@@ -1,8 +1,18 @@
 {
  "date": "2026-12-19",
- "updatedAt": "2026-12-19T04:28:00+09:00",
+ "updatedAt": "2026-12-19T16:38:10+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
@@ -44,18 +54,13 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "これがRoblox!? 生成AIがゲーム画面をリアルタイムで描き直す - Gizmodo",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VS0xBQTh1aHB3a2dpWFk5bzVuWHRBSFVLV0Uzd01YZS0zOGVacXB5akhHVkNWOUlKMzNFUk1rckZWZzFjYW5qNDFrYmVKYkpEM1JZaGcxc2VRRjVJOGcyczk2ZXk2OW1LYWdzSkhwTF9qNHJ5RV9GNDJ3bUNNY1U?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定 「生成塗りつぶし」や「生成削除」などが対象 - デジカメ Watch",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52OXhOX0txRVlCSnZzdFk0dmZaVVJYRmlwc1JrS3REVjNsYkNKZmxKYmRRSnBtMi1jMFZwNUJuSnBNLWxXX0VxRFlHV2UwNEJ6YlFybDg3U0xSMHVhd2lkTzhsUQ?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -64,23 +69,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加（PC Watch） - Yahoo!ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YbV9nM3Q4dzRHMEhQN2M3OUVlQWUtNGh4aEtMdWFnam50SHlKbzctMHNWbWZPR081WEs5MVd1RFluRnhKb1h2MDhXeXNaeHhZVkZrT1l6TTBLUHNuRHhLNGg1dW93blJtTkkzUnhBdE1xVjg3eS1DY19pRTV3UGc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "グーグル、新AI「Gemini Helium」を公開 前世代並みの知能で出力トークン40％超減 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BdHhyTUdQYW9fWnVJRHQta2h4MXhjVkFESXU1SjMtcS10cFI5dHZhZ0FMSnF0LTREclBRakozY3dTUmhWQ0ZOdlowU1p2RnJLd2tJ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 - ダイヤモンド・オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95U3JfNnl0LVoyUUFaNHl5VXduYkE1NG5iMjhYV2x1cWhzeGh0Znc2X3VubWJ0WVlFblpEX0syX0N1emtWR2RjN3VBemctOVFKTXc3TXV3?oc=5",
+   "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場 - 窓の杜",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWjVNa3JTV0dpUDFscHYzcnBWTWctOVk0YlQ4Yl9UZHpSRk5ieTV5MEpXZ1hjZ3l6azZkMGRPTmc2NkFpLWQ4QkZxeFVYdXNYaUVzLVJvTkhMNjk0eGo1UEpic1Q0Q21v?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +84,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "介護業務に特化した生成AIサービス「エクサベース AI for 介護」提供開始 - マイナビニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MbEhkMml6Xy1wMlVlTmlUY3JJXzBMcHM2WFFjblFTY3pRVFJBMTZfcUlOa0psS3pqMzFvaXRrQ0FJRzlCajQ4Nk54RTU4UndVdkZ1UFlBMU5qZU5DZ0I4X0RURlhVM3RI?oc=5",
+   "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 - ダイヤモンド・オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95U3JfNnl0LVoyUUFaNHl5VXduYkE1NG5iMjhYV2x1cWhzeGh0Znc2X3VubWJ0WVlFblpEX0syX0N1emtWR2RjN3VBemctOVFKTXc3TXV3?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "30人でも300人でも基本料は年24万円。法人向け生成AIサービス「AceDo Workspace」が無料トライアルを受付中 - Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nSzBNdG96TTFRMUNxRUYzOS1EZ0oyVXoxOEd5R2FYSEJZeEpKRDJ6VHNRbF9WY0ZJb1Y1M25PelB1bnVkREx2OV91dzY4aUpkZmdCLXdzX3V4WkdxT0Y4TzdpNEJZaXZ4d0xRVEREellOSkU?oc=5",
+   "title": "福岡県議会、韓国視察の写真を改ざん 生成AIを使用か - ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rUWI4ckV0QlA2QmhJZng3bExPOUJ5TnR6VUFGQUZPRVJpNmFmNjRIWnhmTkRSbUg5M2tqbG1nb21QM1NpRG43S09GYWc2WjBLZEtSaw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "自治体の垣根を越え、生成AIで地域課題の解決へ。香川県中讃広域圏で3日間の生成AI活用合宿を実施（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56ek1DTGRPVldjTDZqdnNWTTVRNnFhS1l2U1BKNnJ4bFhlVkRiZjJ5RHdkM2RjclNvaEZlUTEwQk8yMXNuRUpiV2RNZlFWYTNzUzd1ekZObmZFME0yQl9rV1ZjRnFhUkJm?oc=5",
+   "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ - ZDNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5velRiZF8tSTVETEFweUREbW1kd01fZExsVHlUYUtlXzN1V19FZVotdnpkWjAwOXBYVHBaT3llaGlsZGYxbWhkY0g3REtvaHlpX044?oc=5",
    "publisher": "news.google.com"
   }
  ]
