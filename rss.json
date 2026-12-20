@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updatedAt": "2026-12-20T14:29:53+09:00",
+ "updatedAt": "2026-12-20T20:04:08+09:00",
  "source": "rss",
  "items": [
   {
@@ -54,18 +54,13 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
+   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超 - 産経ニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "生成AIが挙げるWeb制作会社、1位はLIG（出現率51.9％）【2026年12月調査】 - PR TIMES",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SVFDLUpEVHNwQTVJLXJoaWVFUkhMSHNGN19TZ1F0ZHpEYnZrVDFCZ1BJQVNPdHl6eG00RFlPVVRvdWR2Z1pEUWdPSThJSjByVm5UTmUxbVA5VmFFR2RHakNmWFJCY1RkcXZB?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "これがRoblox!? 生成AIがゲーム画面をリアルタイムで描き直す - Gizmodo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VS0xBQTh1aHB3a2dpWFk5bzVuWHRBSFVLV0Uzd01YZS0zOGVacXB5akhHVkNWOUlKMzNFUk1rckZWZzFjYW5qNDFrYmVKYkpEM1JZaGcxc2VRRjVJOGcyczk2ZXk2OW1LYWdzSkhwTF9qNHJ5RV9GNDJ3bUNNY1U?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKS0JrQ2I1OXRZak9ibjFxUm1CZ2tGRVc1NzdYQmdDRnhvRXFfa2JlakdwOUVlZEthUVRIQW1UX08xZGY2NF9QYmlHMUNqVFcwOVZ1TC1QZC1mZw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -74,13 +69,23 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "生成AI対応、法務の最重要課題に ソニーGは専門組織で情報分析 - 日本経済新聞",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNUh2QmY5OXFzZFljeU5tYnc4Z0YwY3AtVC01R0ZFMWRYZWNxdmxLODNCOW1kbG4yTUYxM1lLeGRWaWN6NUZzWGUtcVpjMFJ4SmxTd0JzZVdBNk1jSXd2ZThFTEZ1ekpDTHBuTw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 | NHKニュース | 事件・事故、ＡＩ・ネット・ＩＴ、検察 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
+   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcVZkWjN2dHVweDhDSDc5aUdvYmpmTWlGVUlfYTlNRlVHa1ZDS3JpYkp6ZlRwbGlBZUN6Z2sxdHlIYlFsMEdqNXRzT21wVFJTN2RXVw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言をAIで検出 取り調べの検証で新システム導入 - 写真・画像(1/1) - 西日本新聞me",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcGJIeUhRT1RIbm0tZ1ZjYXVyMXQ0clNBZmxweFkzRF9BTmhhMGd4SVEwUkk2U0thZWNETWVXSjdzZ01fZ1lQWFBSQlhDQmlTT2h4RTMxOA?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 - ダイヤモンド・オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JWHNZTjBKTE9mV0R6NTA0N0otSXpvRVhTbFUwbUVJSjZsX1VGMXcwVDd4VUZwRzY4MXpRU2FpVjllemVOYl9NS3RiSmo?oc=5",
+   "title": "検察の不適切発言をＡＩで検出 - カナロコ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kaUU0YzBxeGhYcDZsUGVmanBEQWZxSXVrb2w0R3FfSFNQTWROVVVfaG9WUVQyX3pWRWYwUGdVdDlsMmxlTjF6WjZ2eDN2RVVhSmpQOVVBY01IaWhqeVFPUkszcTJjZmM?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "AWS、Z.aiの「GLM 5.4」をBedrockで提供 画像・動画に対応、Z.aiはデータ閲覧不可 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWdTVNWlVVckRKUmw4WU5yQ0Z4WUpCV1lqV0hhb1A2OWV3Zlpyd2hzT3VHSjZ3WU1hWnBxZGsteUJac29GSTN4YUIxaGlCekFrZG44?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "インプレス、出力の「AIっぽさ」を消す実践書を発売 西脇資哲氏が生成AIとの対話で違和感を解消する方法を解説 - 株式会社インプレス",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpQWhSNTlvUk5ORllQQnVFNTN5VFNUZkFBVnhiX1R2ZHlwb3FLeGk3WXB3VmJhUTBiRmdZa0lOanFyT2t4Nk05anV0cHVxdGVfZ200WU1JZkxEMjkzME83VlV2Yw?oc=5",
+   "title": "OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2LUNYRlRmZjE3QmpuMkNCT0Y1T0x5TGhscHAzSkU4YlFnWGVCaXg4bThCSEdvdUFSSEVvOHlLN1dDR0dTV1M1RnlfdElid25qZ1Bj?oc=5",
    "publisher": "news.google.com"
   }
  ]
