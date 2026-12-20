@@ -1,8 +1,28 @@
 {
  "date": "2026-12-21",
- "updatedAt": "2026-12-21T05:13:58+09:00",
+ "updatedAt": "2026-12-21T08:45:10+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
@@ -34,33 +54,13 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
-   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
-   "publisher": "rss.itmedia.co.jp"
+   "title": "生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VT3RmUjFvNmN5c1VNYXRmZUMwb1dsanpBRlJjNFpJRVZsNUxhT3N3MjUzdWZmWEVueEVWei0zNTNGZWhTRENMRWdwMTNvQWdt?oc=5",
+   "publisher": "news.google.com"
   },
   {
    "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超 - 産経ニュース",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（産経新聞） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONU1hVGRGNl9KcXFYcUp0LXlZMXFZZm5lRDRVdFlJZDFGRy1RdWVpa1NRMmJRUUxkQXp6RlJobUtDMVdld25mdXZWdHByamZHdVhhVEt5cnBsdmtEODR4aG90d1cyaGQ2ZzNaWVhGR1NlUXFUSHdTZUFSY0RjYktqTDl0aVBmbVVt?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -74,13 +74,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "OpenAI「1強」変化、競争激化 生成AIの業界地図 - 日経クロステック",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52TjlMZE4zX01pU2diU28zZjU4YkVOY2xZZEV4Q0dnQ1NtNEFYb002anRxS0ZLUjJwSGtYbnFTUzV6Vzk0T29NQjdNU0p3VmxBYUc0bzNNRktVRmtwc1RWZWNTQ2x4c2U5bGZ6bg?oc=5",
+   "title": "生成AIの授業活用が3倍超に、首都圏の中学入試実施校を調査 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BUzZzSTlxaU1UTS1YVlZDNU1XNVpYTExYN1pBc0pzQVVockpJeS1INUV6UjdJZGE4ekt6aTlmdkpNNHYxUTN2eTlCeXpneVFRdVFnMUJiZmxsblhVUW93UDRoRzg?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,8 +84,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcVZkWjN2dHVweDhDSDc5aUdvYmpmTWlGVUlfYTlNRlVHa1ZDS3JpYkp6ZlRwbGlBZUN6Z2sxdHlIYlFsMEdqNXRzT21wVFJTN2RXVw?oc=5",
+   "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02eW1meVlHaENLd2dDbmNUMHRaZTFTRmxTakVoUVQycmh3dnJRSTJxZ1VuSi1UUmhCTU9oUDh6SHp3azdKSC0xUzQ0YlFWWTcwMHdQUWhwaFlCNDU0Q2JNQw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -99,8 +99,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "デジタル赤字 拡大懸念 生成ＡＩ、海外依存高く - 琉球新報デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Wa0NvcVF1NktIRV9MaHBzMFozaHBpYnBMbUdEMFZaUnNidkRmcDJKY01BQ3dTQUdJOVdBTzBaaVpDWWJSTmRVTnpVWEpqWnE2UkxCNW5qcnJLcThxOF9VZjZ3?oc=5",
+   "title": "OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2LUNYRlRmZjE3QmpuMkNCT0Y1T0x5TGhscHAzSkU4YlFnWGVCaXg4bThCSEdvdUFSSEVvOHlLN1dDR0dTV1M1RnlfdElid25qZ1Bj?oc=5",
    "publisher": "news.google.com"
   }
  ]
