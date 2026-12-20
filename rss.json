@@ -1,8 +1,18 @@
 {
  "date": "2026-12-20",
- "updatedAt": "2026-12-20T06:34:15+09:00",
+ "updatedAt": "2026-12-20T09:27:08+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
@@ -44,23 +54,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
-   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定 「生成塗りつぶし」や「生成削除」などが対象 - デジカメ Watch",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52OXhOX0txRVlCSnZzdFk0dmZaVVJYRmlwc1JrS3REVjNsYkNKZmxKYmRRSnBtMi1jMFZwNUJuSnBNLWxXX0VxRFlHV2UwNEJ6YlFybDg3U0xSMHVhd2lkTzhsUQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEY2xSZmZzQnpyRmZvWTVIZ0QxM0drMDNXM2dxSTJnZzh0YjlpejNOd3hicmpJWjczcHBEX0xIS0QycE1aUkpQN3FmelZIZ0twdFNPclVRRVVRNERmQXRPMTVqVU80QlBEWS1FWk5lVTFSTWhMeWZRclZhbTVtRDA?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -69,18 +64,13 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UeGg5M2VrOHN0YV9PYmVWWkc1RzdjaV9QY19FNkNManN4M2FaUFJnS0hqNGZZLV9tWHF1Vm16b1F0Q1J4Rl9CNjJyaEJOS2RPZnc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "生成AIが挙げるWeb制作会社、1位はLIG（出現率51.9％）【2026年12月調査】 - PR TIMES",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SVFDLUpEVHNwQTVJLXJoaWVFUkhMSHNGN19TZ1F0ZHpEYnZrVDFCZ1BJQVNPdHl6eG00RFlPVVRvdWR2Z1pEUWdPSThJSjByVm5UTmUxbVA5VmFFR2RHakNmWFJCY1RkcXZB?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI対応、法務の最重要課題に ソニーGは専門組織で情報分析 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNUh2QmY5OXFzZFljeU5tYnc4Z0YwY3AtVC01R0ZFMWRYZWNxdmxLODNCOW1kbG4yTUYxM1lLeGRWaWN6NUZzWGUtcVpjMFJ4SmxTd0JzZVdBNk1jSXd2ZThFTEZ1ekpDTHBuTw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "デジタル赤字 拡大懸念 生成ＡＩ、海外依存高く - 琉球新報デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Wa0NvcVF1NktIRV9MaHBzMFozaHBpYnBMbUdEMFZaUnNidkRmcDJKY01BQ3dTQUdJOVdBTzBaaVpDWWJSTmRVTnpVWEpqWnE2UkxCNW5qcnJLcThxOF9VZjZ3?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +79,28 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "ＡＩコスト増大に悩む企業 - 下野新聞社",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmUmFsVGx5Q2RsVEwwcHBLeTJGcTZ4YnFYa3RzT2xTR2pCNG4yMlRsZGFrbWJ3ejg0eHZXbzlIOWVhcTE2X1p0czVzSHVMNzJsNjZhR0RmRFh6SlE?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "ＡＩコスト増大に悩む企業 月９０万円、利用制限も - 静岡新聞DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ndHpwd052VGJmNllneWpmLU00bWoxV0cyYlUzQzFZclR5RnFldDZXeWUwQWxocENQd1Q0TWdvVnY0VGowMDdPOXl4OUE0QQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 | NHKニュース | 事件・事故、ＡＩ・ネット・ＩＴ、検察 - NHKニュース",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AI対応、法務の最重要課題に ソニーGは専門組織で情報分析 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNUh2QmY5OXFzZFljeU5tYnc4Z0YwY3AtVC01R0ZFMWRYZWNxdmxLODNCOW1kbG4yTUYxM1lLeGRWaWN6NUZzWGUtcVpjMFJ4SmxTd0JzZVdBNk1jSXd2ZThFTEZ1ekpDTHBuTw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「新興宗教感がある」漫画家・ヤマザキマリが危うさを感じた「生成AIの優しすぎる回答」 - ダイヤモンド・オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JWHNZTjBKTE9mV0R6NTA0N0otSXpvRVhTbFUwbUVJSjZsX1VGMXcwVDd4VUZwRzY4MXpRU2FpVjllemVOYl9NS3RiSmo?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "デジタル赤字 拡大懸念 生成ＡＩ、海外依存高く - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Wa0NvcVF1NktIRV9MaHBzMFozaHBpYnBMbUdEMFZaUnNidkRmcDJKY01BQ3dTQUdJOVdBTzBaaVpDWWJSTmRVTnpVWEpqWnE2UkxCNW5qcnJLcThxOF9VZjZ3?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AWS、Z.aiの「GLM 5.4」をBedrockで提供 画像・動画に対応、Z.aiはデータ閲覧不可 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWdTVNWlVVckRKUmw4WU5yQ0Z4WUpCV1lqV0hhb1A2OWV3Zlpyd2hzT3VHSjZ3WU1hWnBxZGsteUJac29GSTN4YUIxaGlCekFrZG44?oc=5",
    "publisher": "news.google.com"
   }
  ]
