@@ -1,8 +1,33 @@
 {
  "date": "2026-12-21",
- "updatedAt": "2026-12-21T12:54:16+09:00",
+ "updatedAt": "2026-12-21T20:29:56+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIの“PoC止まり”を招く「回答根拠が分からない」「導入効果が読めない」を解消するサービス",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIトークンを浪費しない「常時稼働」とは？　無期限、無監視で動くエージェントを支える5つの基本構成要素",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004221/",
@@ -29,48 +54,23 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
-   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
-   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超 - 産経ニュース",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
+   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（産経新聞） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ja2I1VW9Ob3hmVUE3Q2pDeVhOTldJRFM5RzgwX3g1Sm8xZU1LY1hUN1FYazhfenA1OEZmLUJNc0cwQ2lGUXBjVE93RER3cFVzWDlfM2IzRTY5eUU3RlMzazVYOWs0d05aX2FmOFdaYzA2cGVQT1FZRnh5VlJ4UkU?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "AI利用料が増大 企業の悩みの種に - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iWkdPdjV2blhkUExmVTAtNGhCWmFQNnJBejJVVmVIMFZxVXQzTmxzNjBfX0s3aEU1UUt6RGw0WXQ4NDZyNjlzT25Pbm9JbVlM?oc=5",
+   "title": "「LLMOチェキ」導入事例：生成AIの会社なのにAIに紹介されなかったトレンドタウン、記事の公開から約3週間でAIの回答に自社サイトが引用され始める（PR TIMES） - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBQUNQN1BjV3JYTlNtLWlGcHFpbTN5STZCaVhUNjJRNEJwdG1oaW12TWtlanhqNnQwTkU3LUpPWXhualQ4ZFM0ZHlzYmJUWF9tTDdHWWFQUkY3VVd5NE9qaHFZRHEwY3Bz?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 | NHKニュース | 事件・事故、ＡＩ・ネット・ＩＴ、検察 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
+   "title": "「生成AIに対するホワイトカラー従業員の意識調査」の結果概要 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTnI0MDVkNTNfRmp0ZzlHb0hXR0dmbk5ZSGRmTVZnakZOdFFNVlljZ3hKLWxsdGQxX3pNQlk1TmxlWXZyN1AyV2hKNWhZbTBTNmxId0xhQnBEczJNVkE?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,13 +79,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "ネオジャパン、グループウエアに生成AI機能 - 日刊工業新聞",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1djEtdVN0SkRYbFNwYmwtTUw3LVRaMjFyU3RCYWdPMEl6MThJRXZJVmFDY0trVnNsN2VybFpyUzd6ZE0tRDdMbUVIX2xsMHpHNnMwN1dUNk0?oc=5",
+   "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 | NHKニュース | 事件・事故、ＡＩ・ネット・ＩＴ、検察 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcVZkWjN2dHVweDhDSDc5aUdvYmpmTWlGVUlfYTlNRlVHa1ZDS3JpYkp6ZlRwbGlBZUN6Z2sxdHlIYlFsMEdqNXRzT21wVFJTN2RXVw?oc=5",
+   "title": "ネオジャパン、グループウエアに生成AI機能 - 日刊工業新聞",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1djEtdVN0SkRYbFNwYmwtTUw3LVRaMjFyU3RCYWdPMEl6MThJRXZJVmFDY0trVnNsN2VybFpyUzd6ZE0tRDdMbUVIX2xsMHpHNnMwN1dUNk0?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言をAIで検出 取り調べの検証で新システム導入 - 写真・画像(1/1) - 西日本新聞me",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcGJIeUhRT1RIbm0tZ1ZjYXVyMXQ0clNBZmxweFkzRF9BTmhhMGd4SVEwUkk2U0thZWNETWVXSjdzZ01fZ1lQWFBSQlhDQmlTT2h4RTMxOA?oc=5",
+   "title": "電力から鉄道・航空へ、生成AIと数理最適化で業務変革を広げるグリッド【ロボスタ年末年始企画：キーパーソンに聞く2027年の展望】 1枚目の写真・画像 | ロボスタ - ロボット･AI情報WEBマガジン - ロボスタ",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjb1FybmJhOHpPMXZibFlYVFB4LS1UUC1hYXUySnVHMzB5Q0dUcmtlNTROR3FOX2Z3TDRWOFZhc2liR2hlUUJWRnRTTlpUd0dycVU3LWZzbk5GNjBnWUUyN014R193OFFJR1RlZjFGSGRFNjQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "三菱オートリース、与信審査に生成AI「案件審査サポートAI」導入…三菱総合研究所と共同開発 - レスポンス（Response.jp）",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50cVh2U0k2VTR6dWhERkJjOTZ6VUQyUzMtY3IxSWdYRFo0WjhpNXdlcWhsUjhtZ3huMnFZRjJ6OW1VRXpnUlpnSm4wbll1ZUhRSUNSR2NZczJuSWwyTVVR?oc=5",
+   "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向 - Game*Spark",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KZjJGVEpUcFZ6TWFoSFZiVHhoclBLYmVRQkhlbWVwalVCVXk0ajVIelNjTG5zczJFeHFxYlRhTnhFSjE2M25sR203Q0QtUDhxd1ZHMUFza3ZDNmdBYXhnN3BCNXJmZw?oc=5",
    "publisher": "news.google.com"
   }
  ]
