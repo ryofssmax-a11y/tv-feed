@@ -1,8 +1,33 @@
 {
  "date": "2026-12-21",
- "updatedAt": "2026-12-21T08:45:10+09:00",
+ "updatedAt": "2026-12-21T12:54:16+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004221/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "ロボットと人の恋愛を規制？　中国政府がガイドライン提案　「感情的な依存」を危惧",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004085/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現　京都の旅館が実践する驚きのAI活用",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
@@ -29,33 +54,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "生成AIが偽サイトに誘導 なぜ誤信 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VT3RmUjFvNmN5c1VNYXRmZUMwb1dsanpBRlJjNFpJRVZsNUxhT3N3MjUzdWZmWEVueEVWei0zNTNGZWhTRENMRWdwMTNvQWdt?oc=5",
+   "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -64,18 +64,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超 - ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0RBQWR0enZJZjdJX1h4T2JJbmtHX2hhYll5MG4ya09tTm5zd1FJSTdUSVM0c1V5VjNhSGxZZzUzeG0tNWFLaUc4dUpsUS1UU2NtRE1jY0diN3pEeERWbVZma0xFcGtRNWFtWWRWZG1RdGtBY0Y1VUtGMmlGRDZ0QVU1RjhLdVFGdnViNFRBS0VPb05DSVRqeXQwM2xrQXpxQ2xuTk5jb3hjYWpNdzJXM9IBrwFBVV95cUxNY0U4ZTk5OFo0akF5OFdscWlwU2l4aDh2R2ZkLVRkWXFIWTBUNEFMSVJ2bklQam5jQXBENmRITm5uYWVRNDhjazBYUEdEY2lJeTFTaElZUkk5MmNkNjNQM2FDQ1RncnJhNVE2YkI4eXVoT29vWlV2NlA1aU12dGR3VU1QTmowMXBOWmd4dkRuV1lSLWFIZDF2aWhsN0stTTBfTlp2Z05BcXNIYWd4bEtV?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "動画生成AI「PixVerse V7」、最大60秒を一度に生成 1080pで1秒22円 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ranFodHZYZGZOSnUyd2V3dTlscnBfcllsZDk5NE4xMlZMelhIekxYeUo3YjJrUVhOM3hKekVvR2hZX005OXhnVlJibEQ0OGw4alNVN05GRkdEU3N5WVlHU1RnQzB4eHg1WnZGVHJHWHB1OFRRUGRWTmNMbENUaXc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIの授業活用が3倍超に、首都圏の中学入試実施校を調査 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BUzZzSTlxaU1UTS1YVlZDNU1XNVpYTExYN1pBc0pzQVVockpJeS1INUV6UjdJZGE4ekt6aTlmdkpNNHYxUTN2eTlCeXpneVFRdVFnMUJiZmxsblhVUW93UDRoRzg?oc=5",
+   "title": "AI利用料が増大 企業の悩みの種に - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iWkdPdjV2blhkUExmVTAtNGhCWmFQNnJBejJVVmVIMFZxVXQzTmxzNjBfX0s3aEU1UUt6RGw0WXQ4NDZyNjlzT25Pbm9JbVlM?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -84,13 +74,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
+   "title": "生成AIの授業活用が3倍超に、首都圏の中学入試実施校を調査 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BUzZzSTlxaU1UTS1YVlZDNU1XNVpYTExYN1pBc0pzQVVockpJeS1INUV6UjdJZGE4ekt6aTlmdkpNNHYxUTN2eTlCeXpneVFRdVFnMUJiZmxsblhVUW93UDRoRzg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02eW1meVlHaENLd2dDbmNUMHRaZTFTRmxTakVoUVQycmh3dnJRSTJxZ1VuSi1UUmhCTU9oUDh6SHp3azdKSC0xUzQ0YlFWWTcwMHdQUWhwaFlCNDU0Q2JNQw?oc=5",
+   "title": "ネオジャパン、グループウエアに生成AI機能 - 日刊工業新聞",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1djEtdVN0SkRYbFNwYmwtTUw3LVRaMjFyU3RCYWdPMEl6MThJRXZJVmFDY0trVnNsN2VybFpyUzd6ZE0tRDdMbUVIX2xsMHpHNnMwN1dUNk0?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは - ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcVZkWjN2dHVweDhDSDc5aUdvYmpmTWlGVUlfYTlNRlVHa1ZDS3JpYkp6ZlRwbGlBZUN6Z2sxdHlIYlFsMEdqNXRzT21wVFJTN2RXVw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIの経営効果を阻む「3つの壁」 AIソリューションを外販する矢崎総業はどう挑む？ - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVbTVEb254Q1RWZ2pHV3RCdUhUR1doWWdrR2w5SDNnUXJrMGRDZ0R4TmhKLTZQQnhPaGp0aV9GaHFuQVppemVEb19jRWoyX1AwQ0JVMzdFdkt6VTVJcXFLbFVKbDZZbnJ0OEJVcVpkVlpucVd1?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -99,8 +99,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2LUNYRlRmZjE3QmpuMkNCT0Y1T0x5TGhscHAzSkU4YlFnWGVCaXg4bThCSEdvdUFSSEVvOHlLN1dDR0dTV1M1RnlfdElid25qZ1Bj?oc=5",
+   "title": "三菱オートリース、与信審査に生成AI「案件審査サポートAI」導入…三菱総合研究所と共同開発 - レスポンス（Response.jp）",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50cVh2U0k2VTR6dWhERkJjOTZ6VUQyUzMtY3IxSWdYRFo0WjhpNXdlcWhsUjhtZ3huMnFZRjJ6OW1VRXpnUlpnSm4wbll1ZUhRSUNSR2NZczJuSWwyTVVR?oc=5",
    "publisher": "news.google.com"
   }
  ]
