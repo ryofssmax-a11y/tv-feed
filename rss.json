@@ -1,8 +1,48 @@
 {
  "date": "2026-12-22",
- "updatedAt": "2026-12-22T11:17:39+09:00",
+ "updatedAt": "2026-12-22T18:20:46+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
    "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
@@ -14,78 +54,43 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AI文字起こし「Notta」2日ぶり復旧　攻撃検知で一時停止　顧客データへの影響は「調査中」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「使い捨てアプリ」の時代が来る？　Microsoft「Copilot Code」から読み解く転換点",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超（産経新聞） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ja2I1VW9Ob3hmVUE3Q2pDeVhOTldJRFM5RzgwX3g1Sm8xZU1LY1hUN1FYazhfenA1OEZmLUJNc0cwQ2lGUXBjVE93RER3cFVzWDlfM2IzRTY5eUU3RlMzazVYOWs0d05aX2FmOFdaYzA2cGVQT1FZRnh5VlJ4UkU?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5odENvLXprazYxQnhxYzR2SkxtQ1FwaXp6NFlabHhENVJHSkRvOFdsR2lsRUNqeW1FbUVYUHAzRGd3M0VEMmlNXzQ2ZklFbFJ1MkRlTWFYM1RUY2tjYk42QzBPWWg?oc=5",
+   "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超 - 産経ニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "LINEヤフーの「Yahoo!ふるさと納税」、生成AIに相談しながらお礼品を探せる機能を実装、ChatGPT上での検索にも対応 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSFp2OW5JZVJ2UC1iQUZZeVlEWk5pb0EtX1JOaHBNbXRaaUc1X2ZSRXVTUVBXa3hEck85VVZjazgyazZqV0kxazVZZ1NYR0E3aFBXaHY4TGFsdllvZ3FjcFRYdWtyWW95aG1XV2VrN0hJUWVEUENnVjJ5RF9ZYWc?oc=5",
+   "title": "プレスリリース：3Dモデル生成AI「Tripo Play」の日本総代理店に スタータープランの提供を開始（PR TIMES） - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HSWtnUTdXemM4a3pfd2o5UkFHMGkxbDdqeTBTc2pqQXdKTmdWa0ZIUTkzZ2s3NlM2RjRpUTROVjRoZDVrb0xXaTFyTmZZNERrRmU5ZzYxdGluNk5NRXhzWHFJY3ZVb3p4?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "米アンソロピック、AI規範改定 自ら不正発見なら利用者らに報告（共同通信） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVE1Qa0I0WFE4UTJxT3dxb3hRSTVLcmxrbFFSdlAxZ0RNRlZGbTZibFdLTXN4T0FFMDZiQmtoN1lhdTV2RjB0UmJSTEhDSlZjY0NTb0F0b2pDWGxjWEsybDk5RnJnVEh2eHVhbGN2M21XRlhmdm1IX2plRDVWTWc?oc=5",
+   "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向（Game Spark） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NcUtmZXRRRDhEWGtibDdocUpKdGN1NmdUTnd3QWxFYjRhRkpqNERXTWEyUzA2RWNVRkxJdVpFNlVqWDlENjI2SC1xRUlfUVVycnd4Z1l1cVZiZ05CMXBDazItN3pVanM2TllzdDF5Q0FZVURoOXpURnlMNmgzRzg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能 - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBodi04Uk9qQm1oRVJqUlNXYTc1blp6YTFKd2MydDI0eUl5UlBOU0t1NEl1N2xlUFQ5YWQ3cXVnbnRoN0N3NEg1MVBwck1pdXEzQ2tyWmtkb0k?oc=5",
+   "title": "北九州市、閉域環境で区役所業務における生成AI活用を実証 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OOGlpVUw5aEx4TThZaGd4eEZnWTVQeDM0SDJWR21wdGpBaThtckI5X3JhRmdMQmMzNXVwUVBjd01qZW1kaW5LWGF5MVg0TC1VUUhpOVRkdDU3bVRtdUN1NXhlUXV0Wi0wd1EyRGpoTTJCQWQ3bGJPRkpmdTRIZlU?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIが児童相談所へ連絡促した例も 児童虐待の相談、岩手県内で後絶たず スマホ利用巡り親子衝突、暴力 - 岩手日報",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YZlVFbk1EakZIQzdHNzZEUlFJTnRUbEJ0UmNyeWJaVU5LMGlydUx6b0UxSG8zVHF2NU5xZ2l5TTk1X0lXcFVWZEFERU1RVXgwM0pLZFFjN2VwVGFoYlBtWjJB?oc=5",
+   "title": "北九州市戸畑区役所、内部事務に生成AIを適用する実証を開始、国産クラウドと閉域接続 - IT Leaders",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVdHR3SkJBUHp0M0trelEyTFo1eFJkZHB6eFMzU0dxblRlcDZSWV9TOWU4OGZxRGQwS2hoeGkxVHlIWUlLUlFOakxSQWRISExtTDFv?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "日立と北九州市などが閉域環境で実証、個人情報を扱う自治体業務でも生成AI活用 - マイナビニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90anVKUHp2TlN2SGVBTGVqbjBaS0hQdk1xQTJ0NUZuckE5cElLYWRJV0N2SVEyNkZMeEtwcERjU0RlaGNOYmdOU2pHSGF3QXdGeVpIRzJSaUFfaDhBUGE3Y1ZGQzBGNk5V?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "◆生成AIは「道具」か「相談相手」か◆ 生成AIへの依存傾向を測定する日本語版尺度を開発 ～関西大学総合情報学部・古谷嘉一郎教授らによる国際共同研究～ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EcTl1aVlTWDB6TFNmWlFNQ0lTTk5ZMkpuSXd1SFRfeEMwc1QybzV4WlBGMVZSWlVSc25HaW5Ca2otSGtpVmVxYzFXb0pUdHMyVkNIMzlFNmVPYk5LWlE?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +99,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "「LLMOチェキ」導入事例：生成AIの会社なのにAIに紹介されなかったトレンドタウン、記事の公開から約3週間でAIの回答に自社サイトが引用され始める（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBQUNQN1BjV3JYTlNtLWlGcHFpbTN5STZCaVhUNjJRNEJwdG1oaW12TWtlanhqNnQwTkU3LUpPWXhualQ4ZFM0ZHlzYmJUWF9tTDdHWWFQUkY3VVd5NE9qaHFZRHEwY3Bz?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「生成AIに対するホワイトカラー従業員の意識調査」の結果概要 - 沖縄タイムス社",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTnI0MDVkNTNfRmp0ZzlHb0hXR0dmbk5ZSGRmTVZnakZOdFFNVlljZ3hKLWxsdGQxX3pNQlk1TmxlWXZyN1AyV2hKNWhZbTBTNmxId0xhQnBEczJNVkE?oc=5",
+   "title": "【続報】日本初(※)の「生成AI住宅」設計・建設を目指す共同プロジェクトを開始 - 西日本新聞me",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XeVVySFQzU0FSSEJYU1M1amZJN2QwMXY1V3RBVnhoZjlxNm80Y1BST1pxTkpZNm1zMGhNZERidUU5RkloblFIU2pvXzFxRUgtS2VWR0F3?oc=5",
    "publisher": "news.google.com"
   }
  ]
