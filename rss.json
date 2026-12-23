@@ -1,56 +1,56 @@
 {
  "date": "2026-12-23",
- "updatedAt": "2026-12-23T07:16:37+09:00",
+ "updatedAt": "2026-12-23T11:42:29+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+   "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+   "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+   "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+   "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+   "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+   "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+   "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+   "title": "「人間は作業禁止」の企業現る　「3つの仕事」以外はAIで　国内AI開発企業",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+   "title": "鴻池組、音声AIで仕上検査を33％短縮　自社の現場用語を辞書化し「言い方のクセ」を吸収",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
@@ -59,18 +59,28 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIグラビアをグラビアカメラマンが作るとどうなる？第81回：強力なマルチターン編集と使いやすいライセンスを携えてIdeogram 4.6 Dev登場（西川和久） - テクノエッジ TechnoEdge",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lV2ZNSHg4TFE1dml6NGYwSU9nN1p3aVlFUEN5T2psV1ZoUEptNjExV3BFSWl6V0tLWWZuQ3JCcGNQNUEtVVI2V0tYVi1pbUh4U0xlSVBoMWVhQWVZZmFvdEFJVmtlQ2c?oc=5",
+   "title": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zV0RBZzI5MjlFVW45UFNEZ1dsMEhjb3NwTnIxM3QxVlA2LUJkUmZKVkFYSjRzamxqQ0s1dG52ZC1Sd09LMDdTb1hIMjcyc2lEOEZyRDREYndwRVJaWW5YZElJNlpveDQtRE04?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成ＡＩリスク 記述増 小中高指針 情報活用能力 育成 文科省素案 - 読売新聞",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6OFVUYlVWNHhBNzhFM0JCOTdTcnhMNklBNnNHQVZlYWZpZ3V4cERMaEJ3LV9qVEcwRU83d3dUS2Vlb2NGMy1RN1JySkNzNk8zZk5TVndaVnE5WV9CblhrX2lzN2tZSElXSFJTZ2pGX1MwYlU?oc=5",
+   "title": "生成ＡＩ巡り「思考力の育成が阻害」リスクなど内容拡充…文科省の小中高向け指針の素案「情報活用能力育成を」 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmVk53eDZCSXZJbjlIMXo4TjMxbXdoOWE3NHhxVzZSVDlKU1hGS1RXbklKWlZtWFlqOWhVMlFNc0ZweUZjVkhyMHZscjJWWDg1X19oMUZnMHo5NUU3aHNUOGZCdVlLSWh3N2dfczJGUTVmS1d4WE5oeXpqblpXTDQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIが変えるマーケティング 企業は何を武器にする？ A.T. カーニーが解説 - 日経BOOKプラス",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWnNWeUp4eDVYM0RJQWtuQWd3VXRkbGt0cDNCOFFRQl9xU0RMOHV1OFVBTlVJTnoyakZHZjROeXVqTkk4ZTNmc0p5RFVld0JXWmQwSFBfMm0wLUxaUnhlT21TTUlIdlNkLWhNdg?oc=5",
+   "title": "日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環境での生成AI活用実証を開始 - クラウド Watch",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtQThFQTFxdkxhZjlmWW1vbUtkMzl0TlE5MVNtdDVITExaazZYM2p3RWxhcllVaGVkTXJHNnd2NHNiRWpYRldfVGFINGVKLWFxSFhHWkdDampzU19TcWFMc1FYMHBvU3M?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI生成コードの増加で開発者によるレビューの負担も増加--SonarSource調査 - ZDNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ySHJGbVU5SnlONWhjQnh2dGxKaFp4dWhxMTZvNWQ5ejVtVVowYmVVMkdIZFA4NzVMbzhYQmljYzdPLWZtV3hMNUhpdDhVaW1CUnFZ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に - 日経クロステック",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJOWt1M1JTeVNkM2xZc09GWVpVTG9RWVVoVXZxUGFfUllBSHpLbkV3X0xoNTBHdmR2Vl96M1UwcmpNb2RNdjRXcFZGem9DbEEwMXNoRDhlSTRlNmtmMTVJSG4tYk1nRVZ6SlFqXw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,28 +89,18 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "北九州市、閉域環境で区役所業務における生成AI活用を実証 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OOGlpVUw5aEx4TThZaGd4eEZnWTVQeDM0SDJWR21wdGpBaThtckI5X3JhRmdMQmMzNXVwUVBjd01qZW1kaW5LWGF5MVg0TC1VUUhpOVRkdDU3bVRtdUN1NXhlUXV0Wi0wd1EyRGpoTTJCQWQ3bGJPRkpmdTRIZlU?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "鶏肉手渡し、半導体後工程、生成AI、ヒューマノイド…… FA記事年間トップ10：FA 年間ランキング2026（1/2 ページ） - MONOist",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uRXVUSnRZWHA3anVUVHFHRjJOREpmUGxySW1uOXlsbVFmZGRRbWg1WmtON0RPV1lnck95bllMWHhQV0VsOGluS1BDSlBBZWxaa2l4VHdpWEs0ZWlyNDViT1NzcDBDQU1OcEk4c005TQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "3Dモデル生成AI「Tripo Play」の日本総代理店に スタータープランの提供を開始 - ASCII.jp",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01SFlySkZOSmQ0eks0YTJBZVlxR19iWXhvU2RjeUJmVzZyeWM0cmlJMzZPYzdCTG9QU3d2eXBraDNkNWRBZkc3Uk03aTk0alhaUU0wTQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5odENvLXprazYxQnhxYzR2SkxtQ1FwaXp6NFlabHhENVJHSkRvOFdsR2lsRUNqeW1FbUVYUHAzRGd3M0VEMmlNXzQ2ZklFbFJ1MkRlTWFYM1RUY2tjYk42QzBPWWg?oc=5",
+   "title": "Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhSXJZNk54MWFfMzRqOU5GRkpvSm1RZ1piMm1NWjU0cTZIN2FVMS1yMFlPXy1qQ2FfcmdzZzczNExlYzdiVkd2UkswXzFLTXBDTklRejY0RDA0SDQ2T19yWTJXb2paeDZRZXc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向 - Game*Spark",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KZjJGVEpUcFZ6TWFoSFZiVHhoclBLYmVRQkhlbWVwalVCVXk0ajVIelNjTG5zczJFeHFxYlRhTnhFSjE2M25sR203Q0QtUDhxd1ZHMUFza3ZDNmdBYXhnN3BCNXJmZw?oc=5",
+   "title": "◆生成AIは「道具」か「相談相手」か◆ 生成AIへの依存傾向を測定する日本語版尺度を開発 ～関西大学総合情報学部・古谷嘉一郎教授らによる国際共同研究～ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EcTl1aVlTWDB6TFNmWlFNQ0lTTk5ZMkpuSXd1SFRfeEMwc1QybzV4WlBGMVZSWlVSc25HaW5Ca2otSGtpVmVxYzFXb0pUdHMyVkNIMzlFNmVPYk5LWlE?oc=5",
    "publisher": "news.google.com"
   }
  ]
