@@ -1,8 +1,13 @@
 {
- "date": "2026-12-24",
- "updatedAt": "2026-12-24T18:07:42+09:00",
+ "date": "2026-12-25",
+ "updatedAt": "2026-12-25T01:43:06+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
@@ -49,18 +54,18 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所 - Publickey",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsS2wzeWN2bm9VMDY2TDNkQnlmaVItUHVSNTZOc1RReS16Nm0xaWE3SzUxbzEweW5HdlByQldzWW5rdkV0T0t4RFlVc21NNjlNS195YjltQVo?oc=5",
+   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1loRWV4aDlfSGYtRjM1djlfekFfRGRpRENxRTFTR1VrU25vOGpfUWdhNm5PQU5DY1ozNmFQVlVCVFhBZ3lfQkFBdlhSdUNXb0I0VjdkQlc4Q19hLXZqWTQxVEQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル - GIGAZINE",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mUkxnZEhLYm13RVhTd2M4bEQ5NG5wbGVnNGhDZWFLX2dfWF8ybzVIdEpfSVc3YkhiekFJZjhPdGZHMHE3MEw5cXJON2E2YWxHQlQ2ZW1Gamx6MXlITWpZZXlLZXo3dGt5aGtkLTF1V05Rdw?oc=5",
+   "title": "半導体チップの最適化を任されたAIが「娘」をつくった日、OpenAIの社内実験で見えた盲点 - JBpress",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rbW5VNEw5V1V5RXdNdm9RT2FxYklRdmwyS19Gcjd3QnhDUGN1a05WUFM1YUtoeWlqYjhYWUtTVUxRRC1fUTNDd3cxc01JdWxRSVVkSTdR?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AIが勝手に結婚式を企画…指示を後回しで“娘”を生成 創作に喜び？ - テレ朝NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVV0FvUzRoX1A4SzFhVFlZQkNxbVlBUEIyN1o2VlVESkVZeWl4ci1BYUpKcEhRdzBGa3U4dldsY2l0Q2NhWDR0ZmpWNzdPdkVocDR6cGVramJhR3BJODk0WUNzS3piMTJjMFF5dW1EWVJZaXFNWWtwSEF3?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -69,18 +74,18 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "学校向け生成AIガイドラインの改定素案が提示される：教育とICT Online - 日経BP",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WWEwNVlzWlA0RmxycU5xZHhjRld3X2xBWVdZdHRUMkhBdWF2OVdlNXE3MXhhS1FidDdmVDVJRFpKWHFrN0F6cmxkS3AxNlJiblAwZ1o5cmNkSXBTT3VIeG5EZ3BnLXdxY29qQkVtTEFrUQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AI活用のリスク明記 小中高での活用、指針改定案 文科省（時事通信） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaGJuOElFbW5iZFR6TjBuYjNlcllMYmI5Nk5tV251VzZBZ1cwbzhOQkVqT2hUdzJJNDFBXzhmNjhBX3NoTVBNQzNjLUlmcXJVd3FVZUpSSGlTdzlGWElSNnJuSlVRcUxSODV5X3hBX1ZnVmpKekJJMFBpRzN2VTA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "生成AIガイドライン改定素案 「人間中心」基本、リスクも明記 - 教育新聞",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVHlmQU1XeFplWTFlV1ExMXljQ01NZkJoTWwwZDM5dl9CdWhZcFZWenVmaTdnNFNCajdWdFBKQWNkeDZNVG0wWFd0U3NPVUVaZ3ZZNFVR?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI活用しパンフレット制作も…デジタル技術で変わる教育現場はいま【こどものミカタ】 - TVer",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YYkkyX0xUWVBEQjRObjZ4V1lUNURFNWdXbkhoOWJnN0NIMnltWHJ5OHRuaVFhZkNrTjhTc3ZRVEM5YkYxVTZLbWl4MA?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI活用しパンフレット制作も…デジタル技術で変わる教育現場はいま【こどものミカタ】 - 日テレNEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUdlc0N3NlAtYUwxZEY2S2hLX0Zsand5elk1TE5SemhFRFhORHlFbF95VGd0WmhmejlVb0FHbXhtMW5FUTVMSk9GWkFiWEVkNVNIM0R2SkdVWmNORExMQkpIUXFndG5pLUQteGoxbzk2clEybnl3bXV0TjJmXzNfbjhYQy1FNGc?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +99,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIは1997年のインターネット、今のうちに「面白がる」べし - 日経クロステック",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1eFI0NUQ5LTBpc2FTdWgwc0ZnT003bjgzZkZ1enp0QVJzZGRRQ291VHZBc3NpcTN4S3NCYnFneER1aEFrREtPX0F5dHhBVXVLRkc0dUVaam4xRFd6MXJNdnZQcGJWVHM?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "ispec、生成AIと電子カルテの標準連携API協議に参加 - 株式会社インプレス",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5teEhzRWt2c1o4RU5XYkoyN2dpR2psVjVfamFDTHg3U2VjcFMwTHh3VjVZeUQxM1N3QjJXTkhMbUxQVkp3Rm9NQ2ljcjJVbXNIUkg1dlBGR0VZX2tfM1dQSWl4UQ?oc=5",
+   "title": "プレスリリース：5つの生成AIがすすめる中小企業向けサイバー保険はどこ？AI言及率ランキング2026［自主調査］～全8社200回答のうち10回答で補償内容などに誤り～（PR TIMES） - 毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GaDI4RlNza2swZ3R0NkxHZWM3Z1p6WEtvdVQyMHJLbkljS1pfYkIwTTE4aUxwRWxuV19QQXNrWjYwRTl3V2pxeDdxeTRBa0tRd21yNmV6QTBHSi1lLUc0WktQYWtmY3Fs?oc=5",
    "publisher": "news.google.com"
   }
  ]
