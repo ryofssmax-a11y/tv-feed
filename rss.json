@@ -1,8 +1,28 @@
 {
  "date": "2026-12-24",
- "updatedAt": "2026-12-24T11:12:55+09:00",
+ "updatedAt": "2026-12-24T18:07:42+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
@@ -34,38 +54,23 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー） - テクノエッジ TechnoEdge",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzT183NUhxbVVXN0U5dGJsUjFETUotWWQzWmd1RTlpV1hkOXlSNGJreW9KZ2NBSk9DeENMaFJBZ3Z5dXlNZW1DYU1WWGZCLWE2TXNOTE9IVnpPMFp2X0RBbmtKY2JmYjA?oc=5",
+   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所 - Publickey",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsS2wzeWN2bm9VMDY2TDNkQnlmaVItUHVSNTZOc1RReS16Nm0xaWE3SzUxbzEweW5HdlByQldzWW5rdkV0T0t4RFlVc21NNjlNS195YjltQVo?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIの全社導入に一度は失敗。それでもAIエージェントを「同僚」にできた理由 ――リンクアンドモチベーションが「ギャル人材」とともに挑む全社AX - AIsmiley",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00dGRlSHl0Ym85MmllenY2MENheHRvcnFmR0NlaFBIVHdyV3R5X08wajVWOHNpOXQzNER3b2hjaEFGMGtmbmNpQUQyTTBkUWJ2SzR1eXNSLU9FVVl2cE9ZY2MyOHZ5dndacUQtYlg4Y3VvU2tEVUlBVUtB?oc=5",
+   "title": "グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル - GIGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mUkxnZEhLYm13RVhTd2M4bEQ5NG5wbGVnNGhDZWFLX2dfWF8ybzVIdEpfSVc3YkhiekFJZjhPdGZHMHE3MEw5cXJON2E2YWxHQlQ2ZW1Gamx6MXlITWpZZXlLZXo3dGt5aGtkLTF1V05Rdw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "GPTもClaudeも使い分け…JR東日本の「生成AI活用」が凄い、社員自作アプリ800件の全貌（ビジネス＋IT） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aU1FKRHRSeUhkdnNSdUxXT283Zi0yWVlIU2hybzJ0NlFGdG1PRlk3R04zT3I4R1FiaE5BVE1HTmR4RWpKalhzMkk4OXJnTFBpTVNERHY1eG0wdTJOZnFIVC1fMWRNZDZWUURpbGtZbVFac1lyQkNkYTZzUEJnNEU?oc=5",
+   "title": "GPTもClaudeも使い分け…JR東日本の「生成AI活用」が凄い、社員自作アプリ800件の全貌 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JdzJsbVhob1pUaUJreUZXeHlvMGR1TkdyZkcySnFER0NUamJwWnNKWVoxOG5JQUxzTnhWZHFTaVJvUlJ0eWpaNWdPNmk4a2pBU0N3?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIガイドライン改定素案 「人間中心」基本、リスクも明記 - 教育新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVHlmQU1XeFplWTFlV1ExMXljQ01NZkJoTWwwZDM5dl9CdWhZcFZWenVmaTdnNFNCajdWdFBKQWNkeDZNVG0wWFd0U3NPVUVaZ3ZZNFVR?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,8 +84,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成ＡＩ活用のリスク明記 小中高での活用、指針改定案―文科省 - 時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZWo5cEFRa3F4SnlBWTU0MmY0YlFHODgxQ1V0dDh6OTBMUld0X3BvSHdjMUZCcU1OanVOd2oyalVBOGV3Q2RnbDRBdFNFSzNuZFB3V2ZScXV1bGFQbEhYdDN4UExjckdVa1RBa0JCSWk0VkVROXFpTnU0RUhFWUhnUg?oc=5",
+   "title": "悩み相談も「生成AI」に…でも有料になったら「利用しない」が5割超。ChatGPTのPlusは月3000円、GeminiのAI Proは月2900円 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zODF2ZmhMTkhETjJQZXlDRmpGeEMyVXRpWElZMmxlZ3JhTnFKRV9RNWlCRmJRZFhtbnVNM2Zqa1JzMktvVDVkYUN0SDBTUHZqYTkwa2JCa2hReTY1VGs2c3BVWGdBcHZLWE01eHVOMkMyNG11djdCRzNsOEZ2QzA?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所 - Publickey",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsS2wzeWN2bm9VMDY2TDNkQnlmaVItUHVSNTZOc1RReS16Nm0xaWE3SzUxbzEweW5HdlByQldzWW5rdkV0T0t4RFlVc21NNjlNS195YjltQVo?oc=5",
+   "title": "生成AIは1997年のインターネット、今のうちに「面白がる」べし - 日経クロステック",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1eFI0NUQ5LTBpc2FTdWgwc0ZnT003bjgzZkZ1enp0QVJzZGRRQ291VHZBc3NpcTN4S3NCYnFneER1aEFrREtPX0F5dHhBVXVLRkc0dUVaam4xRFd6MXJNdnZQcGJWVHM?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "累計受験者18万人超、生成AIパスポートの公式書籍が重版 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjlCNnd5UC1DVjQ4VExwdmg3TUpiVVdrVFdLRlhTWjJOWXpFVnFwT3Nwa09rbjBoRVQtTFBBV3FYbG5kbTR3djFkMjJKc0xCa0Mtd2NIWG5EUHc2Z2lYQm90RUxEMU5abmo2ajJ5MkNfSlBibkJJRGxyV1VUcUFQbWJn?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "プレスリリース：AI映像制作プラットフォーム「Newtake」、Metaの画像生成AI「Muse Image 2」と動画生成AI「Muse Video 2」を新たに搭載（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xcVBsMTJJVUhTNWZCWFVJUkZIaUt4UHNCcXRIVkVYcjg1VDdYTVR6OE9PSlYtdWZucGwyUnV1Q2pwY2R2YkJDLTA3OWRlRFk3UzF1cFg0eVEtNU5HNWNuRWN1NzkwazlJ?oc=5",
+   "title": "ispec、生成AIと電子カルテの標準連携API協議に参加 - 株式会社インプレス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5teEhzRWt2c1o4RU5XYkoyN2dpR2psVjVfamFDTHg3U2VjcFMwTHh3VjVZeUQxM1N3QjJXTkhMbUxQVkp3Rm9NQ2ljcjJVbXNIUkg1dlBGR0VZX2tfM1dQSWl4UQ?oc=5",
    "publisher": "news.google.com"
   }
  ]
