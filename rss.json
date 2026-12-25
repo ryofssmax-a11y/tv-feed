@@ -1,8 +1,13 @@
 {
  "date": "2026-12-25",
- "updatedAt": "2026-12-25T11:09:16+09:00",
+ "updatedAt": "2026-12-25T18:18:57+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
@@ -49,23 +54,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "半導体チップの最適化を任されたAIが「娘」をつくった日、OpenAIの社内実験で見えた盲点 - JBpress",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rbW5VNEw5V1V5RXdNdm9RT2FxYklRdmwyS19Gcjd3QnhDUGN1a05WUFM1YUtoeWlqYjhYWUtTVUxRRC1fUTNDd3cxc01JdWxRSVVkSTdR?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "OpenAI、自社AIの能力向上が2026年に加速と公表 指標上昇幅は2025年の約9点から22点に - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fZmdLZng3WWE3SEIzX1R2enNKOExLanJ6T3E3MVdPNHBQUTFLUVNOaTFveUtaWFJwLWdqRWJTRlYxTzB4a09FYzRvTEFNa1BoV2F3?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI 仕事を後回しに詩や歌の創作に没頭 OpenAIが報告 (2026年12月24日掲載) - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vTUdqUzdKaW54VDRYYjl1MUs2SWJQRW5mR1VnU01WRU5tUnJTNXJyVHkwYUFIOWtOWnVQMUFFSVpxc0IwcDUyeG1wT3MxSV9PQjdNOXZCQkNQY1lWWnc?oc=5",
+   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1loRWV4aDlfSGYtRjM1djlfekFfRGRpRENxRTFTR1VrU25vOGpfUWdhNm5PQU5DY1ozNmFQVlVCVFhBZ3lfQkFBdlhSdUNXb0I0VjdkQlc4Q19hLXZqWTQxVEQ?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,8 +69,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "学校向け生成AIガイドラインの改定素案が提示される：教育とICT Online - 日経BP",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WWEwNVlzWlA0RmxycU5xZHhjRld3X2xBWVdZdHRUMkhBdWF2OVdlNXE3MXhhS1FidDdmVDVJRFpKWHFrN0F6cmxkS3AxNlJiblAwZ1o5cmNkSXBTT3VIeG5EZ3BnLXdxY29qQkVtTEFrUQ?oc=5",
+   "title": "中小企業の賃上げに向け「生成ＡＩ」活用を…中西官房副長官が関係省庁にガイドラインづくり指示（読売新聞オンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TLTNDLVJzS3JRcjhfd2pGVFBpSS0zLWQzd3FXX1MzWERDd0JZamQ2Z21fSy1uMkNpb28xSkMxNGd2S1FnRkZRSlNjU0dwUjU5ZlJUTkViMUo0TXp5LXBCS2hYZ3VBQXg5VVlZbTA1WWp1SklGakVVaG5BLXoybGs?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +84,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "AI で成果を出す段階へ ―― ロッテとマクロミルに学ぶ、データと内製を軸にした基盤づくり - ZDNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlQWdDek05T2FjeXR3aFFHdHFpeHFIcWozN3p5ckRma2JzY2NSbzZYcmEwT0JVSzNZalNvRy01ZlRVOFgyYU9ubUJqalUyZXREbXRvaGhOYVNKRVJyV3BjQU5fZk10N1R0MXpjU3hPRDFsVmtEUE5uaGVB?oc=5",
+   "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感 - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Y1hhTmt0X3FwTllLTFdIWmNiYy0wOWhiN241RWp4TnNBcTVnOG41ZjhWSV9rbVpPZUdxOC1ndEZnbXVyN3Y3MEJCVEIzcW5aclE4Z20xcGZVaERPdTJF?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "2027年に役立つ資格ランキング、生成AIパスポートが初の1位！ 4年連続首位のFPは2位に【ユーキャン調べ】 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZ2twd3gyZThjc05GN0YzeEVtQnJhdmRhWGJWZkwxdzB5WWVkV2VIZm4wTW1Wam91R2FTQnJ5bV9DY1JwVEJNWFlmVDlSNDhuUmtJa3hVRENkMkxHRFVsbl9IakkwdzdvRm1UM1hCZm5fNkctTXpzcnBycGVhaW8?oc=5",
+   "title": "学校向け生成AIガイドラインの改定素案が提示される：教育とICT Online - 日経BP",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WWEwNVlzWlA0RmxycU5xZHhjRld3X2xBWVdZdHRUMkhBdWF2OVdlNXE3MXhhS1FidDdmVDVJRFpKWHFrN0F6cmxkS3AxNlJiblAwZ1o5cmNkSXBTT3VIeG5EZ3BnLXdxY29qQkVtTEFrUQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AI活用のリスク明記 小中高での活用、指針改定案 文科省（時事通信） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaGJuOElFbW5iZFR6TjBuYjNlcllMYmI5Nk5tV251VzZBZ1cwbzhOQkVqT2hUdzJJNDFBXzhmNjhBX3NoTVBNQzNjLUlmcXJVd3FVZUpSSGlTdzlGWElSNnJuSlVRcUxSODV5X3hBX1ZnVmpKekJJMFBpRzN2VTA?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成ＡＩ巡り「思考力の育成が阻害」リスク対応拡充…文科省の小中高向け指針の素案「情報活用能力育成を」 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6OFVUYlVWNHhBNzhFM0JCOTdTcnhMNklBNnNHQVZlYWZpZ3V4cERMaEJ3LV9qVEcwRU83d3dUS2Vlb2NGMy1RN1JySkNzNk8zZk5TVndaVnE5WV9CblhrX2lzN2tZSElXSFJTZ2pGX1MwYlU?oc=5",
    "publisher": "news.google.com"
   }
  ]
