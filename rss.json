@@ -1,61 +1,71 @@
 {
  "date": "2026-12-25",
- "updatedAt": "2026-12-25T06:49:23+09:00",
+ "updatedAt": "2026-12-25T11:09:16+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-   "publisher": "rss.itmedia.co.jp"
+   "title": "半導体チップの最適化を任されたAIが「娘」をつくった日、OpenAIの社内実験で見えた盲点 - JBpress",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rbW5VNEw5V1V5RXdNdm9RT2FxYklRdmwyS19Gcjd3QnhDUGN1a05WUFM1YUtoeWlqYjhYWUtTVUxRRC1fUTNDd3cxc01JdWxRSVVkSTdR?oc=5",
+   "publisher": "news.google.com"
   },
   {
-   "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-   "publisher": "rss.itmedia.co.jp"
+   "title": "OpenAI、自社AIの能力向上が2026年に加速と公表 指標上昇幅は2025年の約9点から22点に - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fZmdLZng3WWE3SEIzX1R2enNKOExLanJ6T3E3MVdPNHBQUTFLUVNOaTFveUtaWFJwLWdqRWJTRlYxTzB4a09FYzRvTEFNa1BoV2F3?oc=5",
+   "publisher": "news.google.com"
   },
   {
-   "title": "「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」 - 読売新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1loRWV4aDlfSGYtRjM1djlfekFfRGRpRENxRTFTR1VrU25vOGpfUWdhNm5PQU5DY1ozNmFQVlVCVFhBZ3lfQkFBdlhSdUNXb0I0VjdkQlc4Q19hLXZqWTQxVEQ?oc=5",
+   "title": "生成AI 仕事を後回しに詩や歌の創作に没頭 OpenAIが報告 (2026年12月24日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vTUdqUzdKaW54VDRYYjl1MUs2SWJQRW5mR1VnU01WRU5tUnJTNXJyVHkwYUFIOWtOWnVQMUFFSVpxc0IwcDUyeG1wT3MxSV9PQjdNOXZCQkNQY1lWWnc?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -64,28 +74,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "遠州の花札 アプリで再現 袋井の企業制作 生成ＡＩで独学 - 静岡新聞DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsX28yVmlmVU5SNFBhY0FaeFptRUR0UjJBUVlQaENkbjBwVTlOeFVvNWFKNEhIN2JZdzJoZlprOE9pdHlQRVRwTm5BRlYtQQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "AIの回答を丸写しする学生…子どものAI利用は規制すべき？「考える力」の評価基準 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NVVFOd1BscTM4b2lYQ29CQ2p4bE5OVElYdi1lUTVTVU5HV1FXZlRMREU3dUlMWldjQXlTMmJuNHRodXpkNUZ5MFU4QUg2enhYWmQ0?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "2027年に役立つ資格ランキング、生成AIパスポートが初の1位！ 4年連続首位のFPは2位に【ユーキャン調べ】 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZ2twd3gyZThjc05GN0YzeEVtQnJhdmRhWGJWZkwxdzB5WWVkV2VIZm4wTW1Wam91R2FTQnJ5bV9DY1JwVEJNWFlmVDlSNDhuUmtJa3hVRENkMkxHRFVsbl9IakkwdzdvRm1UM1hCZm5fNkctTXpzcnBycGVhaW8?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【クイズ】生成AIには通じない!? ヤマハ社内で使われる略称「GT」とは？：クイズで学ぶ！ モノづくりトレンド（1/2 ページ） - MONOist",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PQ0M5dGtwQmlFRlZxTS1LVlVhUVkwMEtSRVRmQ0xITUxNZ0Z2UExEN3NUSXFHN2JaSnhDX3gxaEpiUE10WVY3RnYwMXlPeFQ4VGtCSVRRZ3ZHZ2VYVHFsTTBZcGphWVhZMFZ5TlRoaw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "プレスリリース：5つの生成AIがすすめる中小企業向けサイバー保険はどこ？AI言及率ランキング2026［自主調査］～全8社200回答のうち10回答で補償内容などに誤り～（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GaDI4RlNza2swZ3R0NkxHZWM3Z1p6WEtvdVQyMHJLbkljS1pfYkIwTTE4aUxwRWxuV19QQXNrWjYwRTl3V2pxeDdxeTRBa0tRd21yNmV6QTBHSi1lLUc0WktQYWtmY3Fs?oc=5",
+   "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？：約6割が時短も実感 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ta1M2ZkJpNklPTHZHbnRaNTZIdnhIektYSnYyMmlySmM5VjNFSXhZN1YxSjhyM01tdTd2cXdSamtGZU0yVFo0UnQtTHJaUzdhMENwNFdoVE1BM1pValB3TVFtQ1FpLS01WVBlYTYyUlU0dw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +84,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI活用のリスク明記 小中高での活用、指針改定案 文科省（時事通信） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaGJuOElFbW5iZFR6TjBuYjNlcllMYmI5Nk5tV251VzZBZ1cwbzhOQkVqT2hUdzJJNDFBXzhmNjhBX3NoTVBNQzNjLUlmcXJVd3FVZUpSSGlTdzlGWElSNnJuSlVRcUxSODV5X3hBX1ZnVmpKekJJMFBpRzN2VTA?oc=5",
+   "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rSFUzdTRwdDBwZFdrbElNZXNEWW1maXNBRjdqY3NRRDZ6V0lYdnkwNW9IeHp6V2xscmlKWGItTHJCbmprdHdNLXFwZ19ySldhWnNYVnFtNUczM0lKMUpwTGp3N2g?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIガイドライン改定素案 「人間中心」基本、リスクも明記 - 教育新聞",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVHlmQU1XeFplWTFlV1ExMXljQ01NZkJoTWwwZDM5dl9CdWhZcFZWenVmaTdnNFNCajdWdFBKQWNkeDZNVG0wWFd0U3NPVUVaZ3ZZNFVR?oc=5",
+   "title": "AIの回答を丸写しする学生…子どものAI利用は規制すべき？「考える力」の評価基準（ビジネス＋IT） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMdjlQR2pidDF3c1BJME95NWRfdWFkNjllUjdpM3c4WFg4QUE1aXFNTE91WW9tdkxJX0xvTG8ta3l3OXhkQUFGWGYwSDhSZlBRNEN5WGN4Y2JndnN0eURGTFJ6Y19HTm5reklpMU4wb3I3S1BBdGU5UWR2eFpXNWc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI で成果を出す段階へ ―― ロッテとマクロミルに学ぶ、データと内製を軸にした基盤づくり - ZDNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlQWdDek05T2FjeXR3aFFHdHFpeHFIcWozN3p5ckRma2JzY2NSbzZYcmEwT0JVSzNZalNvRy01ZlRVOFgyYU9ubUJqalUyZXREbXRvaGhOYVNKRVJyV3BjQU5fZk10N1R0MXpjU3hPRDFsVmtEUE5uaGVB?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "2027年に役立つ資格ランキング、生成AIパスポートが初の1位！ 4年連続首位のFPは2位に【ユーキャン調べ】 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZ2twd3gyZThjc05GN0YzeEVtQnJhdmRhWGJWZkwxdzB5WWVkV2VIZm4wTW1Wam91R2FTQnJ5bV9DY1JwVEJNWFlmVDlSNDhuUmtJa3hVRENkMkxHRFVsbl9IakkwdzdvRm1UM1hCZm5fNkctTXpzcnBycGVhaW8?oc=5",
    "publisher": "news.google.com"
   }
  ]
