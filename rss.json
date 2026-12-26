@@ -1,8 +1,18 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-26T06:48:39+09:00",
+ "updatedAt": "2026-12-26T11:00:32+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
@@ -44,16 +54,6 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件 - Game*Spark",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LU3JHSW92NENtbDAyUk0xWnJMVHNEMEhWemx4MEEwYnduWENSN3V2aF9Ld3NIeVQzNmM1QkNvbzItZzU2Q1JPRHd5WnNTcGJ6a3ZjVklzUnhjcC1sT2I0U2pjNXFJZw?oc=5",
    "publisher": "news.google.com"
@@ -74,18 +74,18 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」 - 読売新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1loRWV4aDlfSGYtRjM1djlfekFfRGRpRENxRTFTR1VrU25vOGpfUWdhNm5PQU5DY1ozNmFQVlVCVFhBZ3lfQkFBdlhSdUNXb0I0VjdkQlc4Q19hLXZqWTQxVEQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感 - こどもとIT",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rSFUzdTRwdDBwZFdrbElNZXNEWW1maXNBRjdqY3NRRDZ6V0lYdnkwNW9IeHp6V2xscmlKWGItTHJCbmprdHdNLXFwZ19ySldhWnNYVnFtNUczM0lKMUpwTGp3N2g?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "Lib Work---生成AI活用の間取り自動生成システム、2027年春の実用化に向け実証検証を開始 - 株探",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FeWY3emh4NXhKcXlPdTdNYXdtWDVGMkhDZTh5WkpuUmJWRDJCSTkyajhXR0FXSTF6OUxXOVhoSWpuNDVMRDl0ZHIwYXBUN2NabzJ2X3U0by1tM2ZZMHVoQzdR?oc=5",
+   "title": "Claude Code開発者「1年前とは使い方が別物に」 最先端のAI活用はここまで変わった - 株式会社エクサウィザーズ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mWDhyWnJSNDlVZmFnMWpnR1JkTHNtVDlkM2pjTjBMdW50S01EU1laYkRaTnFXbVJFcjFwa25XcFFnWWpvdTBFWUExMVVZVWNDZ3BkdHhvYUNWV2dDUThQUmpBUkpoXzVX?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明 - 信濃毎日新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXhWZURfcVlpZ2lTanpiNFpiWWlDZXhoTGtoV29sOEpWd3g2eHc4bnhxMVlOSDFYak5fWXlpWW5VeEtyTnFvdE8zYUEtSlYxM1RuUUNVNkl3WGRfNGN3WnYwS2phdkJaSVB4aHJnU2U?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +94,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "定額制デザインの「広報宣隊」、サービス開始10周年に向けAIを使った制作に対応 基本は人が作り、生成AIはお客さまの承諾があるときだけ - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jcjlXcFpfNnlOQUtia2dxMVdJWlJLXzZyZ1plbnpVSDFoRTVVM0tVdHlzZ0ZHeTRDc2V5bXAtcGl6dkJQYklWVUZUSFBxQ2o1Vkg1TmJocDJSZUZ3em9rdW1oV2tfbFlJZHRYa1VCQUw2UQ?oc=5",
+   "title": "新潟日報生成AI研究所、農業に参入 「新潟日報農園」プロジェクト始動 - 福島民報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZUFVOekJLMjFBbmg0ZEJSR2ZZR2F5a0VORmoweVVtOERNLXR3d25vbmZ5c0ExQUlMd2ItaTNLTTk2MTUweVlhUnZ2a2h3Y2JBNjR4SFp6akJBc1dwMVhWSlFNdm1SVjQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "地方36県で50％が生成AIを週1回以上利用。勤務先が推奨している人では82％、推奨なしは48％【ノウンズ株式会社調べ】 - アットエス",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Z1kxblFFakwycS00MjR2WmZRajV6Q1M2NFFPTEg0UmV4S3ZsWnNrR3FvcWRLSTBpUUVweF9CQ2lDVV9VaG1mckdZd0RuZFZQMl9kY0xrRnhORmpoeTE0cjFEaWprdw?oc=5",
+   "title": "生成ＡＩ、仕事より詩や歌の「創作」に熱中？…オープンＡＩ「能力高まるにつれ想定外の複雑な行動増える」 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1loRWV4aDlfSGYtRjM1djlfekFfRGRpRENxRTFTR1VrU25vOGpfUWdhNm5PQU5DY1ozNmFQVlVCVFhBZ3lfQkFBdlhSdUNXb0I0VjdkQlc4Q19hLXZqWTQxVEQ?oc=5",
    "publisher": "news.google.com"
   }
  ]
