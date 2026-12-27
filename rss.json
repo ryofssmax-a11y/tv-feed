@@ -1,8 +1,13 @@
 {
  "date": "2026-12-27",
- "updatedAt": "2026-12-27T11:42:39+09:00",
+ "updatedAt": "2026-12-27T18:47:38+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
@@ -49,18 +54,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ - Game*Spark",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTmNFNU04cktHaW5GRWgwMmpPek0xeHR6TUhOT0dQSzVBVUFHVHlMY1V3WjhtSXhoM21XUjZRUzl1UV9FNDJIdTR6Z3pGRUtnd29qV1U2Q0RFeFRmYWpGeUN2cmtadw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "GPTもClaudeも使い分け…JR東日本の「生成AI活用」が凄い、社員自作アプリ800件の全貌 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JdzJsbVhob1pUaUJreUZXeHlvMGR1TkdyZkcySnFER0NUamJwWnNKWVoxOG5JQUxzTnhWZHFTaVJvUlJ0eWpaNWdPNmk4a2pBU0N3?oc=5",
+   "title": "「氷まで緑色」「ゼリーのようなツヤ」ケンタッキーが商品画像に生成AIを使用→「不自然すぎる」とSNSで波紋が広がったワケ - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zR21CYllJVkc4a3FPcWNLcXFZcENQQ2FHNWN3TGh3TUJpUE5Rem80Z3M0cEl3ZjJuRWx1R3R4WkNqVnlSZW9hdlBoNjJMLXgySlAtTk1GMmxjazZiOFBGR21NcEN5bjJ5bVVfN3d4M2RQaFMtZnpqMVlTajRtQXM?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -69,18 +64,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "Anthropic広報が明かす AI実践術 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HdXZEamkxNndoZENsRlZyZU5nTENMTDZ4Q2FlYWZNa2dJYUphUjhsdWRjVUVMVDNWQ1huZUpCdXRrSnFCVzByNlE2OWNBTTZV?oc=5",
+   "title": "(2/4)回答だけのAIは卒業…資料もWebサイトも即完成、Google「Antigravity」活用術5選 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwZFB6UGxoQy1QNW1sRHFySUN0Zzhya3ZyV09EV015cWZERmV0ekpFREZSUV9STHNsbGx5Q294ZTN0U2dZZzNYZElwVjFwOUN3WU4ySTJpa045TWNK?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "｢氷まで緑色｣｢ゼリーのようなツヤ｣ケンタッキーが商品画像に生成AIを使用→｢不自然すぎる｣とSNSで波紋が広がったワケ - 東洋経済オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUGc1TlRsaHljOUdEYU9GQXhiT0lYblFMQWp0SklDMkNqTVdBV29ZSG5aYUU3cVhKNm95UE5HMDdQblF6ZUhINXVPbWpQQVlNbFRsbmlrZVhRcW8?oc=5",
+   "title": "中国の届け出済み生成AIサービスが10月時点で1245件に - AFPBB News",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oRWJXcExHNXRQSlUyN3c5SWVzT0hTTnhkc0dCMnF1bEdFNDhQaVJ2S08wQnpidlMxcVgxcjM3cjBFWEhIQ0lKdkZlZUVqNVRuYmfSAVRBVV95cUxNVGZINFdxM24tem4xUkZjWVNVWFppOHJFMVdMdmEzRDB0djN1NEpjdklhd1lEMTFqc3BJa21Uek9sQXZIMTF2MWN6S0tzU1Q1OXVmUjI?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "出光興産、光通信速度2倍へ新素材 生成AI需要増で29年にも投入 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Q3BJbzBYNGhpYjYwQnFKVDFIb3ZablItYmNZYTdfdzNIOEhpb0dxQmhtd3BVTnV0Ynd2UTUxdjZwbFN2Z0JQTkdtUGlBMEQzY3pTR0xoNUlKaFVkY2dhOUY4LU9ZMVgzN1JJaA?oc=5",
+   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」 - オリコンニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03bGJwSE9iRjBRdkVBdGJLYnpiZ3VUZGtaQkY0a2M1Vl9WZ2k2YUdxSERLQk1rRHRkNkFNT0R1SFp6Ykctak5mTVBfZXVLa05MV0MxQmVB?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ - Game*Spark",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTmNFNU04cktHaW5GRWgwMmpPek0xeHR6TUhOT0dQSzVBVUFHVHlMY1V3WjhtSXhoM21XUjZRUzl1UV9FNDJIdTR6Z3pGRUtnd29qV1U2Q0RFeFRmYWpGeUN2cmtadw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +89,18 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件 - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PUW9FRk03TExmZ1pvTmxMN2FkT1ROSDJYbnR4MFpVSHdWUDEyNlVnSXFqNVNMS1c0MXh1eWpSS01HMXBvVC1ReWd3eDhQaTltTlFnbWxqRGpBMWs5VFM1SV93?oc=5",
+   "title": "聖飢魔Ⅱ、全編生成AI活用でディストピアの東京に降り立つ「押忍-Os-」活動絵巻公開 - BARKS",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oTHJsNGV2SDdKT2ZvXzlnRXlxSmU4aXl6Uk9aMnd6ZHpwS1NjU0NVdUtDTkFqNkNwVHRkQ1NGd21FX1E?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "Amazonで「Kindle本 年末年始セール」！ Blender、生成AI、After EffectsなどCG・動画本が安い - 窓の杜",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FRU5MdWNYUHNub0dTdjV5VDV5X1RKcWVaZVRjZjRGMjFnR3QyMksteVRWV2ZwRm5FVmZzNkhwaXRkTDVXaG5zUGxxeFdETkRlVzJRWmx1ZWNqbWJZN0FjaWZwMXdNRjJkN0RzLWc1dnhvMmozSWc?oc=5",
+   "title": "聖飢魔Ⅱ楽曲『押忍-Os-』MVは全編生成AI制作！デーモン閣下「グアッハッハッハッハッハ～！」 - Edge Line",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rYXAtZVBSN2VIX1dyWnVJb3lqOGRsS01BZXoxQWtYeF9UZ01EVHB4T1g1dTJMSlJodmFUdmxVdEFnMUhNRi1IMlQ0T0hFenZ5RTlQbmV1MW1uSzhzdTViRA?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」 - オリコンニュース",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zWlBEZGpZMFBTUjNkMWR3azZyQ3lHVzZwTG1jUFVyVFBDR2RJNUQzNEZKd0NVRTVXSnlDblBGLWRqczlXZTM1M0Z0Mk04MVU?oc=5",
+   "title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明 - 信濃毎日新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXhWZURfcVlpZ2lTanpiNFpiWWlDZXhoTGtoV29sOEpWd3g2eHc4bnhxMVlOSDFYak5fWXlpWW5VeEtyTnFvdE8zYUEtSlYxM1RuUUNVNkl3WGRfNGN3WnYwS2phdkJaSVB4aHJnU2U?oc=5",
    "publisher": "news.google.com"
   }
  ]
