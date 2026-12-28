@@ -1,61 +1,76 @@
 {
  "date": "2026-12-28",
- "updatedAt": "2026-12-28T06:14:13+09:00",
+ "updatedAt": "2026-12-28T10:28:04+09:00",
  "source": "rss",
  "items": [
   {
-   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "title": "九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+   "title": "年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+   "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "title": "キリンビール、“SQL頼み”の購買分析を転換　商談中にAIが答える仕組みへ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+   "title": "ふるさと納税も「サイト離れ」に備える　電算がMCP対応を進めた理由",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "title": "電通、2万2600人の問い合わせ先をTeamsに集約　「窓口一本化」だけではない運用とは",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+   "title": "管理工数75％減　九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「AIが、AIを育てる」当たり前になった生成AIとの未来 有識者「活用法を誤れば、誰でも悪用できる」問われる生成AIとの「向き合い方」（テレビ高知） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01dDllMWs0dEpVUWtrXy11MHhGaDJHTGMzXzVYTEdPM0dNTExXejFDdWN0djhrRjZhcVR3RXYtdkltVWZ5NTJwVE5yM1B0WkQzbWRUODhaQTB4Z1FYWnc0ZEtFMjl3VkdHa0lvd2pESUtpSmFRaERXQ3BCYW95WHc?oc=5",
+   "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ - Game*Spark",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTmNFNU04cktHaW5GRWgwMmpPek0xeHR6TUhOT0dQSzVBVUFHVHlMY1V3WjhtSXhoM21XUjZRUzl1UV9FNDJIdTR6Z3pGRUtnd29qV1U2Q0RFeFRmYWpGeUN2cmtadw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「Dr.STONE」コラボカフェ 告知を「生成AIで編集」しキャラやロゴを誤改変 謝罪（スポニチアネックス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZ2Vma1E0dVpqWk91bEJQTnZfTmRvTkppQThrNHJuOE5OWlhySlVJa056YTBwYmR4TWV5Q2pRaFdORWVvRG5vWmhpUXFBRXdnM002VWhRaHBsaF9WdTgzZmpDUFdyeFg4ZFZyaFJkRjU3WkFQNU03eFJ0U3Y4cUk?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践 - IT Leaders",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lSDRCOGdtenV4Wjd0WU8xV0JleGlNenhrUml5a3Q1dVJnSDBzOTcwUHNSZ3dQQU43UXFCclo2Q1RLZWhCZVNCVXdReHhCVTBfN3Fn?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "溶接工が「6時間」でアプリを開発 静岡の町工場が「500万円」かけて生成AI教育をした、驚きの効果 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05d1pOQTVvT283M3RHd0xuenpSWjE0X19IaUdCZWh1aUNUZldXRHRwbVNyY3U0VHZrYUJ2XzNKOE5UUElyUzNWY1hod2lKVER4TmZkbE5VLU9mTnlSdTZxQkpCSGhjN2d1Ukp1UnRET1hsdw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -64,23 +79,13 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "グーグル・ディープマインド、最新Geminiに暗号解読を防ぐ専用対策 利用禁止も明記（ビジネス＋IT） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcmM4YmM4SWRid3JtcTJuZjhrTXN0TVZOUnNaR2xVZDg1SElFMFctSG5mc3E3dmYwUkdZM3NDOElFTFhMZ2RrbzU4UDFLbXNuZHFoYThkQXpOdGtsTkhiUGRLeHBiWEN3R1ZmSkEwdEo1SWM3MlNHOXlIU3AwTzQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「PHP 8.2終了迫る」「最新モデルでも書くのが難しい言語」 生成AIが炙り出す開発・運用の従前課題 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlblBuUDZ3TEZTYndZeU4yQjQyekFJLUpNR3ZzdkxfODFuLWZCRjJrVUE2d2FwYWJVWFBVZXpZUUdKVWhHaHBxS0s3Zjg3M0tYcUNVeEhEQjU3ZnhvS1ZoZmtIT3B3UjJtcjJpM09yRWFSUQ?oc=5",
+   "title": "中国の届け出済み生成AIサービスが10月時点で1245件に - AFPBB News",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oRWJXcExHNXRQSlUyN3c5SWVzT0hTTnhkc0dCMnF1bEdFNDhQaVJ2S08wQnpidlMxcVgxcjM3cjBFWEhIQ0lKdkZlZUVqNVRuYmfSAVRBVV95cUxNVGZINFdxM24tem4xUkZjWVNVWFppOHJFMVdMdmEzRDB0djN1NEpjdklhd1lEMTFqc3BJa21Uek9sQXZIMTF2MWN6S0tzU1Q1OXVmUjI?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "｢氷まで緑色｣｢ゼリーのようなツヤ｣ケンタッキーが商品画像に生成AIを使用→｢不自然すぎる｣とSNSで波紋が広がったワケ - 東洋経済オンライン",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iOWhRY2x3NnVSeS0xRkpkSHcydzlOVVJjUlBXazNNY1V2QjM2djhfMnlyX2R2Q2RnZUdvVEZnV1pFQk5SNjFuOUJRcjZKUGdUb3AzaXhsQm0zTlh1RW9N?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "中国の届け出済み生成AIサービスが10月時点で1245件に - AFPBB News",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oRWJXcExHNXRQSlUyN3c5SWVzT0hTTnhkc0dCMnF1bEdFNDhQaVJ2S08wQnpidlMxcVgxcjM3cjBFWEhIQ0lKdkZlZUVqNVRuYmfSAVRBVV95cUxNVGZINFdxM24tem4xUkZjWVNVWFppOHJFMVdMdmEzRDB0djN1NEpjdklhd1lEMTFqc3BJa21Uek9sQXZIMTF2MWN6S0tzU1Q1OXVmUjI?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -94,13 +99,8 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」 - オリコンニュース",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03bGJwSE9iRjBRdkVBdGJLYnpiZ3VUZGtaQkY0a2M1Vl9WZ2k2YUdxSERLQk1rRHRkNkFNT0R1SFp6Ykctak5mTVBfZXVLa05MV0MxQmVB?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "聖飢魔Ⅱ、全編生成AI活用でディストピアの東京に降り立つ「押忍-Os-」活動絵巻公開 - BARKS",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oTHJsNGV2SDdKT2ZvXzlnRXlxSmU4aXl6Uk9aMnd6ZHpwS1NjU0NVdUtDTkFqNkNwVHRkQ1NGd21FX1E?oc=5",
+   "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XdFg2VzR6bFU5UHU0c3pucmFpLVlCc3VGb2hBbzhHcnI4c2wzeWpmY1JyLWh2RktXVFJhNXpUaURadkhfeEdIRzltNEN6UU8zUVd5NktkY2FwcUdkcFNFc2VjU1hQOEVXZmFhWmlR?oc=5",
    "publisher": "news.google.com"
   }
  ]
