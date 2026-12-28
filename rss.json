@@ -1,8 +1,28 @@
 {
  "date": "2026-12-28",
- "updatedAt": "2026-12-28T10:28:04+09:00",
+ "updatedAt": "2026-12-28T17:42:28+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
@@ -34,43 +54,18 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "キリンビール、“SQL頼み”の購買分析を転換　商談中にAIが答える仕組みへ",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ふるさと納税も「サイト離れ」に備える　電算がMCP対応を進めた理由",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "電通、2万2600人の問い合わせ先をTeamsに集約　「窓口一本化」だけではない運用とは",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "管理工数75％減　九州電力、Microsoft 365の“管理疲れ”にどう対処？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ - Game*Spark",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTmNFNU04cktHaW5GRWgwMmpPek0xeHR6TUhOT0dQSzVBVUFHVHlMY1V3WjhtSXhoM21XUjZRUzl1UV9FNDJIdTR6Z3pGRUtnd29qV1U2Q0RFeFRmYWpGeUN2cmtadw?oc=5",
+   "title": "生成AI一色の裏で実は大豊作！　2026年にグッと来た「デジタル仕事道具」ベスト5（1/5 ページ） - ITmedia PC USER - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yU1lRcTZBUXZSVGFYNVpDMDl0TDhaWVI0TUljWDc1elcxaFN4dkpOVkVQMF9Bc2thVTFyRFZfekp0UlZ1NVlSMHV4dHRielVRaW91cXN3eXJER2VWcVFUYm1mbmZGN3c4RnVrMFM1QdIBaEFVX3lxTE1zcmdXU2N5Y0NIVnJ0cV9wekdyVy1PclFMQmNWWFJOeXRQd2pOWDZvTWdZTkdOaUxyZ3h3MEs4Y3pRME0xbU1FM1pYZmxCeko5eUpBNGtuLTgzSkk5Vlp1bmNUa3FFTTNE?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「Dr.STONE」コラボカフェ 告知を「生成AIで編集」しキャラやロゴを誤改変 謝罪（スポニチアネックス） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZ2Vma1E0dVpqWk91bEJQTnZfTmRvTkppQThrNHJuOE5OWlhySlVJa056YTBwYmR4TWV5Q2pRaFdORWVvRG5vWmhpUXFBRXdnM002VWhRaHBsaF9WdTgzZmpDUFdyeFg4ZFZyaFJkRjU3WkFQNU03eFJ0U3Y4cUk?oc=5",
+   "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTVRNMkZnNFpZa2NVSUZKVmJoakxVRUNiM2duOGU2U2dfMndySzVSZU5xZ25EMmJGNkpuSmZuTk5VUkN0V1ItVHZwMXpNQ0p6b3pPM0ZzTEZUTEJTM0tVMktNZDY?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践 - IT Leaders",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lSDRCOGdtenV4Wjd0WU8xV0JleGlNenhrUml5a3Q1dVJnSDBzOTcwUHNSZ3dQQU43UXFCclo2Q1RLZWhCZVNCVXdReHhCVTBfN3Fn?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "溶接工が「6時間」でアプリを開発 静岡の町工場が「500万円」かけて生成AI教育をした、驚きの効果 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05d1pOQTVvT283M3RHd0xuenpSWjE0X19IaUdCZWh1aUNUZldXRHRwbVNyY3U0VHZrYUJ2XzNKOE5UUElyUzNWY1hod2lKVER4TmZkbE5VLU9mTnlSdTZxQkpCSGhjN2d1Ukp1UnRET1hsdw?oc=5",
+   "title": "ネット通販の「星5レビュー」は本当に信用できる？ AIで“架空の口コミ”を作って検証した結果（All About） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZcEtLZ0EyXzR4TC1BeUlXOVFyNExsZzJMeUpJelhtM1ZxSmkxaWs2aHNCYWp2amhVdlNFbGVId29CVVZhR0ZQMjZsMkM3TmJBRzRPMXozZlZqU0Nvek9nVGdOUjN3TUIzN29VWjZicTU5WlptRk93eXZNUnZ5TlU?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -79,28 +74,33 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "生成AIで仕事減の「不安ある」34％ 道民意識調査 「使ったことがない」50％ - 北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odnlPSDMtVU5wYWpyN1dNMm5OMTNKSFFfck5EdFlLUEFQNi10VTJucGZhZFFsaGZFZ090M2ZzeE1kWE1CZFJPZ3NUWkNkV0kxcjNoaDVPVGJnZw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIによるカメラのファームウェア改変が相次ぐなか、富士フイルムが注意喚起。故障や保証対象外の恐れ - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FNFN0Y1V1RlFsSnVCRjkyZlZwTzIyYW96NGVJeUNWREk1bm5EellNMUlrUG1yQVplU2J4R0J1bWJFTVIwYUlLVmlKckZRWHY2YTE5UVktOXR5NVM2aWxpbVJZWmpHNWZGb0M2c3FR?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "中国の届け出済み生成AIサービスが10月時点で1245件に - AFPBB News",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oRWJXcExHNXRQSlUyN3c5SWVzT0hTTnhkc0dCMnF1bEdFNDhQaVJ2S08wQnpidlMxcVgxcjM3cjBFWEhIQ0lKdkZlZUVqNVRuYmfSAVRBVV95cUxNVGZINFdxM24tem4xUkZjWVNVWFppOHJFMVdMdmEzRDB0djN1NEpjdklhd1lEMTFqc3BJa21Uek9sQXZIMTF2MWN6S0tzU1Q1OXVmUjI?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "｢氷まで緑色｣｢ゼリーのようなツヤ｣ケンタッキーが商品画像に生成AIを使用→｢不自然すぎる｣とSNSで波紋が広がったワケ - 東洋経済オンライン",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iOWhRY2x3NnVSeS0xRkpkSHcydzlOVVJjUlBXazNNY1V2QjM2djhfMnlyX2R2Q2RnZUdvVEZnV1pFQk5SNjFuOUJRcjZKUGdUb3AzaXhsQm0zTlh1RW9N?oc=5",
+   "title": "アンソロピック日本法人の幹部が語る「Claudeの使い方」 - WWDJAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMd0FqSV91YXZOaS1JZFlpMkVHa1pXdTYzU2ZlcUxrbzRsRkt5eEgxN1NDLW1BTjBSSmk1RU5JdG9zSXBYa3BXRUpYdk81ai1mVHQ0?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIと暮らしに関する道民意識調査 主な質問と回答 - 北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yM0hPQXlkeW9MNFJOVlJ5alRiUzExNEFFcjl0UTlyRlZQMFg2c3lXem42Q1l6U0F0amU4X2Rnd1A0UnR3dkxMMFVGcFhLV0Fna2paektZaHdDZw?oc=5",
+   "title": "｢氷まで緑色｣｢ゼリーのようなツヤ｣ケンタッキーが商品画像に生成AIを使用→｢不自然すぎる｣とSNSで波紋が広がったワケ - 東洋経済オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUGc1TlRsaHljOUdEYU9GQXhiT0lYblFMQWp0SklDMkNqTVdBV29ZSG5aYUU3cVhKNm95UE5HMDdQblF6ZUhINXVPbWpQQVlNbFRsbmlrZVhRcW8?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "AI生成の多段階攻撃、「PaperCut」を修正版の公開前から標的に ネット遮断を要請 - ビジネス+IT",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03WTlCSzQ0NUVob01oWjFiQ2lOSjBVWDcwQWdkLW1Vb1NPNmxJLUVzWjd1WE5DeEhZMHJvcXI1dzk0OG13c29uN0dhOWhIUlJ4Uzgw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記 - au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XdFg2VzR6bFU5UHU0c3pucmFpLVlCc3VGb2hBbzhHcnI4c2wzeWpmY1JyLWh2RktXVFJhNXpUaURadkhfeEdIRzltNEN6UU8zUVd5NktkY2FwcUdkcFNFc2VjU1hQOEVXZmFhWmlR?oc=5",
    "publisher": "news.google.com"
   }
  ]
