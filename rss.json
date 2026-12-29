@@ -1,8 +1,43 @@
 {
  "date": "2026-12-30",
- "updatedAt": "2026-12-30T03:12:59+09:00",
+ "updatedAt": "2026-12-30T08:50:47+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "結局、「M365 Copilot」は元が取れるのか？　2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "AIに任せた業務を誰が監視する？　企業セキュリティの新たな問題",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "危うい生成AIの「使い放題」　DMMが115モデルのコストと情報を一元管理",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
@@ -19,88 +54,53 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eHVTa0x1ZGxFdXQ3OVk4VjUxZEc0TVFiT015TlJaYkg1ZV9hbGVfZXFlUkJERUhVLTRIMUNUMWhLR0ZjTGUyYTJiYlN0Q0RMNTl2akdhNk8wM05DV0FjR1hNU2lYTDU5dVpaY2gtNTZrWWhBNF82UzBTekdwOGM?oc=5",
+   "title": "生成AIジェミニのコード盗難 グーグルのシステムに攻撃（共同通信） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02RHhKMUUzVklNaGIzcFZKbUZYVEhtYUFEU2VIalMtSEF0czNyUjdEY2p4cjdPWUdtY29qaVBIRDVLQmRmM2FJNUc1Y1pOM1JDelZxYVN4VHVJX3FTXzBLT2dCUTZsRUcxV2JBeGx5cXBOdnltVGYtTmRBLUZZbzQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43SHRob1FtUVAzLUhRZVZ1TXlTaER1TndKVEVhaEFFYjJXRUtmXzcxVVlwbjlMeEVReDVhR1NLUGR5R19iMHN2d184eFpESVFRTGFIQ1ZvbnlJT0o4Nng0cUhfSDJiQ08wcDhQMQ?oc=5",
+   "title": "聖飢魔II、「スト6」コラボ楽曲「押忍-Os-」全編生成AI活用MVを公開 - 株式会社インプレス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zZlJfTmY1c2VPZjJSRTh2NHNRUHNfMDBoa3pkXzdKQ29xVlhoUDk5TkdDTzhBT3pIbkhxeEZUVWdUMUtETi04alpjSzFEZEcyR3pQdF9EOUFSR0JIOTlGcGhiWQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LWDY4aVpyTk9IeHZLaDkweVR6OWdjOUxIYktmWFhIclY0YmRuYzJVdm8yVFNGWGJCaVJWU0FDeWpQWDNWT25QRDV3Y3NrMmNQclZj?oc=5",
+   "title": "「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hcExObW9BSy1SM2JJelRPX2IwOHd4bzQwWlZ3M3VIWXktaTlLUm50Rm8zNDl3NC1YODh6LVo0akRIajduT29ZLVhRcWtzbVk5eEpfRkdnZVlMRHN3U1NjNTljTEs0RkhnZ093eHRwYlNaeEZWVlBEd3cxM2hhazQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIはなぜ東国原氏の圧勝を予測できなかったのか――GPTに「反省文」を書かせてみた（萩原雅之） - エキスパート - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3VYVGJWRlRiOUxmNExBbHp3TVY1RDZkakE1RzVDd1UwRGNSdnRXOFkzdm82NXBwMDNZdEVsRHBxRUZUR0N2ZDNYR3gwa3U2OG55dXh6TTVDbW5MbTBhSUxPQU5TUVAxR1g3ZWZkWEJENzVaV2RBbldlR191Tk1zX3YzM3dKM3Np?oc=5",
+   "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理 - キーマンズネット",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14QllfRHdEeE1Vbkg1LTJBSTNpOVRfTVo3Q2d1SXZ3M2dfZzY4Uzl6U1ppMVhZbWJMamJadTdBZFlWTG9mX1RzVnN6SFo2VmQ5ZmhDelpYZ3BrR2JERjNNVmJvNDRaUQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「読書感想文に生成ＡＩ」思考力を損なわない使い方は？妙高市の小中学校で一斉授業 - 新潟日報",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pOXZWTkRJMF8tRzN3VVZWbjkwVlNrclZnLUtaYjFOWWtOWFk4eW5KeUJOWW9PUldKdGpHMlVIR2RKeExYQ0I0N3pnb3lXV3R2RVNqN2pRdk1PNDdEQXc?oc=5",
+   "title": "スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし - 南日本新聞",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm8teEE3enU0YnhQdG1oMnVnUDBBX1pCWkJzZy01UVpDbHB6R0lzZjdqcUhkWENZemNHX2o3Ylg5NFA3VzQ2WUV0b1NLa0F3TTJHX1kzOVJfNFdUWFZhWDBJMEZwVTJ4X2JjOVh0TG1vWmt5RUpMSjhGSGRVR1E4T1dn?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTVRNMkZnNFpZa2NVSUZKVmJoakxVRUNiM2duOGU2U2dfMndySzVSZU5xZ25EMmJGNkpuSmZuTk5VUkN0V1ItVHZwMXpNQ0p6b3pPM0ZzTEZUTEJTM0tVMktNZDY?oc=5",
+   "title": "《ニュース2026》急速に進む生成AI 買い物の決め手に、企業利用に差 - 繊研新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5TjF4NENIVG9pRHhJOHNiNkg2MUxvVGVQTmJhUlJZLU5Mc3BMSzhuem1Qb05aTEFxbUJKbG1qeElDUmEzUktYcVRSLXpEdw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化(2026年12月29日4時18分) - 大分合同新聞",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Lcl81dkpKSmxDNEtRVHhxTDAxWlphR0p1QXVDOFNJRlAtZkliR0FzWGdOM3ppLTNzajdVd3lnc2RTaDJRSDhjYlFRRTdVTEVBXzR4SjB2bjJDX1ZCRnlQUHdELVBMdnVuNjhXU0JR?oc=5",
+   "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VkRKa29UU3ZhZGF5TGlyMm5HcnU4cVphRmZRWG5hNHY5NF8tZTN3Q1dFVy0yLTFIQm41eWE1LWVNZFN0RnNOeWxXeU1yZ3hPRDUyVXJ3WlVERkZ2em94MnZXeDB4WVRua3p4Yg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AI一色の裏で実は大豊作！　2026年にグッと来た「デジタル仕事道具」ベスト5（5/5 ページ） - ITmedia PC USER - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pQWZ1N1JtMGQ2ZVktMHBnOXpQUWtwYkY3enp0U29vcFczNUdWd0ZiQXBfTWNtcXFmR1Y2eGdOSFAtM1hFaXBzZDhYaTBoOEQ3bDFrYmdiSUdxVlVPT25lTVN3dEpsbDNNcXF6LXRhWlh2QdIBa0FVX3lxTE9jUElqTlN2eDJZbWZ1ZVZKNEh5enBBQU5WV3I3VDZoa1NXQzF4UDVaQnpUQUJsMDZvdWZjSjdOR3FHQkNOenRBN2hraXdyVlZ0dzBXZFIweHF1QUpLakJxaS1WQWJJd0tOSW93?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sZFIyTmhaT0d1YkNPTzBrNjJCOGhLbVBmdXVwSVVwcHY2Yll1VF90RVNjb0Uya1R0c0txdkdITzh1cXJSU3AtZmRYZERfNzVxeUE?oc=5",
+   "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1obHpfMnVwUDh5cDd4WTZ0QjFXMEFNb1Y4TDI5QTJqOHM0d2NFMVNCcy0zYmtJWnRsMVFHemJXOTFxZGhQb1E5UHZFajAxZnhzNUNoYVYwc0pSbjAwaXROcGY4ZWVTVU5CQWNfWFln?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "徳島県内企業の生成AI活用率27・6％、34都道府県中29位 四国の中小企業は全国平均下回る - 徳島新聞デジタル",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZLWNCTW5jUzIydGhqdEZFZE9zWmpCRnZKc3dsdWtuWC1XeFk4QTk0c3hQTmZlcnd4T3pibnVJTVV1Vl9qRkhDdjc5MUhmSExZVmFfLWdR?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加 - 株式会社マイナビ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xOXpGMWI3b0pvUGhsWnVnRHNDdTYwY3FOOXVKVjQ3Tm1SeEtOOE5zMWhMVWplZV9kYUtzMTdiVzNlVVJjLVhJdjRWLVdMMVBPVzllUEg1WUY5XzFQNjZV?oc=5",
    "publisher": "news.google.com"
   }
  ]
