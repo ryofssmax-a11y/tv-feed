@@ -1,8 +1,18 @@
 {
  "date": "2026-12-29",
- "updatedAt": "2026-12-29T11:44:55+09:00",
+ "updatedAt": "2026-12-29T19:24:43+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+   "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
    "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
@@ -44,38 +54,8 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
-   "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "溶接工が「6時間」でアプリを開発 静岡の町工場が「500万円」かけて生成AI教育をした、驚きの効果 - ITmedia",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05d1pOQTVvT283M3RHd0xuenpSWjE0X19IaUdCZWh1aUNUZldXRHRwbVNyY3U0VHZrYUJ2XzNKOE5UUElyUzNWY1hod2lKVER4TmZkbE5VLU9mTnlSdTZxQkpCSGhjN2d1Ukp1UnRET1hsdw?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記 - こどもとIT",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTVRNMkZnNFpZa2NVSUZKVmJoakxVRUNiM2duOGU2U2dfMndySzVSZU5xZ25EMmJGNkpuSmZuTk5VUkN0V1ItVHZwMXpNQ0p6b3pPM0ZzTEZUTEJTM0tVMktNZDY?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」 - au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1obHpfMnVwUDh5cDd4WTZ0QjFXMEFNb1Y4TDI5QTJqOHM0d2NFMVNCcy0zYmtJWnRsMVFHemJXOTFxZGhQb1E5UHZFajAxZnhzNUNoYVYwc0pSbjAwaXROcGY4ZWVTVU5CQWNfWFln?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "プレスリリース：［2027年1月開催］プログラミング知識ゼロから自社専用のAIエージェントを構築！「AI時代のエージェント構築ワークショップ」を全国向けに開催（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lY0JpUGkwMUhTZjR1MjluUnVlNlhzWUVvRHR5bHhxRENrbkJESzBqckFRV1hQT1QtZVJnVlRZZmxxcmFvdDgybFVUcU9sMUZKV2RESk1ENGRMY2RIMXU0V3BqV0lJdkJD?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oNF9xVldaZ0ZjdUNQT0ZtdEpXYU9ZWmR0VFc3QTgyREhPWlJFanhFdVRDakVPbll1aFNtQXFTOXN5d2EzTTlKQURRMnN0cXZlT3NRQ3U5YlJxNTJNandxTXlMY2FfTjRqMkFROW1KbERuZUhkVXNxS3dVMGxsMmc?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -89,18 +69,38 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "生成AIで仕事減の「不安ある」34％ 道民意識調査 「使ったことがない」50％ - 北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odnlPSDMtVU5wYWpyN1dNMm5OMTNKSFFfck5EdFlLUEFQNi10VTJucGZhZFFsaGZFZ090M2ZzeE1kWE1CZFJPZ3NUWkNkV0kxcjNoaDVPVGJnZw?oc=5",
+   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2RtYjFwYkVGRkNEbktYN1Z0Z2Uzc1JDV25iOC1HLVdXOGhHd25oemtDZ05HenBVajBacklnM2MwX3FRVy1YLXo4RjV5VlVSSDZtYWROOEZsLVp6bVI3ZG5hcllmeXdPVVV6NmF0S1YySU9CU01qcmxzcnhCaUhLZ1M1ZHRoczd4dGhZd0h3?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし - 南日本新聞",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm8teEE3enU0YnhQdG1oMnVnUDBBX1pCWkJzZy01UVpDbHB6R0lzZjdqcUhkWENZemNHX2o3Ylg5NFA3VzQ2WUV0b1NLa0F3TTJHX1kzOVJfNFdUWFZhWDBJMEZwVTJ4X2JjOVh0TG1vWmt5RUpMSjhGSGRVR1E4T1dn?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIはなぜ東国原氏の圧勝を予測できなかったのか――GPTに「反省文」を書かせてみた（萩原雅之） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3VYVGJWRlRiOUxmNExBbHp3TVY1RDZkakE1RzVDd1UwRGNSdnRXOFkzdm82NXBwMDNZdEVsRHBxRUZUR0N2ZDNYR3gwa3U2OG55dXh6TTVDbW5MbTBhSUxPQU5TUVAxR1g3ZWZkWEJENzVaV2RBbldlR191Tk1zX3YzM3dKM3Np?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記 - こどもとIT",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTVRNMkZnNFpZa2NVSUZKVmJoakxVRUNiM2duOGU2U2dfMndySzVSZU5xZ25EMmJGNkpuSmZuTk5VUkN0V1ItVHZwMXpNQ0p6b3pPM0ZzTEZUTEJTM0tVMktNZDY?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「読書感想文に生成ＡＩ」思考力を損なわない使い方は？妙高市の小中学校で一斉授業 - 新潟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pOXZWTkRJMF8tRzN3VVZWbjkwVlNrclZnLUtaYjFOWWtOWFk4eW5KeUJOWW9PUldKdGpHMlVIR2RKeExYQ0I0N3pnb3lXV3R2RVNqN2pRdk1PNDdEQXc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "徳島県内企業の生成AI活用率27・6％、34都道府県中29位 四国の中小企業は全国平均下回る - 徳島新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZLWNCTW5jUzIydGhqdEZFZE9zWmpCRnZKc3dsdWtuWC1XeFk4QTk0c3hQTmZlcnd4T3pibnVJTVV1Vl9qRkhDdjc5MUhmSExZVmFfLWdR?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加 - 株式会社マイナビ",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xOXpGMWI3b0pvUGhsWnVnRHNDdTYwY3FOOXVKVjQ3Tm1SeEtOOE5zMWhMVWplZV9kYUtzMTdiVzNlVVJjLVhJdjRWLVdMMVBPVzllUEg1WUY5XzFQNjZV?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "(2/4)回答だけのAIは卒業…資料もWebサイトも即完成、Google「Antigravity」活用術5選 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwZFB6UGxoQy1QNW1sRHFySUN0Zzhya3ZyV09EV015cWZERmV0ekpFREZSUV9STHNsbGx5Q294ZTN0U2dZZzNYZElwVjFwOUN3WU4ySTJpa045TWNK?oc=5",
    "publisher": "news.google.com"
   }
  ]
