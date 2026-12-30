@@ -1,8 +1,13 @@
 {
  "date": "2026-12-30",
- "updatedAt": "2026-12-30T08:50:47+09:00",
+ "updatedAt": "2026-12-30T13:53:06+09:00",
  "source": "rss",
  "items": [
+  {
+   "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+   "publisher": "rss.itmedia.co.jp"
+  },
   {
    "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
@@ -49,58 +54,53 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
-   "publisher": "rss.itmedia.co.jp"
-  },
-  {
    "title": "生成AIジェミニのコード盗難 グーグルのシステムに攻撃（共同通信） - Yahoo!ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02RHhKMUUzVklNaGIzcFZKbUZYVEhtYUFEU2VIalMtSEF0czNyUjdEY2p4cjdPWUdtY29qaVBIRDVLQmRmM2FJNUc1Y1pOM1JDelZxYVN4VHVJX3FTXzBLT2dCUTZsRUcxV2JBeGx5cXBOdnltVGYtTmRBLUZZbzQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "聖飢魔II、「スト6」コラボ楽曲「押忍-Os-」全編生成AI活用MVを公開 - 株式会社インプレス",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zZlJfTmY1c2VPZjJSRTh2NHNRUHNfMDBoa3pkXzdKQ29xVlhoUDk5TkdDTzhBT3pIbkhxeEZUVWdUMUtETi04alpjSzFEZEcyR3pQdF9EOUFSR0JIOTlGcGhiWQ?oc=5",
+   "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3N5bnV1a21pNHprWG01eVNVVTYwNjNGVWd1TUJFMDViV3BCa3NOSXpTYWdIRkZGS0xENlZlaHNfcFQ2RlFKeS1naEtYVmI4N0pidVNGMFNBdE1fblBkTE83Q1dKUzVDZ2c?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hcExObW9BSy1SM2JJelRPX2IwOHd4bzQwWlZ3M3VIWXktaTlLUm50Rm8zNDl3NC1YODh6LVo0akRIajduT29ZLVhRcWtzbVk5eEpfRkdnZVlMRHN3U1NjNTljTEs0RkhnZ093eHRwYlNaeEZWVlBEd3cxM2hhazQ?oc=5",
+   "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理 - キーマンズネット",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14QllfRHdEeE1Vbkg1LTJBSTNpOVRfTVo3Q2d1SXZ3M2dfZzY4Uzl6U1ppMVhZbWJMamJadTdBZFlWTG9mX1RzVnN6SFo2VmQ5ZmhDelpYZ3BrR2JERjNNVmJvNDRaUQ?oc=5",
+   "title": "100分超の人気作AI生成映像が公開 削除も大問題に 個人の暴走を阻止する仕組み作り急務 #エキスパートトピ - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2hpcG9QVnlrOTNiZjM2UmNUWXozaG5kektxbkVfV3NZZ296ZkEtVnNGanFTVVdnT21jbkYtWDUyZFU4ZkkwQmJOcFM0VTV5d3hVVmU1SDZRM19fWm9MejMwVWI5TC1Ibl92MFExNUk5ejNIQ0VBZVFtSTZrMEhwRWtfVWR3VDBF?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし - 南日本新聞",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm8teEE3enU0YnhQdG1oMnVnUDBBX1pCWkJzZy01UVpDbHB6R0lzZjdqcUhkWENZemNHX2o3Ylg5NFA3VzQ2WUV0b1NLa0F3TTJHX1kzOVJfNFdUWFZhWDBJMEZwVTJ4X2JjOVh0TG1vWmt5RUpMSjhGSGRVR1E4T1dn?oc=5",
+   "title": "ChatGPT、Claude、Gemini、Copilot 2026年の進化から見える“使いこなし”の最適解 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80X2RySjdEcVlKNF8zVFF5aGlDdk8xS3JVd1d5TGM5Rk9ITW92QTNSNzdjNVN5cVc0TkEwaVd5anA5RUgwbDVwQW9rZXlxWEZXSnZaN2VUbDEtcTBaNkp2LWsxWmNTSlNsNERXanBoZkFxdw?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "《ニュース2026》急速に進む生成AI 買い物の決め手に、企業利用に差 - 繊研新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5TjF4NENIVG9pRHhJOHNiNkg2MUxvVGVQTmJhUlJZLU5Mc3BMSzhuem1Qb05aTEFxbUJKbG1qeElDUmEzUktYcVRSLXpEdw?oc=5",
+   "title": "松陰塾、生成AIで「ぺこぱ」を再現した新CMを公開！実在するタレントを起用した新たな広告表現に挑戦 - 大分合同新聞",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qQ2dFdDlTYjIzV252UHdQaTJWYmxEcGRlaVJGUEpGai0tYms2aTBSc3B4dlcxakp5SDhtNE81WWNlYnhjOHNZYVVwRU1iY3M4dnFTU3pTZHlvTk9hVEE4VVRJNThTYjlXWjg0?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VkRKa29UU3ZhZGF5TGlyMm5HcnU4cVphRmZRWG5hNHY5NF8tZTN3Q1dFVy0yLTFIQm41eWE1LWVNZFN0RnNOeWxXeU1yZ3hPRDUyVXJ3WlVERkZ2em94MnZXeDB4WVRua3p4Yg?oc=5",
+   "title": "「読書感想文に生成ＡＩ」思考力を損なわない使い方は？妙高市の小中学校で一斉授業 - 新潟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pOXZWTkRJMF8tRzN3VVZWbjkwVlNrclZnLUtaYjFOWWtOWFk4eW5KeUJOWW9PUldKdGpHMlVIR2RKeExYQ0I0N3pnb3lXV3R2RVNqN2pRdk1PNDdEQXc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」 - au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1obHpfMnVwUDh5cDd4WTZ0QjFXMEFNb1Y4TDI5QTJqOHM0d2NFMVNCcy0zYmtJWnRsMVFHemJXOTFxZGhQb1E5UHZFajAxZnhzNUNoYVYwc0pSbjAwaXROcGY4ZWVTVU5CQWNfWFln?oc=5",
+   "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "徳島県内企業の生成AI活用率27・6％、34都道府県中29位 四国の中小企業は全国平均下回る - 徳島新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZLWNCTW5jUzIydGhqdEZFZE9zWmpCRnZKc3dsdWtuWC1XeFk4QTk0c3hQTmZlcnd4T3pibnVJTVV1Vl9qRkhDdjc5MUhmSExZVmFfLWdR?oc=5",
+   "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超 ドコモ調査 - ケータイ Watch",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01blFtLWMxUE1KZlZIVWs4NEhmU3F6RVRwQTJIVlZoSHprWUJxRVVJMGJXekxEU25PU2M1ZjBuRzFrdlNpX3FUYjcwNkxsSjZyOHhHMWFrZjRVYUFKMjBjWlVfQjV4bWc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加 - 株式会社マイナビ",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xOXpGMWI3b0pvUGhsWnVnRHNDdTYwY3FOOXVKVjQ3Tm1SeEtOOE5zMWhMVWplZV9kYUtzMTdiVzNlVVJjLVhJdjRWLVdMMVBPVzllUEg1WUY5XzFQNjZV?oc=5",
+   "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
    "publisher": "news.google.com"
   }
  ]
