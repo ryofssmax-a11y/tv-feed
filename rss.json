@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updatedAt": "2026-12-30T13:53:06+09:00",
+ "updatedAt": "2026-12-30T21:32:00+09:00",
  "source": "rss",
  "items": [
   {
@@ -64,18 +64,18 @@
    "publisher": "news.google.com"
   },
   {
+   "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理 - キーマンズネット",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14QllfRHdEeE1Vbkg1LTJBSTNpOVRfTVo3Q2d1SXZ3M2dfZzY4Uzl6U1ppMVhZbWJMamJadTdBZFlWTG9mX1RzVnN6SFo2VmQ5ZmhDelpYZ3BrR2JERjNNVmJvNDRaUQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
    "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "100分超の人気作AI生成映像が公開 削除も大問題に 個人の暴走を阻止する仕組み作り急務 #エキスパートトピ - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2hpcG9QVnlrOTNiZjM2UmNUWXozaG5kektxbkVfV3NZZ296ZkEtVnNGanFTVVdnT21jbkYtWDUyZFU4ZkkwQmJOcFM0VTV5d3hVVmU1SDZRM19fWm9MejMwVWI5TC1Ibl92MFExNUk5ejNIQ0VBZVFtSTZrMEhwRWtfVWR3VDBF?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "ChatGPT、Claude、Gemini、Copilot 2026年の進化から見える“使いこなし”の最適解 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80X2RySjdEcVlKNF8zVFF5aGlDdk8xS3JVd1d5TGM5Rk9ITW92QTNSNzdjNVN5cVc0TkEwaVd5anA5RUgwbDVwQW9rZXlxWEZXSnZaN2VUbDEtcTBaNkp2LWsxWmNTSlNsNERXanBoZkFxdw?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -84,23 +84,23 @@
    "publisher": "news.google.com"
   },
   {
-   "title": "「読書感想文に生成ＡＩ」思考力を損なわない使い方は？妙高市の小中学校で一斉授業 - 新潟日報",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pOXZWTkRJMF8tRzN3VVZWbjkwVlNrclZnLUtaYjFOWWtOWFk4eW5KeUJOWW9PUldKdGpHMlVIR2RKeExYQ0I0N3pnb3lXV3R2RVNqN2pRdk1PNDdEQXc?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
    "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超 ドコモ調査 - ケータイ Watch",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01blFtLWMxUE1KZlZIVWs4NEhmU3F6RVRwQTJIVlZoSHprWUJxRVVJMGJXekxEU25PU2M1ZjBuRzFrdlNpX3FUYjcwNkxsSjZyOHhHMWFrZjRVYUFKMjBjWlVfQjV4bWc?oc=5",
    "publisher": "news.google.com"
   },
   {
-   "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
+   "title": "《ニュース2026》急速に進む生成AI 買い物の決め手に、企業利用に差 - 繊研新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5TjF4NENIVG9pRHhJOHNiNkg2MUxvVGVQTmJhUlJZLU5Mc3BMSzhuem1Qb05aTEFxbUJKbG1qeElDUmEzUktYcVRSLXpEdw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし - 南日本新聞",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm8teEE3enU0YnhQdG1oMnVnUDBBX1pCWkJzZy01UVpDbHB6R0lzZjdqcUhkWENZemNHX2o3Ylg5NFA3VzQ2WUV0b1NLa0F3TTJHX1kzOVJfNFdUWFZhWDBJMEZwVTJ4X2JjOVh0TG1vWmt5RUpMSjhGSGRVR1E4T1dn?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除 - KAI-YOU",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSd0NYaXlENFhzREh3WWR0dUJXcHE3TnItaV9sdmZBalFzQW5MLVFOa0RjaU5Xck0tVmhYQVRLemVwTFhGUGVQTA?oc=5",
    "publisher": "news.google.com"
   }
  ]
