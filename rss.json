@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "updatedAt": "2026-12-31T17:17:49+09:00",
+ "date": "2027-01-01",
+ "updatedAt": "2027-01-01T01:37:29+09:00",
  "source": "rss",
  "items": [
   {
@@ -52,6 +52,56 @@
    "title": "結局、「M365 Copilot」は元が取れるのか？　2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
    "publisher": "rss.itmedia.co.jp"
+  },
+  {
+   "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QVXNnZnlhdVp6dDVZUkItUVpWOWM5NUFPSnZ4WmNoWVY2WGdGc3c1VzAyUjlRZnBhV0wwdmdfdVRzMmZmSHRKYWppclAyLVZQQzAwYzVJaXNmMGZRLW5V?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "研究者でもない私が、AI エージェントを使って論文を書いた理由と方法 - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzUXRjNmJxaDczbUNZbFJKRzEtT3RBS1c4MzQ0MThaUFZVRnQyWk44WHRYMXVGaFdPV016ai1tRkE3bXViaTNxSFJpS1BoLWhDU0VnMXgtVTN4SlRhdWxWekF5RmpXSmVjcFppdERINkcyOEp4ODZJ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "ファンがAIで作る原作の続き 波紋 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wd1h4N1IxY0tZazBRUVpjWDNKelhzOVNWRWRnRlE0UGEwa3huY1pTY1UtZUFtUTc2WV9DRzRnSHo2T2ZjTXNSRDFLRDNOcDlk?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査 - ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TalNQUDZTQ2tIMEEtMFFpclpxeG5QNDRhejhrQzVKY1NyclFPb1RlWDlWQUxtMzVaT0xoa2I1emJQZEhGY2V6TVBwS3h0UFBlVURwVQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "年賀状まだ間に合う！ YouCamアプリ、生成AI活用の2027年お正月限定コンテンツが登場 - 株式会社インプレス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fQzVsanJaQlA3aVkyaGpvaWxIYWFfRjRmMG5HTk00T2dNSEFRNXhISGJ6NHZyaWxWWnhELUtvUGNmUHJtR1JuR0VlNEdqczVTM3NzU3d5VEpBNHRaT3hkcmJJbw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3N5bnV1a21pNHprWG01eVNVVTYwNjNGVWd1TUJFMDViV3BCa3NOSXpTYWdIRkZGS0xENlZlaHNfcFQ2RlFKeS1naEtYVmI4N0pidVNGMFNBdE1fblBkTE83Q1dKUzVDZ2c?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除 - KAI-YOU",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSd0NYaXlENFhzREh3WWR0dUJXcHE3TnItaV9sdmZBalFzQW5MLVFOa0RjaU5Xck0tVmhYQVRLemVwTFhGUGVQTA?oc=5",
+   "publisher": "news.google.com"
   }
  ]
 }
