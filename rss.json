@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updatedAt": "2027-01-01T01:37:29+09:00",
+ "updatedAt": "2027-01-01T07:27:44+09:00",
  "source": "rss",
  "items": [
   {
@@ -54,28 +54,38 @@
    "publisher": "rss.itmedia.co.jp"
   },
   {
-   "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QVXNnZnlhdVp6dDVZUkItUVpWOWM5NUFPSnZ4WmNoWVY2WGdGc3c1VzAyUjlRZnBhV0wwdmdfdVRzMmZmSHRKYWppclAyLVZQQzAwYzVJaXNmMGZRLW5V?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "研究者でもない私が、AI エージェントを使って論文を書いた理由と方法 - Amazon Web Services",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzUXRjNmJxaDczbUNZbFJKRzEtT3RBS1c4MzQ0MThaUFZVRnQyWk44WHRYMXVGaFdPV016ai1tRkE3bXViaTNxSFJpS1BoLWhDU0VnMXgtVTN4SlRhdWxWekF5RmpXSmVjcFppdERINkcyOEp4ODZJ?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "ファンがAIで作る原作の続き 波紋 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wd1h4N1IxY0tZazBRUVpjWDNKelhzOVNWRWRnRlE0UGEwa3huY1pTY1UtZUFtUTc2WV9DRzRnSHo2T2ZjTXNSRDFLRDNOcDlk?oc=5",
+   "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で（ロイター） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eHVTa0x1ZGxFdXQ3OVk4VjUxZEc0TVFiT015TlJaYkg1ZV9hbGVfZXFlUkJERUhVLTRIMUNUMWhLR0ZjTGUyYTJiYlN0Q0RMNTl2akdhNk8wM05DV0FjR1hNU2lYTDU5dVpaY2gtNTZrWWhBNF82UzBTekdwOGM?oc=5",
    "publisher": "news.google.com"
   },
   {
    "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査 - ASCII.jp",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TalNQUDZTQ2tIMEEtMFFpclpxeG5QNDRhejhrQzVKY1NyclFPb1RlWDlWQUxtMzVaT0xoa2I1emJQZEhGY2V6TVBwS3h0UFBlVURwVQ?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lQmRXUzlNRElNcXlHOWdIaWJob3BYa3FneHRkalhvZmg0UVNuZlNoUTktUjBaT1E5YUJvYkZoV1F1MDN2SEtVUU5GaHBSTjhjbVJnbDd2TEVTd3poTVowdw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査 - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sZFIyTmhaT0d1YkNPTzBrNjJCOGhLbVBmdXVwSVVwcHY2Yll1VF90RVNjb0Uya1R0c0txdkdITzh1cXJSU3AtZmRYZERfNzVxeUE?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "お題は「人工知能」 生成AIは1分以上、ねづっちさんは数秒 なぞかけ対決で圧勝、その心は… - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWmFEVG0tbzJ5WU1aTnVuQ3RUTUNjT2J3VEl3YWZlMGY5b0h5T29Qc1F1Y3FZREFtbl9qVUV3VnFNekRxbTlybWxlZXR4N1VSaE42X2JJOE13NXgzVHc?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "AIに「分かってもらえた」感覚はどこから生まれているのだろうか - ニュースイッチ by 日刊工業新聞社",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5OXzI0ckpLVGpJdS12YXJJRWFQbnNvTGd6SkpELWlGQzR1dy1PQTJqekZmaV90bnNJMFFwX0xBZDRsZw?oc=5",
+   "publisher": "news.google.com"
+  },
+  {
+   "title": "海外クリエイター、生成AIで103分もの『鬼滅の刃』非公式アニメを制作 “ファンメイドを謳うもソニーの著作権申し立てで削除 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aTjBjYURYb3ZUUFNMaVhQTGhyZ2p0X2tldXg4VTA3ZmwwM3N2OUNGZXRJT01GSXZ3NkY2THR2TzZIMzZ3Nk54LThReWRVR2E1TG0wWEtqY2w1d1N6YVpLTkpneHZTcm9QOXkxamI2dnNJM1F4NjRCbW05SlBGLVk?oc=5",
    "publisher": "news.google.com"
   },
   {
@@ -91,16 +101,6 @@
   {
    "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3N5bnV1a21pNHprWG01eVNVVTYwNjNGVWd1TUJFMDViV3BCa3NOSXpTYWdIRkZGS0xENlZlaHNfcFQ2RlFKeS1naEtYVmI4N0pidVNGMFNBdE1fblBkTE83Q1dKUzVDZ2c?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 - 美術手帖",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
-   "publisher": "news.google.com"
-  },
-  {
-   "title": "AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除 - KAI-YOU",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSd0NYaXlENFhzREh3WWR0dUJXcHE3TnItaV9sdmZBalFzQW5MLVFOa0RjaU5Xck0tVmhYQVRLemVwTFhGUGVQTA?oc=5",
    "publisher": "news.google.com"
   }
  ]
